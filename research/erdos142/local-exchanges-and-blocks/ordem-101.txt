@@ -1,0 +1,42 @@
+Exact maximum of a four-term-progression-free subset modulo 101: 31.
+A nonzero step is allowed to wrap around modulo 101.
+
+A witness of size 31 is checked by the Lean kernel in both Ciclico101.lean
+and Reducao101.lean. The latter also proves that a larger free set would
+produce a normalized 32-set with at least six opposite pairs, including
+{+1,-1}. The C++ search establishes the remaining finite premise.
+The exhaustive C++ upper bound has not been replayed by the Lean kernel.
+
+Unrestricted extension of six opposite pairs.
+$ ./extensoes101 32 6 atleast 5 0 -1
+size 32 pairs 6 mode atleast anchored 808602 canonical 134799 range [0,134799)
+EXHAUSTED size 32 pairs 6 mode atleast range [0,134799) completed 134799 nodes 6231006213
+
+Cross-check partitioned by maximum opposite-pair multiplicity.
+$ ./extensoes101 32 6 max 3 0 -1
+size 32 pairs 6 mode max anchored 808602 canonical 134799 range [0,134799)
+EXHAUSTED size 32 pairs 6 mode max range [0,134799) completed 134799 nodes 2631610351
+$ ./extensoes101 32 7 max 2 0 -1
+size 32 pairs 7 mode max anchored 3482353 canonical 497479 range [0,497479)
+EXHAUSTED size 32 pairs 7 mode max range [0,497479) completed 497479 nodes 439588311
+$ ./simetria101 --core 32 8
+EXHAUSTED target_size 32 pairs 8 visited 26590289 anchored cores 9812792 canonical 1226688 extension nodes 84795926
+
+Independent Python examination of every anchored six-pair choice.
+$ python3 Audita101.py ./extensoes101
+canonical 134799 admissible anchored 808602 directly rejected 1098282 total 1906884
+ordered root list SHA-256 9157a37c722f25192c79ec2173f3e6d5adc1d9203763d747adfd8846509ecdf1
+positive control 31 max pairs 8 root 930540 all 10100 ordered progressions checked
+positive control 30 max pairs 7 root 100005 all 10100 ordered progressions checked
+positive control 28 max pairs 6 root 23249 all 10100 ordered progressions checked
+
+Final Lean declarations and independent checker replay, Lean 4.33.1.
+'Erdos142Reduction.attained_31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Reduction.exact_if_normalized_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Reduction.normalized_six_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Reduction.upper_of_normalized_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Reducao101
+
+Original runs used Apple clang 21.0.0, C++17 with -O3 on arm64, and Python
+3.14.4. The --list-six mode dumps the exact roots for the Python audit.
+The README records the versioned Lean dependencies and reproduction commands.

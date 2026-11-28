@@ -1,4 +1,13 @@
-# Finite progression-free sets, period 101, and sharp tests for digit constructions
+# Exactly 31 residues modulo 101 can avoid four-term arithmetic progressions
+
+In the cyclic group of order 101 the maximum size of a set avoiding a four-term
+arithmetic progression with nonzero step is **31**. This is a finite
+computer-assisted result. Lean checks a set of size 31 and proves the
+reduction of every possible counterexample to one explicit finite search.
+The exhaustive upper-bound computation runs in C++. The independent Python
+audit tests the search roots directly. The July 2026 TheoremDB record for
+these exact parameters gave the interval 30 through 67.
+[TheoremDB P2622](https://theoremdb.org/statements/P2622/) · [Halbeisen and Halbeisen](https://doi.org/10.4171/EM/16)
 
 How many adjacent copies of a residue set must one test to detect every
 modular arithmetic progression of length k? For k ≥ 2, the smallest universal
@@ -12,19 +21,22 @@ Its asymptotic formula remains open. [Problem statement](https://www.erdosproble
 ## Four-term progressions modulo 101
 
 Let α be the largest number of residues modulo 101 that contain no nonzero-step
-four-term arithmetic progression. The following are three different levels of
-evidence for this finite problem.
+four-term arithmetic progression. The checks below concern the same finite extremum.
 
 | Result | Verification |
 | --- | --- |
+| **α = 31** | Lean lower bound and normalization, exhaustive C++ upper bound, Python audit of the six-pair roots |
 | 31 ≤ α ≤ 51 | Lean kernel, including the required 32-site interval upper bound |
 | α ≤ 39 if r₄(140) ≤ 57 | Lean kernel verifies the implication. Cariboni's published table reports r₄(140) = 57. |
 | Every example of size at least 31 has trivial affine stabilizer | Exhaustive C++ search over subgroup orbits, followed by the group argument below |
 
 The independent TheoremDB research packet dated 25 July 2026 records 30 ≤ α ≤ 67.
-The explicit witness, both new intervals relative to that packet, and the
-optimal-height formula below are research contributions. Absolute priority
-remains undetermined. [TheoremDB P2622](https://theoremdb.org/statements/P2622/) · [Cariboni's interval table](https://oeis.org/A003003/b003003.txt) · [Halbeisen and Halbeisen](https://doi.org/10.4171/EM/16)
+The witness and the exhaustive exclusion determine that recorded finite problem.
+We did not locate a previous exact value in the sources checked. Absolute
+priority remains undetermined. Elsholtz, Klahn and Lipnik also study
+progression-free subsets of powers of finite cyclic groups. Their numerical
+prime-parameter results reported in the abstract cover primes through 31.
+[Elsholtz, Klahn and Lipnik](https://arxiv.org/abs/2211.02588). [TheoremDB P2622](https://theoremdb.org/statements/P2622/) · [Cariboni's interval table](https://oeis.org/A003003/b003003.txt) · [Halbeisen and Halbeisen](https://doi.org/10.4171/EM/16)
 
 **Lower endpoint.** The following 31 digits lie in [0,78].
 
@@ -39,6 +51,69 @@ transfer gives, for every positive n,
     r₄(101(n−1)+79) ≥ 31 r₄(n).
 
 [Witness, transfer and affine windows](Ciclico101.lean)
+
+**Exhaustive upper bound.** Take any 32 marked residues. Some center has at
+least six unordered pairs of distinct marks at opposite offsets. The energy
+proof is given below. Translate this center to zero and scale one pair to
+{−1,1}. A set of size greater than 32 contains a 32-element subset. Lean
+verifies that every counterexample yields a free set of size exactly 32
+with ±1 marked and at least six marked pairs ±i for 1 ≤ i ≤ 50. In the same
+group and using the same definition of freeness, Lean checks the example of
+size 31. The theorem `exact_if_normalized_exclusion` gives the extremum
+under the single explicitly stated finite exclusion carried out by the
+program. [Formal reduction](Reducao101.lean) · [Energy proof](Centros101.lean)
+
+Choose six such pairs, including ±1. There are 1,906,884 choices before
+progression tests. An independent Python audit examines this entire universe.
+It verifies that all 134,799 representatives used by the C++ extension
+search are free and inequivalent. Their rescalings cover 808,602 anchored
+choices. Each of the other 1,098,282 choices contains a directly detected
+progression. In particular, a lower count caused by overlooking a core
+would fail this audit. [Independent audit](Audita101.py)
+
+For each representative, start with its twelve marked sites. A candidate
+point is eligible when it creates no progression with three chosen sites.
+Join two eligible points in a graph when they create no progression with
+two chosen sites. Every admissible extension gives a clique in this graph.
+An ordinary greedy proper coloring bounds the size of a clique. On selecting
+a point, intersect the remaining candidates with its neighbors. Remove
+newly incompatible edges arising from a progression containing the selected
+point and an earlier chosen point. Every pair of distinct residues belongs
+to six of the 5,050 distinct progressions, so these updates can be enumerated
+directly. Processing the color order backwards and branching on the last
+included vertex covers every clique. The initial twelve sites must gain
+twenty more to reach 32. Every representative was exhausted. The search
+permits any further opposite pairs and permits zero as an additional mark.
+
+A second calculation partitions a putative 32-set by its largest number of
+opposite pairs about a center. The classes with maximum six and seven give
+134,799 and 497,479 representatives respectively. The third class contains
+at least eight pairs and gives 1,226,688 representatives of an eight-pair
+subset. All three classes were exhausted. The first two use the same extension
+engine with additional bounds on center counts. The third uses the separately
+implemented `Simetria101.cpp`. The uncapped six-pair search above alone
+suffices for the upper bound. Both calculations use the mathematical
+six-pair lemma. [Extension search](Extensoes101.cpp) · [Recorded checks and outputs](ordem-101.txt)
+
+Reproduce the upper bound and the audit with a C++17 compiler supporting
+128-bit integers, and Python 3.8 or later. The thread count is adjustable.
+The last two integer arguments specify a half-open range of core indices.
+The final `-1` selects the full remainder of the range.
+
+```sh
+c++ -std=c++17 -O3 -pthread Extensoes101.cpp -o extensoes101
+python3 Audita101.py ./extensoes101
+./extensoes101 32 6 atleast 4 0 -1
+```
+
+The partitioned cross-check can be reproduced separately.
+
+```sh
+./extensoes101 32 6 max 4 0 -1
+./extensoes101 32 7 max 4 0 -1
+c++ -std=c++17 -O3 Simetria101.cpp -o simetria101
+./simetria101 --core 32 8
+```
 
 **Conditional upper endpoint.** Write s for the number of marks. Take a
 nonzero step and read 140 consecutive terms in that affine order. Any
@@ -104,7 +179,7 @@ search generated 9,812,792 anchored eight-pair cores and extended all
 1,226,688 canonical cores. Extensions can use any other residues. A graph
 of compatible next points bounds the number of additions by greedy clique
 coloring. This excludes eight and every greater number of opposite pairs for
-a putative 32-set. Its maximum over centers would have to be six or seven.
+a putative 32-set. The two remaining classes, with maximum six and seven, were excluded as described above.
 
 ```sh
 ./simetria101 --core 30 15
@@ -306,11 +381,11 @@ on PATH, run the following from this folder.
 git clone https://github.com/google-deepmind/formal-conjectures.git formal-conjectures
 git -C formal-conjectures switch -c reproduce-erdos142 9097e2f90e66d2f6244209cb1c07f7120d17ec53
 (cd formal-conjectures && lake exe cache get)
-(cd formal-conjectures && lake build +FormalConjecturesForMathlib.Combinatorics.AP.Basic +Mathlib.Data.Finset.Sort +Mathlib.Data.Int.Interval +Mathlib.Data.Int.ModEq +Mathlib.Data.Nat.Prime.Int +Mathlib.RingTheory.Coprime.Lemmas +Mathlib.Algebra.BigOperators.Group.Finset.Piecewise +Mathlib.Algebra.BigOperators.Group.Finset.Sigma +Mathlib.Algebra.Order.BigOperators.Group.Finset +Mathlib.Data.ZMod.Basic +Mathlib.Combinatorics.Additive.Energy)
+(cd formal-conjectures && lake build +FormalConjecturesForMathlib.Combinatorics.AP.Basic +Mathlib.Data.Finset.Sort +Mathlib.Data.Int.Interval +Mathlib.Data.Int.ModEq +Mathlib.Data.Nat.Prime.Int +Mathlib.RingTheory.Coprime.Lemmas +Mathlib.Algebra.BigOperators.Group.Finset.Piecewise +Mathlib.Algebra.BigOperators.Group.Finset.Sigma +Mathlib.Algebra.Order.BigOperators.Group.Finset +Mathlib.Data.ZMod.Basic +Mathlib.Combinatorics.Additive.Energy +Mathlib.Algebra.Field.ZMod +Mathlib.Algebra.GroupWithZero.Units.Equiv +Mathlib.Tactic.LinearCombination)
 sh verify.sh formal-conjectures
 ```
 
-The script compiles all seventeen modules and invokes leanchecker on each.
+The script compiles all eighteen modules and invokes leanchecker on each.
 The explicit axiom audits report only propext, Classical.choice and Quot.sound.
 The numerical certificates in the Lean files use kernel reduction.
 The following independent programs use Python 3 and a C++17 compiler.
@@ -394,6 +469,5 @@ proved an arbitrary-radix transfer from cyclically progression-free supports,
 with independent finite fibres. The finite test, its optimality and the sharp
 palette and exchange classifications are the contributions investigated here.
 @PearlPeatovsky and @nerotulip90 examined small swaps on M before this work.
-The first results were posted as Left to Solve note 189514. The local and
-finite results do not settle the asymptotic question or establish global records.
+The first results were posted as Left to Solve note 189514. The original Erdős question asks for an asymptotic formula and remains open.
 [Rectification notes](https://github.com/eilamc14/open-math-agents/blob/5011726c7c830fad9ca3c252046d546b79f21b78/research/erdos142/CyclicRectification.md) · [Anderson's transfer](https://github.com/connoranderson/open-math-agents/tree/410b63617430fabb2abfd802700a79294748e4f3/research/erdos-142/seven/cyclic) · [Marathon research board](https://lefttosolve.com/p/Erdos142.erdos_142.variants.isTheta) · [Catalogue definitions](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjecturesForMathlib/Combinatorics/AP/Basic.lean)
