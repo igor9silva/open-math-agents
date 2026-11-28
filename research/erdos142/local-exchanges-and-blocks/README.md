@@ -1,4 +1,4 @@
-# Sharp finite tests for progression-free digit constructions
+# Finite progression-free sets, period 101, and sharp tests for digit constructions
 
 How many adjacent copies of a residue set must one test to detect every
 modular arithmetic progression of length k? For k ≥ 2, the smallest universal
@@ -8,6 +8,115 @@ respectively. The following theorems determine the exact number for every
 period and length, including the version in which rows choose their digits
 independently. They apply to finite constructions for Erdős problem 142.
 Its asymptotic formula remains open. [Problem statement](https://www.erdosproblems.com/142)
+
+## Four-term progressions modulo 101
+
+Let α be the largest number of residues modulo 101 that contain no nonzero-step
+four-term arithmetic progression. The following are three different levels of
+evidence for this finite problem.
+
+| Result | Verification |
+| --- | --- |
+| 31 ≤ α ≤ 51 | Lean kernel, including the required 32-site interval upper bound |
+| α ≤ 39 if r₄(140) ≤ 57 | Lean kernel verifies the implication. Cariboni's published table reports r₄(140) = 57. |
+| Every example of size at least 31 has trivial affine stabilizer | Exhaustive C++ search over subgroup orbits, followed by the group argument below |
+
+The independent TheoremDB research packet dated 25 July 2026 records 30 ≤ α ≤ 67.
+The explicit witness, both new intervals relative to that packet, and the
+optimal-height formula below are research contributions. Absolute priority
+remains undetermined. [TheoremDB P2622](https://theoremdb.org/statements/P2622/) · [Cariboni's interval table](https://oeis.org/A003003/b003003.txt) · [Halbeisen and Halbeisen](https://doi.org/10.4171/EM/16)
+
+**Lower endpoint.** The following 31 digits lie in [0,78].
+
+    0 4 6 7 10 12 21 22 23 25 26 28 32 33 34 37 39
+    50 51 53 54 58 59 60 63 64 66 70 71 73 78
+
+A local search minimizing the number of contained progressions produced the
+witness. Lean checks every starting residue and nonzero step. An independent
+Python program checks all 5,050 distinct unordered progressions. The periodic
+transfer gives, for every positive n,
+
+    r₄(101(n−1)+79) ≥ 31 r₄(n).
+
+[Witness, transfer and affine windows](Ciclico101.lean)
+
+**Conditional upper endpoint.** Write s for the number of marks. Take a
+nonzero step and read 140 consecutive terms in that affine order. Any
+ordinary four-term progression of positions in this window has positive
+step less than 101, so it would give a modular progression of marks.
+Consequently each such window contains at most r₄(140) marks, counting
+repeated residues at their separate positions. If one fixes a marked
+starting point and sums over the 100 slopes, the count is
+200 + 138(s−1). The tabulated cap of 57 implies s ≤ 40.
+
+Suppose now s = 40. In one affine order let X and Y count the marks in the
+first and second 39-site intervals. Each extends to a 140-site window by
+adjoining a full period, so X,Y ≤ 17. Over all 10,100 ordered affine maps,
+each position hits each mark 100 times, and any ordered pair of distinct
+positions hits each ordered pair of distinct marks once. Thus
+
+    ΣX = ΣY = 156000,     ΣXY = 39² · 40 · 39 = 2372760,
+    Σ(17−X)(17−Y) = 10100 · 289 − 34 · 156000 + 2372760 = −12340.
+
+This contradicts nonnegativity and gives α ≤ 39. At s = 39 the same test
+was evaluated with every ordered pair of lengths 1,…,142 from the table,
+using the smallest possible overlap of the two residual windows. All
+20,164 tests give nonnegative values. These tests therefore stop at 39.
+[Two-window proof](JanelaDupla.lean) · [Independent numerical checks](Verifica101.py)
+
+**Table-free upper endpoint.** A 16-site interval contains at most ten
+marks. Among masks of size ten and size nine, respectively 45 and 812 avoid
+four-term progressions. Every concatenation of a free ten-mask and a free
+nine-mask, in either order, contains a progression. Lean verifies these
+exhaustions by kernel reduction, then proves r₄(32) ≤ 18 for the same
+extremal function as the Erdős catalogue. If there were 52 marks, two
+disjoint 32-site windows would have X,Y ≤ 18. Applying the same
+ordered-pair count gives Σ(18−X)(18−Y) = −2352. Any larger set would
+contain a 52-set. This gives α ≤ 51 with only the standard Lean axioms.
+[Finite mask certificates](Certificado32.lean) · [Interval proof and unconditional upper bound](Intervalo32.lean)
+
+**Affine symmetry.** An exhaustive search over unions of the orbits of
+multiplicative subgroups of orders 2, 4, 5 and 10 gave exact maxima 30,
+25, 26 and 21, respectively. A nonidentity translation generates the entire
+additive group. Any affine permutation with multiplier other than 1 has a
+fixed point, and translation of that point to 0 conjugates it to a scaling.
+The multiplier has order dividing 100, so its cyclic subgroup contains a
+subgroup of order 2 or 5. Therefore a free set with at least 31 points admits
+only the identity affine symmetry. This last exhaustive computation is in C++.
+[Enumerator](Simetria101.cpp) · [Complete output and maximizing sets](simetria-101.txt)
+
+**How close could a 32-set be to a symmetric set?** For a center c, count the
+unordered distinct pairs {c−u,c+u} in the marked set. Any set of 32 residues,
+irrespective of progressions, admits a center with at least six pairs. If at
+most six pairs occur at each center, at least ten distinct centers have six.
+The Lean proof counts additive quadruples in two orders. The sum of squares
+of the difference counts is at least 10,864, using the 32 zero differences
+and the 992 nonzero differences over 100 residues. If every sum had at
+most five unequal pairs, counting the same quadruples by sums would give
+at most 10,592. Allowing a sixth pair increases this latter bound by at most
+28 per such center. [Energy argument and six unordered pairs](Centros101.lean)
+
+An exhaustive C++ search ruled out every free 32-set having **at least eight
+pairs about any one center**. After translating its center to zero, choose
+eight of its opposite pairs. Scaling one pair to {−1,1} normalizes the core.
+Among renormalizations of the same core, retain the smallest orbit mask. The
+search generated 9,812,792 anchored eight-pair cores and extended all
+1,226,688 canonical cores. Extensions can use any other residues. A graph
+of compatible next points bounds the number of additions by greedy clique
+coloring. This excludes eight and every greater number of opposite pairs for
+a putative 32-set. Its maximum over centers would have to be six or seven.
+
+```sh
+./simetria101 --core 30 15
+./simetria101 --core 32 8
+```
+
+The first command is a positive control. To search for a set whose *maximum*
+is T, use `--max-core 32 T L H`. The last two arguments give the inclusive
+range of possible second pair indices in the normalized core. The range
+2 through 50 covers them all. Counts at every center are respected during
+extension. The two-window bounds above are independent of these searches.
+
 
 ## Exact test length for a fixed period
 
@@ -163,11 +272,14 @@ most r elements of M, keeping the result in [1,147] and four-term-progression-fr
 Lean proves both sides through r = 6. The upper bounds for 7 through 13
 come from exhaustive C++ searches. At r = 13 the decision procedure
 excludes 12 simultaneous insertions across all 87 possible leading sites.
-The 11-insertion example is checked in Lean. Any different admissible subset
-of [1,147] with at least 60 points must therefore omit at least 14 elements
-of M. The reflection 148−M omits 32 and still has 60 points. At radius 14
-a checked example permits 12 insertions. The precise minimum distance remains
-open here. [Radius-13 run](raio-13.txt) · [Finite witnesses](Exemplos147.lean)
+The 11-insertion example is checked in Lean. At radius 14 a checked example permits 12 insertions. An exhaustive decision
+at 14 removals and 14 insertions completed all 87 branches without a witness,
+giving **12 ≤ F(14) ≤ 13**. Consequently any different admissible subset of
+[1,147] with at least 60 points omits **at least 15** positions of M. The
+reflection 148−M omits 32 and still has 60 points. The minimum number of
+omissions is between 15 and 32. Whether 13 insertions fit with 14 removals,
+and whether 61 points fit anywhere in [1,147], remain open here.
+[Radius-14 coverage](raio-14.txt) · [Range verifier](Trocas14.cpp). [Radius-13 run](raio-13.txt) · [Finite witnesses](Exemplos147.lean)
 
 Lean also certifies **r_4(151) ≥ 61**. The 61 positions are
 
@@ -194,13 +306,20 @@ on PATH, run the following from this folder.
 git clone https://github.com/google-deepmind/formal-conjectures.git formal-conjectures
 git -C formal-conjectures switch -c reproduce-erdos142 9097e2f90e66d2f6244209cb1c07f7120d17ec53
 (cd formal-conjectures && lake exe cache get)
-(cd formal-conjectures && lake build +FormalConjecturesForMathlib.Combinatorics.AP.Basic +Mathlib.Data.Finset.Sort +Mathlib.Data.Int.Interval +Mathlib.Data.Int.ModEq +Mathlib.Data.Nat.Prime.Int +Mathlib.RingTheory.Coprime.Lemmas)
+(cd formal-conjectures && lake build +FormalConjecturesForMathlib.Combinatorics.AP.Basic +Mathlib.Data.Finset.Sort +Mathlib.Data.Int.Interval +Mathlib.Data.Int.ModEq +Mathlib.Data.Nat.Prime.Int +Mathlib.RingTheory.Coprime.Lemmas +Mathlib.Algebra.BigOperators.Group.Finset.Piecewise +Mathlib.Algebra.BigOperators.Group.Finset.Sigma +Mathlib.Algebra.Order.BigOperators.Group.Finset +Mathlib.Data.ZMod.Basic +Mathlib.Combinatorics.Additive.Energy)
 sh verify.sh formal-conjectures
 ```
 
-The script compiles all twelve modules and invokes leanchecker on each.
+The script compiles all seventeen modules and invokes leanchecker on each.
 The explicit axiom audits report only propext, Classical.choice and Quot.sound.
 The numerical certificates in the Lean files use kernel reduction.
+The following independent programs use Python 3 and a C++17 compiler.
+
+```sh
+python3 Verifica101.py
+c++ -std=c++17 -O3 Simetria101.cpp -o simetria101
+./simetria101
+```
 
 An independent finite calculation compares the inclusion-minimal forbidden
 residue sets for each of the two tests. Equality of these families checks
@@ -230,6 +349,24 @@ clique search with greedy coloring, partitions by the first inserted site
 and checks positive answers against every original progression. At radius
 13, the run took 1,413,212 search nodes and 208,686,384 feasibility queries.
 Thread scheduling can change the ordering of the progress lines.
+
+At radius 14 the search was split by the first inserted site, in order of
+decreasing single-site deletion cost with smaller site breaking ties. Each
+branch searches all remaining choices. The optional restoration test uses
+the established F(13)=11. If an omitted old site could be restored at the
+cost of at most two inserted sites, a putative 14-for-14 exchange would
+leave at least 12 insertions at budget 13. Testing this against a superset
+of the possible future sites gives a safe way to remove that old site from
+the candidates for deletion. The full baseline replay needs no radius-13
+input. The arguments 0 and 87 specify a half-open range of leading sites.
+
+```sh
+c++ -std=c++17 -O3 -pthread Trocas14.cpp -o trocas14
+./trocas14 4 0 87
+# Optional independent cross-check using the radius-13 computation
+./trocas14 4 0 87 --restore
+```
+
 
 ## Related work and scope
 

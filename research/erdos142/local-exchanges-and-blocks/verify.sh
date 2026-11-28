@@ -14,7 +14,7 @@ lake env sh -eu -c '
     sources=$1
     objects=$2
     export LEAN_PATH="$objects:${LEAN_PATH:-}"
-    for module in Trocas147 TrocasSeis Blocos147 Dupla147 CopiasPeriodicas Transferencia LinhasIndependentes Paletas147 Exemplos147 PrimosPeriodicos ModulosPeriodicos LinhasPorPeriodo; do
+    for module in Trocas147 TrocasSeis Blocos147 Dupla147 CopiasPeriodicas Transferencia LinhasIndependentes Paletas147 Exemplos147 PrimosPeriodicos ModulosPeriodicos LinhasPorPeriodo Ciclico101 JanelaDupla Certificado32 Intervalo32 Centros101; do
         lean -j 1 -D Elab.async=false -M 6500 -R "$sources" \
             -o "$objects/$module.olean" "$sources/$module.lean"
         leanchecker -v "$module"

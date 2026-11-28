@@ -1,0 +1,100 @@
+Radius 14 deletions, target 14 insertions, fixed seed M in [1,147].
+All 87 leading-site branches terminated with no witness.
+Each row records a completed branch from a run in which no positive answer was found.
+Sites are ordered by descending minimum single-site deletion cost, then by increasing coordinate.
+The 87-site ordering was independently reconstructed by hitting the triples of old positions.
+original = general hitting-set and clique search in Limite.cpp.
+incremental = incrementally maintained hitting-set constraints and clique search.
+restore = incremental search with the consequence of F(13)=11 described in README.md.
+The last two columns are running counters of the individual worker at branch completion.
+Workers may cover overlapping ranges. The counters in these rows must not be summed.
+Root number   First site   Method         Worker nodes   Worker feasibility queries
+     1           95   original              62952                 17651480
+     2           96   original              29871                  9914515
+     3           43   original             120057                 33161384
+     4           49   original             144017                 37551720
+     5           14   original             286941                 64864105
+     6           27   original             289269                 67442155
+     7           35   incremental          206121                 41097062
+     8           45   incremental          147716                 32900815
+     9           47   incremental          219332                 49622976
+    10           51   incremental           38753                 10425275
+    11           53   incremental          143035                 32604379
+    12           55   incremental          159249                 37014604
+    13           59   incremental          105191                 24169151
+    14           68   incremental          385941                 75612685
+    15           84   incremental          298849                 65570332
+    16           87   incremental          272394                 62717053
+    17           88   incremental          250984                 56849788
+    18           90   incremental          376349                 86098277
+    19           94   incremental          317912                 72093052
+    20           98   restore              164177                 37122815
+    21          104   restore              249860                 55874846
+    22          106   incremental           77150                 16910697
+    23          114   incremental          145943                 28665922
+    24           16   incremental           72309                 11583618
+    25           18   incremental          197326                 31243508
+    26           31   incremental          140498                 28205985
+    27           39   incremental          233205                 43372893
+    28           41   incremental          193302                 37221463
+    29           44   incremental          278262                 44702799
+    30           46   incremental          241323                 44976034
+    31           50   incremental           70437                 11264286
+    32           54   incremental           90191                 13313188
+    33           58   incremental           94296                 14087352
+    34           62   incremental          182400                 27516990
+    35           70   incremental          180966                 26974385
+    36           71   incremental          140337                 20413990
+    37           72   incremental          197286                 28545096
+    38           86   incremental          216810                 32531716
+    39           92   incremental          249954                 35920206
+    40           97   incremental          222737                 32861026
+    41          100   incremental          247411                 36940577
+    42          102   incremental          296323                 41689791
+    43          110   incremental          284288                 41797116
+    44          120   incremental          284955                 40187881
+    45          122   incremental          351008                 47809904
+    46          141   incremental          325987                 46722273
+    47           12   incremental          306180                 42381025
+    48           13   incremental          392785                 51939672
+    49           19   incremental          342245                 46069600
+    50           24   incremental          334539                 47677097
+    51           29   incremental          347640                 49012672
+    52           30   incremental          363799                 50442052
+    53           38   incremental          409705                 53511304
+    54           63   incremental          356080                 47348742
+    55           77   incremental          373527                 51295026
+    56           80   incremental          421514                 54456808
+    57           89   incremental          384601                 52127273
+    58           91   incremental          363631                 47915428
+    59          103   incremental          427466                 54888773
+    60          109   incremental          370482                 48365052
+    61          123   incremental          389696                 52454327
+    62          129   incremental          432385                 55182887
+    63          133   incremental          392666                 52634875
+    64          138   incremental          394530                 52749754
+    65            4   incremental          371624                 48432849
+    66            5   incremental          433309                 55234633
+    67            9   incremental          372042                 48458216
+    68           15   incremental          394861                 52768335
+    69           40   incremental          433513                 55245896
+    70           52   incremental          372191                 48465727
+    71           57   incremental          433606                 55250335
+    72           74   incremental          433651                 55252488
+    73           79   incremental          433666                 55253284
+    74           99   incremental          433672                 55253605
+    75          105   incremental          433673                 55253617
+    76          117   incremental          433674                 55253628
+    77          121   incremental          433675                 55253638
+    78          124   incremental          433676                 55253647
+    79          132   incremental          433677                 55253655
+    80          134   incremental          433678                 55253662
+    81          146   incremental          433679                 55253668
+    82           20   incremental          433680                 55253673
+    83           65   incremental          433681                 55253677
+    84          119   incremental          433682                 55253680
+    85          125   incremental          433683                 55253682
+    86          135   incremental          433684                 55253683
+    87          145   incremental          433685                 55253683
+Distinct completed roots: 87/87.
+Conclusion: F(14) <= 13.
