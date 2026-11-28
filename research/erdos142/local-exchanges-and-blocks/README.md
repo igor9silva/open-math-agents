@@ -2,10 +2,74 @@
 
 How many adjacent copies of a residue set must one test to detect every
 modular arithmetic progression of length k? For k ≥ 2, the smallest universal
-answer is **ceil(k/2)**. The same number suffices when each row may independently
-choose a different progression-free subset of a common palette. These results
-give finite lower bounds for the extremal function in Erdős problem 142.
+answer is **ceil(k/2)**. Fixing the period q gives a different answer. At
+q = 101 the smallest test for lengths 99, 100 and 101 uses 50, 2 and 1 copies,
+respectively. The following theorems determine the exact number for every
+period and length, including the version in which rows choose their digits
+independently. They apply to finite constructions for Erdős problem 142.
 Its asymptotic formula remains open. [Problem statement](https://www.erdosproblems.com/142)
+
+## Exact test length for a fixed period
+
+Choose q ≥ 1, k ≥ 2 and h ≥ 1. For a palette D ⊆ {0,…,q−1}, the h copies
+consist of the integers x in [0,hq−1] with x mod q in D. In the uniform test
+one asks whether these integers contain an increasing k-term arithmetic
+progression. The reference test asks whether D contains a k-term progression
+modulo q of nonzero step. Its entries may repeat.
+
+**Theorem.** The two tests agree for every D if and only if **H ≤ h < k**.
+For q = 1 take H = 1. For q ≥ 2 let ℓ be the smallest prime dividing q,
+and set B = q/ℓ. Read the cases in order.
+
+| Condition | Minimum number H of copies |
+| --- | --- |
+| q is prime, q ≥ 5, and k = q−1 | 2 |
+| k > q−B | ceil(k/ℓ) |
+| Otherwise | ceil(k/2) |
+
+For independent fillings the reference property is that every set of
+k-progression-free row indices, filled with arbitrary k-progression-free
+subsets of D in its rows, has a k-progression-free union. The finite test
+asks whether every ordinary k-progression in h full copies stays inside
+one row. It is correct for every palette at exactly the same heights, with
+the additional requirement h ≥ 2 when q ≥ 2 and k ≥ 3. In particular, for
+**k = 4 and every individual q ≥ 2**, precisely h = 2 and h = 3 work in
+both tests. [Uniform theorem](ModulosPeriodicos.lean) · [Independent rows and the four-term corollaries](LinhasPorPeriodo.lean)
+
+| Period q | Length k | Uniform minimum | Independent minimum |
+| --- | --- | --- | --- |
+| 15 | 10 | 5 | 5 |
+| 15 | 11 | 4 | 4 |
+| 101 | 99 | 50 | 50 |
+| 101 | 100 | 2 | 2 |
+| 101 | 101 | 1 | 2 |
+
+**Why a prime factor appears.** A modular step d has an orbit of length
+t = q/g, where g = gcd(d,q). If k ≥ t, the run contains a whole congruence
+class modulo g. If t > k > q−B, then g = 1, since each proper divisor of
+q is at most B ≤ q−B. Taking indices 0,B,…,(ℓ−1)B in the run gives a
+whole class of size ℓ. Thus every long obstruction contains a class of
+size t′ ≥ ℓ. Concatenating h copies of this class gives an ordinary
+progression of length h·t′. The single B-class of size ℓ shows hℓ ≥ k
+is necessary. For independent fillings, at h ≥ 2 a starting point can
+also be chosen to make the ordinary progression cross a row boundary.
+
+**Why the shorter lengths need half as many copies as terms.** Reversing
+a cyclic run gives the upper bound below. When q is odd and k ≤ q−B
+with k ≤ q−2, take the residues whose doubles modulo q are 0,…,k−1.
+The palette contains the length-k modular run of step (q+1)/2. In the
+doubled image, a repeating run would contain a whole class and hence a
+residue at least q−B. An injective run in the interval uses its elements
+in their natural order or its reverse. Both possible orders force a lift
+that needs at least ceil(k/2) copies. For even q use a class of size two.
+[Interval rigidity and prime cases](PrimosPeriodicos.lean)
+
+At k = q−1 for a prime q ≥ 5 a modular obstruction contains all but at
+most one residue. Two copies contain q−1 consecutive sites between missing
+residues. If that run lies inside a row, a step of two gives a run crossing
+the boundary. At h ≥ k even a singleton palette produces a vertical run.
+The fixed-height transfer to the catalogue is `fixed_extremal_transfer` in
+[LinhasPorPeriodo.lean](LinhasPorPeriodo.lean).
 
 ## A periodic test for every progression length
 
@@ -130,13 +194,25 @@ on PATH, run the following from this folder.
 git clone https://github.com/google-deepmind/formal-conjectures.git formal-conjectures
 git -C formal-conjectures switch -c reproduce-erdos142 9097e2f90e66d2f6244209cb1c07f7120d17ec53
 (cd formal-conjectures && lake exe cache get)
-(cd formal-conjectures && lake build +FormalConjecturesForMathlib.Combinatorics.AP.Basic)
+(cd formal-conjectures && lake build +FormalConjecturesForMathlib.Combinatorics.AP.Basic +Mathlib.Data.Finset.Sort +Mathlib.Data.Int.Interval +Mathlib.Data.Int.ModEq +Mathlib.Data.Nat.Prime.Int +Mathlib.RingTheory.Coprime.Lemmas)
 sh verify.sh formal-conjectures
 ```
 
-The script compiles all nine modules and invokes leanchecker on each.
+The script compiles all twelve modules and invokes leanchecker on each.
 The explicit axiom audits report only propext, Classical.choice and Quot.sound.
 The numerical certificates in the Lean files use kernel reduction.
+
+An independent finite calculation compares the inclusion-minimal forbidden
+residue sets for each of the two tests. Equality of these families checks
+all palettes at once. The first command checks 5,883 triples (q,k,h) per
+test, with all 1 ≤ h ≤ k+1, 1 ≤ q ≤ 18 and 2 ≤ k ≤ 2q+3. The second checks
+3,996 triples per test through q = 26 at the threshold and adjacent or
+extreme heights. The universal results follow from the Lean proofs.
+
+```sh
+python3 Periodos.py 18 --every-height
+python3 Periodos.py 26
+```
 
 ```sh
 c++ -std=c++17 -O3 Perfil.cpp -o perfil
@@ -156,6 +232,16 @@ and checks positive answers against every original progression. At radius
 Thread scheduling can change the ordering of the progress lines.
 
 ## Related work and scope
+
+Halbeisen and Halbeisen use the same convention on repeated modular
+terms. Their Theorem 2.2 gives the largest size of a cyclically
+q-progression-free set modulo q as q−q/ℓ and uses the cosets of size ℓ.
+Grynkiewicz, Wang and Zhao recall the classical uniqueness of a progression's
+difference up to sign at lengths 2 through ord(d)−2. The finite-copy question
+here also takes the integer endpoints of each lift into account. The
+piecewise formula for the optimal copy height at every (q,k), and its
+independent-filling counterpart, were not found in the sources examined.
+Priority remains undetermined. [Halbeisen and Halbeisen, §2](https://user.math.uzh.ch/halbeisen/publications/pdf/colmar39.pdf#page=6) · [Grynkiewicz, Wang and Zhao, p. 11](https://math.colgate.edu/~integers/u3/u3.pdf#page=11)
 
 Rabung and Lotts describe concatenation of k−1 copies of cyclic colouring
 certificates. Fox and Hunter use reversal of modular progressions in the proof
