@@ -6,6 +6,8 @@ Let rₖ(n) be the maximum cardinality of a k-progression-free subset of [1,n], 
 
 There is a quantitative form. For every ε > 0 there exists an integer Q ≥ 3 such that, for all sufficiently large N, at most εN integers k < N satisfy Cₖ < 1+1/(Qk). The explicit upper bound Cₖ−1 ≤ 5/(k−7) holds for all k ≥ 8. Together these give upper and lower bounds of order 1/k after discarding a set of arbitrarily small upper density. The lower constant can depend on the discarded density. [Quantitative theorem](lean/DensidadeDaPerda.lean) · [Global upper bound](lean/PerdaDeOrdemInversa.lean)
 
+The proof also gives an explicit rate. If log N ≥ 9, put Q = ⌊√(log N)⌋. The number of k < N with Cₖ < 1+1/(Qk) is at most 10N/log(log N). This also bounds the number of k ≥ 3 with Cₖ = 1. All logarithms are natural. The estimate is informative for very large N. [Double-logarithmic bound](lean/ErroComDoisLogaritmos.lean)
+
 ## Two forced holes and a periodic competitor
 
 Let m be k when k is odd, and k−1 when k is even. A witness that attains every maximum through 3k must omit k and k+m. Up to the second omission every intermediate position except k is forced by a free finite competitor. If q ≥ 3 divides m, the two forced holes have the same residue modulo q. Each of the q residue classes in [1,qk] is a k-term progression. Such a witness must therefore omit at least q+1 positions. [The first two omissions](lean/DuasAusenciasForcadas.lean) · [Collision count](lean/ObstrucaoPorDivisores.lean)
