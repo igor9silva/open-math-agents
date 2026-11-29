@@ -1,0 +1,3 @@
+second 4 cores 10158 canonical 2244 extensions 1851766586
+max second range 4 through 4
+EXHAUSTED target_size 31 pairs 5 visited 22023 anchored cores 10158 canonical 2244 extension nodes 1851766586 witnesses 0

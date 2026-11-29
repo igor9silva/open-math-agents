@@ -1,0 +1,3 @@
+second 21 cores 33874 canonical 1900 extensions 4999229
+atleast second range 21 through 21
+EXHAUSTED target_size 31 pairs 7 visited 90269 anchored cores 33874 canonical 1900 extension nodes 4999229 witnesses 0

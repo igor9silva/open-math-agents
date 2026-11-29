@@ -1,0 +1,5 @@
+WITNESS 1 8 9 10 14 22 23 29 30 32 33 35 39 40 42 43 49 58 61 62 65 68 73 75 78 79 91 93 95 99 100
+WITNESS 1 2 6 8 10 22 23 26 28 33 36 39 40 43 52 58 59 61 62 66 68 69 71 72 78 79 87 91 92 93 100
+second 22 cores 20200 canonical 1108 extensions 3054275
+atleast second range 22 through 22
+EXHAUSTED target_size 31 pairs 7 visited 55789 anchored cores 20200 canonical 1108 extension nodes 3054275 witnesses 2

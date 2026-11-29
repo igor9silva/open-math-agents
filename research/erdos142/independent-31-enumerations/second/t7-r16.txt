@@ -1,0 +1,3 @@
+second 16 cores 63088 canonical 6317 extensions 21732429
+atleast second range 16 through 16
+EXHAUSTED target_size 31 pairs 7 visited 163745 anchored cores 63088 canonical 6317 extension nodes 21732429 witnesses 0

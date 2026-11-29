@@ -1,0 +1,3 @@
+second 27 cores 13045 canonical 301 extensions 1125564
+atleast second range 27 through 27
+EXHAUSTED target_size 31 pairs 7 visited 36543 anchored cores 13045 canonical 301 extension nodes 1125564 witnesses 0

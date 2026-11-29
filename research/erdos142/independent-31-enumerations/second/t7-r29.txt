@@ -1,0 +1,3 @@
+second 29 cores 7222 canonical 153 extensions 654162
+atleast second range 29 through 29
+EXHAUSTED target_size 31 pairs 7 visited 21187 anchored cores 7222 canonical 153 extension nodes 654162 witnesses 0

@@ -1,0 +1,3 @@
+second 23 cores 20486 canonical 770 extensions 3059107
+atleast second range 23 through 23
+EXHAUSTED target_size 31 pairs 7 visited 55763 anchored cores 20486 canonical 770 extension nodes 3059107 witnesses 0

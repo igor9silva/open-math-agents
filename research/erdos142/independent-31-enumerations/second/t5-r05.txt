@@ -1,0 +1,3 @@
+second 5 cores 9575 canonical 2065 extensions 1356523849
+max second range 5 through 5
+EXHAUSTED target_size 31 pairs 5 visited 20785 anchored cores 9575 canonical 2065 extension nodes 1356523849 witnesses 0

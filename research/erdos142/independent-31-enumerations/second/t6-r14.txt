@@ -1,0 +1,3 @@
+second 14 cores 26002 canonical 3110 extensions 142540770
+max second range 14 through 14
+EXHAUSTED target_size 31 pairs 6 visited 61007 anchored cores 26002 canonical 3110 extension nodes 142540770 witnesses 0

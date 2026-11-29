@@ -1,0 +1,22 @@
+exhausted 5 max anchored 128106 canonical 25622 extension nodes 20320865288
+exhausted 6 max anchored 808602 canonical 134799 extension nodes 5878511549
+exhausted 7 max anchored 3482353 canonical 497479 extension nodes 971664873
+exhausted 8 atleast anchored 9812792 canonical 1226688 extension nodes 192207582
+checked 0x9a8016a74412b06e587 max pairs 8 width 76 records 6
+checked 0x9a801ca74412b06e587 max pairs 9 width 76 records 38
+checked 0xa2a4760ed08266c2343 max pairs 10 width 76 records 90
+checked 0x42c59c6802a716e014d1 max pairs 9 width 79 records 20
+checked 0x42c59c6c00a716e014d1 max pairs 8 width 79 records 8
+checked 0x42c59c6c02a616e014d1 max pairs 8 width 79 records 4
+checked 0x704502906416e24e41b7 max pairs 8 width 79 records 2
+checked 0x826a0368c5016629c347 max pairs 9 width 80 records 18
+checked 0x826a0768c50166294347 max pairs 9 width 80 records 20
+checked 0x8a6a036845016629c347 max pairs 8 width 80 records 2
+checked 0x8a6a0368e5012621c347 max pairs 8 width 80 records 2
+checked 0xa0056e150152e285c517 max pairs 8 width 80 records 2
+checked 0xd8396a210b12e1116047 max pairs 8 width 80 records 4
+checked 0x125619091b44c3448ac45 max pairs 8 width 81 records 6
+checked 0x15941d220803972e41703 max pairs 8 width 81 records 4
+checked 0x15941d220813b60e41703 max pairs 8 width 81 records 6
+affine classes 16 labeled sets 161600 extension records 232 widths {76: 3, 79: 4, 80: 6, 81: 3}
+all maximum-pair cases covered True

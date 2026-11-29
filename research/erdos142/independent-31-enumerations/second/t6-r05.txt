@@ -1,0 +1,3 @@
+second 5 cores 72741 canonical 12561 extensions 463866939
+max second range 5 through 5
+EXHAUSTED target_size 31 pairs 6 visited 164631 anchored cores 72741 canonical 12561 extension nodes 463866939 witnesses 0

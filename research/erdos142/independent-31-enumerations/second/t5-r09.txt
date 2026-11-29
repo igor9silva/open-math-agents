@@ -1,0 +1,3 @@
+second 9 cores 7557 canonical 2002 extensions 1406674013
+max second range 9 through 9
+EXHAUSTED target_size 31 pairs 5 visited 16517 anchored cores 7557 canonical 2002 extension nodes 1406674013 witnesses 0

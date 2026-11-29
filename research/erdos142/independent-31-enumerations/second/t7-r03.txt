@@ -1,0 +1,3 @@
+second 3 cores 0 canonical 0 extensions 0
+atleast second range 3 through 3
+EXHAUSTED target_size 31 pairs 7 visited 1 anchored cores 0 canonical 0 extension nodes 0 witnesses 0

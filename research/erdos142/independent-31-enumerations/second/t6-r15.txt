@@ -1,0 +1,3 @@
+second 15 cores 25401 canonical 3202 extensions 120253745
+max second range 15 through 15
+EXHAUSTED target_size 31 pairs 6 visited 59699 anchored cores 25401 canonical 3202 extension nodes 120253745 witnesses 0

@@ -1,0 +1,3 @@
+second 17 cores 3361 canonical 402 extensions 334495779
+max second range 17 through 17
+EXHAUSTED target_size 31 pairs 5 visited 7545 anchored cores 3361 canonical 402 extension nodes 334495779 witnesses 0
