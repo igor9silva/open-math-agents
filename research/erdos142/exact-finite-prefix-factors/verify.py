@@ -14,7 +14,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("project", type=Path, help="prepared formal-conjectures checkout")
     parser.add_argument("--community-sources", type=Path,
-                        help="use a local directory containing the six pinned external .lean files")
+                        help="use a directory containing the pinned external Lean files")
     args = parser.parse_args()
     root = Path(__file__).resolve().parent
     project = args.project.resolve()
@@ -45,8 +45,10 @@ def main():
                                                      cwd=project, text=True).strip()
         for name, _, _ in rows:
             print(f"Checking {name}", flush=True)
+            # The enumeration at width 20 can exceed Lean's 7.5 GB interpreter guard.
+            memory = "16000" if name in {"WagstaffAte20", "IntervaloW21"} else "7500"
             subprocess.run([binaries["lean"], "-j", "1", "-D", "Elab.async=false",
-                            "-M", "7500", "-R", str(build), "-o", str(build / f"{name}.olean"),
+                            "-M", memory, "-R", str(build), "-o", str(build / f"{name}.olean"),
                             str(build / f"{name}.lean")], cwd=project, env=env, check=True)
             subprocess.run([binaries["leanchecker"], "-v", name], cwd=project, env=env, check=True)
     print(f"Compiled and independently replayed all {len(rows)} modules.", flush=True)

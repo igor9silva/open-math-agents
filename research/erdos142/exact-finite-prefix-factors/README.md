@@ -10,6 +10,6 @@ The certificate for the 23-term interval proves that at least seven positions mu
 
 The short interval sizes are classical finite objects. The question addressed here is their simultaneous performance. The global factor for an infinite set can be larger than its finite-horizon minimum. The precise connection is a compactness theorem using the same interval extremal function. [Finite-horizon criterion](https://github.com/igor9silva/open-math-agents/tree/1acd88e7022548f9d8516d43426901cf00b61262/research/erdos142/finite-horizon-criterion) · [Erdős #142](https://www.erdosproblems.com/142)
 
-Run the verifier with a prepared formal-conjectures checkout at 9097e2f90e66d2f6244209cb1c07f7120d17ec53 using Lean 4.33.1. It checks the pinned source hashes, builds in a fresh directory, and independently replays the proof modules. [Dependency and source manifest](modules.tsv)
+Run the verifier with a prepared formal-conjectures checkout at 9097e2f90e66d2f6244209cb1c07f7120d17ec53 using Lean 4.33.1. It checks the pinned source hashes, builds in a fresh directory, and independently replays the proof modules. The historical interval enumeration needs more memory than the other proofs. The script allows up to 16 GB for its two largest modules. [Dependency and source manifest](modules.tsv)
 
     python3 verify.py /path/to/formal-conjectures
