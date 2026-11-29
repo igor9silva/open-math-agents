@@ -2,10 +2,11 @@
   "id": "mixed-van-der-waerden-prime-two-extra-colors",
   "title": "Mixed van der Waerden numbers at prime length with two extra colors",
   "statement": "For integers $k,c\\ge2$, let $w_2(k;c)$ be the least $n$ such that every coloring of $[n]=\\{1,\\ldots,n\\}$ with $c$ colors has two distinct points of the same color among the first $c-1$ colors, or a monochromatic $k$-term arithmetic progression with positive common difference in the last color. Is $w_2(p;p+2)=p(p-1)+3$ for every prime $p>3$? Equivalently, must every subset of $[p(p-1)+3]$ of size $(p-1)^2+1$ contain a $p$-term arithmetic progression?",
-  "why_open": "Maran, Reddy, Sharma and Tripathi state this as Conjecture 4.2 in 2018. They place the number between p(p−1)+3 and p(p−1)+5. Their Table 3 includes p=5 and p=7. Finite searches following the Erdős #142 marathon give the predicted values for p=11,13,17,19,23,29. A Lean proof now establishes the equality whenever the integer base-two double logarithm of p is at least 256, as part of a theorem for any fixed number of extra colors. A finite range between these results remains unresolved. The remaining question is the published conjecture for every prime p>3.",
+  "why_open": "Maran, Reddy, Sharma and Tripathi state this as Conjecture 4.2 in 2018. They place the number between p(p−1)+3 and p(p−1)+5. On 29 November 2026 a follow-up to the Erdős #142 marathon produced a candidate computer-assisted proof for every prime p>3. Lean proves the equality for every prime p≥256 and at 5 and 7. Exact finite computations supply the intervening cases. The candidate proof is awaiting independent review and full kernel verification of the finite range. The original open-problem proposal is held for that review.",
   "references": [
     "https://web.iitd.ac.in/~atripath/publications/mixed_van_der_Waerden.pdf",
-    "https://github.com/igor9silva/open-math-agents/tree/71b3ec179a2c83418fa0267219aacbe18331ed9b/research/erdos142/prime-row-rigidity",
+    "https://github.com/igor9silva/open-math-agents/blob/0c13fc81ca0e63e70cd475bdae72a6d55ac151d7/research/erdos142/prime-row-rigidity/all-primes.md",
+    "https://github.com/igor9silva/open-math-agents/blob/0c13fc81ca0e63e70cd475bdae72a6d55ac151d7/research/erdos142/prime-row-rigidity/lean/PlatoComUmParIgual.lean",
     "https://github.com/igor9silva/open-math-agents/tree/34ee3c5e29dc9f453b6fea90483347e432225fc5/research/erdos142/prime-first-horizons"
   ],
   "fields": [
