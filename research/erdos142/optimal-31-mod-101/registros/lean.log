@@ -1,0 +1,25 @@
+'Erdos142Classes.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Classes.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Classes.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Representantes101
+'Erdos142ClassOrbits.family_161600' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Orbitas101
+'Erdos142Centres31.five_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Centres31.sparse_or_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Centros31
+'Erdos142Classification.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Classification.classification_of_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Normaliza31
+'Erdos142ClassTransfer.transfer_76' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TransferenciaClasses
+'Erdos142Exchanges.exchange_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TrocasClasses101
+'Erdos142Rigidity.rigid_70700' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FamiliaRigida
+'Erdos142Widths.sharp_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Larguras101
+'Erdos142FiberBounds.fixed_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142FiberBounds.prefix_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Fibras101
+'Erdos142PrefixProfile.profile_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Perfil101

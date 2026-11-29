@@ -1,0 +1,4 @@
+pairs 5 slices 1 visits 1 anchored 0 canonical 0 extensions 0 witnesses 0
+pairs 6 slices 2 visits 176738 anchored 78211 canonical 13637 extensions 652878277 witnesses 0
+pairs 7 slices 4 visits 2904000 anchored 1213521 canonical 210783 extensions 844718343 witnesses 562
+verified slices 7 missing 140 full expected raw witness count 1222
