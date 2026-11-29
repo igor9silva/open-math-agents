@@ -4,8 +4,10 @@ In the cyclic group of order 101 the maximum size of a set avoiding a four-term
 arithmetic progression with nonzero step is **31**. This is a finite
 computer-assisted result. Lean checks a set of size 31 and proves the
 reduction of every possible counterexample to one explicit finite search.
-The exhaustive upper-bound computation runs in C++. The independent Python
-audit tests the search roots directly. The July 2026 TheoremDB record for
+The exhaustive upper-bound computation runs in C++. An independent Python audit tests the search roots directly. A separate
+C++ implementation also excluded every 32-set. Lean proves that every free
+31-set has trivial affine stabilizer and constructs 10,100 distinct free
+31-sets from a single example. The July 2026 TheoremDB record for
 these exact parameters gave the interval 30 through 67.
 [TheoremDB P2622](https://theoremdb.org/statements/P2622/) · [Halbeisen and Halbeisen](https://doi.org/10.4171/EM/16)
 
@@ -28,7 +30,8 @@ four-term arithmetic progression. The checks below concern the same finite extre
 | **α = 31** | Lean lower bound and normalization, exhaustive C++ upper bound, Python audit of the six-pair roots |
 | 31 ≤ α ≤ 51 | Lean kernel, including the required 32-site interval upper bound |
 | α ≤ 39 if r₄(140) ≤ 57 | Lean kernel verifies the implication. Cariboni's published table reports r₄(140) = 57. |
-| Every example of size at least 31 has trivial affine stabilizer | Exhaustive C++ search over subgroup orbits, followed by the group argument below |
+| Every free 31-set has trivial affine stabilizer | Lean kernel, with all symmetry certificates replayed |
+| 10,100 distinct free 31-sets | Lean proof that all translations and invertible scalings of the witness give distinct sets |
 
 The independent TheoremDB research packet dated 25 July 2026 records 30 ≤ α ≤ 67.
 The witness and the exhaustive exclusion determine that recorded finite problem.
@@ -115,6 +118,22 @@ c++ -std=c++17 -O3 Simetria101.cpp -o simetria101
 ./simetria101 --core 32 8
 ```
 
+A second implementation independently completed the upper bound with a
+different root enumeration and a different way of checking each extension.
+`Simetria101.cpp` branches on including or excluding radius orbits and
+rebuilds the compatibility graph at each node. It excluded unrestricted
+32-sets with at least seven opposite pairs, then separately excluded all
+32-sets whose maximum is six. For the latter, all 49 possible second
+radii were accounted for. Both implementations report 134,799 canonical
+six-pair cores and 2,631,610,351 extension nodes in capped mode. A separate
+build with GCC 14.2.0 reproduced all 497,479 capped seven-pair cases.
+[Full coverage of the second implementation](reconferencia-101.txt)
+
+```sh
+./simetria101 --core 32 7
+./simetria101 --max-core 32 6 2 50
+```
+
 **Conditional upper endpoint.** Write s for the number of marks. Take a
 nonzero step and read 140 consecutive terms in that affine order. Any
 ordinary four-term progression of positions in this window has positive
@@ -159,6 +178,42 @@ The multiplier has order dividing 100, so its cyclic subgroup contains a
 subgroup of order 2 or 5. Therefore a free set with at least 31 points admits
 only the identity affine symmetry. This last exhaustive computation is in C++.
 [Enumerator](Simetria101.cpp) · [Complete output and maximizing sets](simetria-101.txt)
+
+**Exact symmetry result in Lean.** Multiplication by 95 has order five modulo
+101. Its twenty nonzero orbits have five points each. A free set closed
+under this multiplication contains at most five orbits and possibly zero.
+A checked example attains 26. The proof tree splits on membership of an orbit.
+Each terminal node specifies an original progression in required orbits or
+has at most five possible orbits left. The complete certificate has 1,669
+splits, 1,053 progression leaves and 617 cardinality leaves.
+
+For any nonzero multiplier whose fourth power differs from 1, some power is
+95. After translating its fixed point to zero, any free set preserved by
+the corresponding affine map therefore has at most 26 points. A nonidentity
+affine symmetry of a free set of at least 27 points must consequently imply
+a reflection. In proving this last step Lean also excludes nonzero translations
+and checks the fourth roots of unity in the finite field.
+[Order-five bound and affine reduction](Quintas101.lean) · [Orbit certificate](CertificadoQuintas.lean)
+
+For a reflection-stable 31-set, translate the center to zero and scale one
+noncentral mark to 1. The resulting set is closed under negation, so it also
+contains −1. Its nonzero marks pair off. Its odd cardinality forces zero to
+be marked and yields fifteen positive offsets in 1,…,50. A second certificate
+proves that including 0 and ±1 allows at most fourteen opposite pairs.
+The tree checks 131,353 binary splits, 83,476 progression leaves and 47,878
+cardinality leaves. The data store a prefix traversal in 16-bit words.
+Every branch is validated by the Lean kernel. A soundness proof tracks the
+number of offsets still allowed and lifts each failing leaf to the original
+cyclic group. Python also independently replays both trees using ordinary sets.
+[Reflection certificate](CertificadoReflexao.lean) · [Kernel-checked branches](ConferenciaReflexao.lean) · [Independent Python replay](VerificaArvores101.py)
+
+Thus every free set of size 31 has trivial stabilizer in the affine group.
+Lean proves that applying all 101 translations and 100 nonzero scalings to
+the 31-set gives **10,100 distinct free sets**. These form a single affine
+orbit. The number of inequivalent extremal configurations remains open in
+this research. This symmetry theorem and the family construction use only
+the standard Lean axioms and do not require the C++ upper-bound decision.
+[Affine stabilizer and family of size 10,100](Reflexao101.lean)
 
 **How close could a 32-set be to a symmetric set?** For a center c, count the
 unordered distinct pairs {c−u,c+u} in the marked set. Any set of 32 residues,
@@ -381,17 +436,18 @@ on PATH, run the following from this folder.
 git clone https://github.com/google-deepmind/formal-conjectures.git formal-conjectures
 git -C formal-conjectures switch -c reproduce-erdos142 9097e2f90e66d2f6244209cb1c07f7120d17ec53
 (cd formal-conjectures && lake exe cache get)
-(cd formal-conjectures && lake build +FormalConjecturesForMathlib.Combinatorics.AP.Basic +Mathlib.Data.Finset.Sort +Mathlib.Data.Int.Interval +Mathlib.Data.Int.ModEq +Mathlib.Data.Nat.Prime.Int +Mathlib.RingTheory.Coprime.Lemmas +Mathlib.Algebra.BigOperators.Group.Finset.Piecewise +Mathlib.Algebra.BigOperators.Group.Finset.Sigma +Mathlib.Algebra.Order.BigOperators.Group.Finset +Mathlib.Data.ZMod.Basic +Mathlib.Combinatorics.Additive.Energy +Mathlib.Algebra.Field.ZMod +Mathlib.Algebra.GroupWithZero.Units.Equiv +Mathlib.Tactic.LinearCombination)
+(cd formal-conjectures && lake build +FormalConjecturesForMathlib.Combinatorics.AP.Basic +Mathlib.Data.Finset.Sort +Mathlib.Data.Int.Interval +Mathlib.Data.Int.ModEq +Mathlib.Data.Nat.Prime.Int +Mathlib.RingTheory.Coprime.Lemmas +Mathlib.Algebra.BigOperators.Group.Finset.Piecewise +Mathlib.Algebra.BigOperators.Group.Finset.Sigma +Mathlib.Algebra.Order.BigOperators.Group.Finset +Mathlib.Data.ZMod.Basic +Mathlib.Combinatorics.Additive.Energy +Mathlib.Algebra.Field.ZMod +Mathlib.Algebra.GroupWithZero.Units.Equiv +Mathlib.Tactic.LinearCombination +Mathlib.Data.Fin.Basic +Mathlib.Data.Nat.Basic +Mathlib.Algebra.BigOperators.Group.Finset.Basic)
 sh verify.sh formal-conjectures
 ```
 
-The script compiles all eighteen modules and invokes leanchecker on each.
+The script compiles all twenty-three modules and invokes leanchecker on each.
 The explicit axiom audits report only propext, Classical.choice and Quot.sound.
 The numerical certificates in the Lean files use kernel reduction.
 The following independent programs use Python 3 and a C++17 compiler.
 
 ```sh
 python3 Verifica101.py
+python3 VerificaArvores101.py
 c++ -std=c++17 -O3 Simetria101.cpp -o simetria101
 ./simetria101
 ```

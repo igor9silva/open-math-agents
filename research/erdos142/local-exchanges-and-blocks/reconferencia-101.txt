@@ -1,0 +1,105 @@
+Separate recomputation of every center case with Simetria101.cpp.
+This implementation decides each next-point compatibility graph from the
+current set at every search node. Its root enumeration uses an include/exclude
+pivot search. The other verifier lists orbit subsets in increasing order and
+updates each compatibility graph from its parent.
+
+For maximum 6, the second radius partitions the roots into the 49 disjoint
+cases below, labelled by j. A single complete reproduction command is
+./simetria101 --max-core 32 6 2 50
+Each row below was checked against the independently generated core totals.
+The columns count the anchored cores, their representatives, and the extension
+nodes visited for this value of j.
+ j     anchored   canonical       nodes
+ 2        87528       23903    523657275
+ 3            0           0            0
+ 4        78211       13637    293817075
+ 5        72741       12561    208531887
+ 6        70316       13437    265213729
+ 7        58736       11049    215448391
+ 8        51456        9934    195007802
+ 9        52529       10373    179713578
+10        40471        6775    140000439
+11        36812        6728    128002726
+12        35696        5886    116841186
+13        29351        3660     66907285
+14        26002        3110     63348959
+15        25401        3202     53221386
+16        18785        2246     40937162
+17        17616        1630     30616974
+18        16474        1187     18752949
+19        13569        1121     18430182
+20        11412         907     14324781
+21        11261         882     12218870
+22         7695         594      8452358
+23         7396         371      7122488
+24         6780         350      6828543
+25         5132         387      7566337
+26         6211         297      5828604
+27         5227         163      3032108
+28         3308          92      1581935
+29         3372         122      2461936
+30         2500          29       388390
+31         1546          45       790461
+32         1605          78      1398334
+33         1257          38      1079349
+34            0           0            0
+35          855           2        42461
+36          577           2        16557
+37          297           0            0
+38          249           1        27854
+39          136           0            0
+40           48           0            0
+41           33           0            0
+42           10           0            0
+43            1           0            0
+44            0           0            0
+45            0           0            0
+46            0           0            0
+47            0           0            0
+48            0           0            0
+49            0           0            0
+50            0           0            0
+Totals: 808602 134799 2631610351
+All 49 ranges finished with no 32-set satisfying the cap of six.
+
+$ ./simetria101 --core 32 7
+EXHAUSTED target_size 32 pairs 7 visited 8581909 anchored cores 3482353 canonical 497479 extension nodes 835017930
+$ ./simetria101 --core 32 8
+EXHAUSTED target_size 32 pairs 8 visited 26590289 anchored cores 9812792 canonical 1226688 extension nodes 84795926
+The unrestricted seven-pair computation also covers every larger multiplicity.
+Thus this second implementation alone excludes all 32-sets together with
+the six-pair lemma. Its eight-pair run provides an additional cross-check.
+
+Unrestricted six-pair rerun with the public source and the dump mode enabled.
+EXHAUSTED size 32 pairs 6 mode atleast range [0,134799) completed 134799 nodes 6231006213
+
+GCC 14.2.0 replay of the seven-pair maximum case.
+EXHAUSTED size 32 pairs 7 mode max range [0,497479) completed 497479 nodes 439588311
+
+Symmetry results verified entirely in Lean 4.33.1.
+The fifth-root subgroup has maximum 26. Every free 31-set has trivial
+affine stabilizer, and the checked witness has 10,100 distinct free affine
+images. These statements do not depend on the unrestricted C++ upper bound.
+The five supplementary modules were compiled and replayed with leanchecker.
+
+'Erdos142Fifths.affine_upper_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Fifths.reflection_of_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Fifths.order_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Fifths.upper_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Fifths.attained_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Fifths.exact_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Quintas101
+replaying CertificadoReflexao
+'Erdos142Mirror.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ConferenciaReflexao
+'Erdos142Mirror.family_10100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Mirror.no_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Mirror.trivial_affine_stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Reflexao101
+
+Independent reconstruction of both proof trees in Python.
+Order-five symmetry
+splits 1669 progression leaves 1053 cardinality leaves 617
+Reflection with zero and an anchored opposite pair
+splits 131353 progression leaves 83476 cardinality leaves 47878
