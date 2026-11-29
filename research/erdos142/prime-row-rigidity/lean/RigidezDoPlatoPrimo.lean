@@ -57,13 +57,11 @@ theorem transversal_cost {p j t : ℕ} {H : Finset ℕ} (prime : p.Prime) (hj : 
     _ ≤ (K^j*D)*T := Nat.mul_le_mul M growth
     _ = _ := by ring
 
-/-- Fixed-offset prime plateau, with an elementary explicit threshold. -/
-theorem fixed_prime_plateau {p j : ℕ} (prime : p.Prime) (hj : 1 ≤ j)
-    (large : 2^(2^(64*(j+1))) ≤ p) : r p (p*(p-1)+j)=(p-1)^2 := by
+theorem plateau_of_no_transversal {p j : ℕ} (prime : p.Prime)
+    (no : ∀ H : Finset ℕ,H ⊆ Icc 1 ((p-1)*p+j) → hits p ((p-1)*p+j) H → H.card ≤ p+j-2 → False) :
+    r p (p*(p-1)+j)=(p-1)^2 := by
   let N := (p-1)*p+j
   have hp := prime.two_le
-  have jp : j ≤ p := by
-    have a := Nat.lt_two_pow_self (n:=64*(j+1));have b := Nat.lt_two_pow_self (n:=2^(64*(j+1)));omega
   have mono := ProgressionProduct.maxCard_monotone p (show start p ≤ N by dsimp [N,start];omega)
   change r p (start p) ≤ r p N at mono;rw [start_value prime] at mono
   rw [mul_comm p (p-1)];change r p N=(p-1)^2
@@ -89,6 +87,15 @@ theorem fixed_prime_plateau {p j : ℕ} (prime : p.Prime) (hj : 1 ≤ j)
   have id_ := congrArg ((p-1)*·) (show p-1+1=p by omega)
   simp only [Nat.mul_add,Nat.mul_one,←pow_two] at id_
   have cheap : H.card ≤ p+j-2 := by dsimp only [N] at part;omega
+  exact no H fit hit cheap
+
+/-- Fixed-offset prime plateau, with an elementary explicit threshold. -/
+theorem fixed_prime_plateau {p j : ℕ} (prime : p.Prime) (hj : 1 ≤ j)
+    (large : 2^(2^(64*(j+1))) ≤ p) : r p (p*(p-1)+j)=(p-1)^2 := by
+  have jp : j ≤ p := by
+    have a := Nat.lt_two_pow_self (n:=64*(j+1));have b := Nat.lt_two_pow_self (n:=2^(64*(j+1)));omega
+  apply plateau_of_no_transversal prime
+  intro H fit hit cheap
   have root := (Nat.lt_succ_sqrt p).le
   exact impossible_cost hj large (transversal_cost prime hj jp root fit hit cheap)
 

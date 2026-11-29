@@ -25,12 +25,24 @@ theorem split_first_exception {p u v : ℕ} {H : Finset ℕ} (pos : (exceptions 
       exact mem_erase.mpr ⟨by omega,mem_filter.mpr ⟨mem_Ico.mpr ⟨by omega,up⟩,bad⟩⟩
     exact (card_le_card smaller).trans_lt (card_erase_lt_of_mem first)
 
-theorem near_band_bound {p N R J u m v b g : ℕ} {H : Finset ℕ}
-    (prime : p.Prime) (Rp : R < p) (fits : R*p ≤ N) (um : u ≤ m) (mv : m < v) (vR : v ≤ R)
+/-- A uniform upper bound for the lengths of two exact bands at distinct columns.
+Quantifying over all transversals permits temporary completion of a column. -/
+def BandFee (p N R T : ℕ) : Prop :=
+  ∀ {u A B e J b g : ℕ} {H : Finset ℕ}, u+A+e+B ≤ R → hits p N H → H.card ≤ R+J →
+    1 ≤ b → b ≤ p → 1 ≤ g → g ≤ p → b ≠ g →
+    (∀ i,i < A → (u+i)*p+b∈H) → (∀ i,i < B → (u+A+e+i)*p+g∈H) →
+    min A B ≤ 4*(e+J+3)+2*(e+J+1)*T
+
+theorem divisor_band_fee {p N R : ℕ} (prime : p.Prime) (Rp : R < p) (fits : R*p ≤ N) :
+    BandFee p N R (divisorBound (2*p^2)) :=
+  fun {_ _ _ _ _ _ _ _} => shorter_run_bound prime Rp fits
+
+theorem near_band_bound {p N R J u m v b g T : ℕ} {H : Finset ℕ}
+    (bound : BandFee p N R T) (um : u ≤ m) (mv : m < v) (vR : v ≤ R)
     (hit : hits p N H) (budget : H.card ≤ R+J) (bl : 1 ≤ b) (bp : b ≤ p)
     (gl : 1 ≤ g) (gp : g ≤ p) (distinct : b ≠ g) (left : ∀ i,u ≤ i → i < m → i*p+b∈H) :
     let B := (missing p H g (m+1) v).card
-    min (m-u) (v-(m+1)) ≤ 4*(B+J+4)+2*(B+J+2)*divisorBound (2*p^2) := by
+    min (m-u) (v-(m+1)) ≤ 4*(B+J+4)+2*(B+J+2)*T := by
   classical
   let bad := missing p H g (m+1) v
   let A := bad.image (fun i => i*p+g)
@@ -45,20 +57,18 @@ theorem near_band_bound {p N R J u m v b g : ℕ} {H : Finset ℕ}
     by_cases h : i*p+g∈H
     · exact inside h
     · exact mem_union_right _ (mem_image_of_mem _ (mem_filter.mpr ⟨mem_Ico.mpr ⟨mi,iv⟩,h⟩))
-  have res := shorter_run_bound (u:=u) (A:=m-u) (B:=v-(m+1)) (e:=1) prime Rp fits (by omega)
+  have res := bound (u:=u) (A:=m-u) (B:=v-(m+1)) (e:=1) (by omega)
     newhit newbudget bl bp gl gp distinct
     (fun i hi => inside (left _ (by omega) (by omega))) (fun i hi => rhs _ (by omega) (by omega))
   dsimp only;change min _ _ ≤ 4*(bad.card+J+4)+2*(bad.card+J+2)*_ 
-  convert res using 1 <;> ring
+  convert res using 1;ring
 
-theorem concentration {p N R J t : ℕ} {H : Finset ℕ} (prime : p.Prime) (Rp : R=p-1)
-    (fits : R*p ≤ N) (hit : hits p N H) (budget : H.card ≤ R+J) (root : p ≤ t*t) :
-    let T := divisorBound (2*p^2)
+theorem concentration_of_fee {p N R J t T : ℕ} {H : Finset ℕ} (prime : p.Prime) (Rp : R=p-1)
+    (fits : R*p ≤ N) (hit : hits p N H) (budget : H.card ≤ R+J) (root : p ≤ t*t) (bound : BandFee p N R T) :
     let Q := 8*(t+(J+1)+1)
     let W := Q+J+4
     ∃ c,1 ≤ c ∧ c ≤ p ∧ (missing p H c 0 R).card+W ≤ (8*(T+1))^J*(2*W) := by
   classical
-  let T := divisorBound (2*p^2)
   let K := 8*(T+1)
   let Q := 8*(t+(J+1)+1)
   let W := Q+J+4
@@ -114,7 +124,7 @@ theorem concentration {p N R J t : ℕ} {H : Finset ℕ} (prime : p.Prime) (Rp :
             rw [no_missing all,card_empty] at cutB
             by_cases same : b=g
             · subst b;exact final_ gl gp (cheap (by dsimp only [B];omega))
-            · have meet := near_band_bound prime (show R<p by omega) fits um mv vR hit budget bl bp gl gp same all
+            · have meet := near_band_bound bound um mv vR hit budget bl bp gl gp same all
               change min (m-u) (v-(m+1)) ≤ 4*(B+J+4)+2*(B+J+2)*T at meet
               have grow {C : ℕ} (fee : C ≤ B+1+min (m-u) (v-(m+1))) : C+W ≤ K*(B+W) := by
                 have wj : J+4 ≤ W := by dsimp only [W];omega
@@ -128,6 +138,15 @@ theorem concentration {p N R J t : ℕ} {H : Finset ℕ} (prime : p.Prime) (Rp :
           have large := Nat.mul_le_mul_right (2*W) power
           refine ⟨c,c1,cp,?_⟩;dsimp only [W] at *;omega
   exact each J 0 R (Nat.zero_le _) le_rfl (exceptional_budget prime.pos fits hit budget)
+
+theorem concentration {p N R J t : ℕ} {H : Finset ℕ} (prime : p.Prime) (Rp : R=p-1)
+    (fits : R*p ≤ N) (hit : hits p N H) (budget : H.card ≤ R+J) (root : p ≤ t*t) :
+    let T := divisorBound (2*p^2)
+    let Q := 8*(t+(J+1)+1)
+    let W := Q+J+4
+    ∃ c,1 ≤ c ∧ c ≤ p ∧ (missing p H c 0 R).card+W ≤ (8*(T+1))^J*(2*W) := by
+  have hp := prime.two_le
+  exact concentration_of_fee prime Rp fits hit budget root (divisor_band_fee prime (by omega) fits)
 
 #print axioms concentration
 end Erdos142PrimeRigidity
