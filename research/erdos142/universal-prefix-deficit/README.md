@@ -6,6 +6,17 @@ Write rₖ(n) for the largest cardinality of a subset of {1,…,n} containing no
 
 The statement holds for finite and infinite A. Equivalently, even inside [1,k²] it is impossible to optimize every prefix with one set. The least factor Cₖ by which a single infinite free set can approximate every prefix optimum satisfies **Cₖ ≥ 1+1/k²**. This resolves the exceptional-length question in our earlier density estimate. The main fixed-k asymptotic formula asked for in Erdős #142 remains open. [Final Lean theorems](lean/NenhumComprimentoAtingeTudo.lean) · [Earlier density theorem](https://github.com/igor9silva/open-math-agents/tree/2ee871335cf8fd8da0b49bb1d316caeb7ab425a9/research/erdos142/simultaneous-loss-density) · [Project statement and status](https://lefttosolve.com/p/Erdos142.erdos_142)
 
+## First incompatible horizon
+
+Let F(k) be the least H for which every k-progression-free set misses a prefix maximum somewhere by H. Write m for the odd member of {k−1,k}, and q for the least prime divisor of m. The first horizon satisfies
+
+    q(k−1) < F(k) ≤ qk     (k ≥ 3, k ≠ 4),
+    F(4) = 13,             F(k)/(kq) → 1 as k → ∞.
+
+For example, 120 < F(25) ≤ 125. The limit ranges over all lengths. At prime lengths the scale is quadratic. At lengths with odd member divisible by 3 it is linear. [Definition, bounds and four-term value](lean/PrimeiroHorizonteIncompativel.lean) · [Formal limit](lean/AssintoticaDoPrimeiroHorizonte.lean)
+
+The lower bound constructs a single maximizer for every n ≤ q(k−1). For odd k=m, keep the nonmultiples of m. Each possible step is less than q and coprime to m, so any m-term progression would meet a multiple. Disjoint consecutive m-blocks give the matching count rₖ(n)=n−⌊n/m⌋. For even k=m+1, remove 1+jm for 1 ≤ j < q. Here rₖ(n)=n−⌊(n−1)/m⌋ for 1 ≤ n ≤ qm. To bound the number of holes, we formalize the induction of Landman, Robertson and Culver, §3, II(i), in translated intervals. For any j < q, every interval of length jm+1 needs at least j holes. The construction and its upper bounds give a consistent family of optima. The upper bound on F(k) then follows from the incompatible constructions below. For k=4 a witness attains every optimum through 12, but the maxima at 5 and 13 are incompatible. [Interval induction](lean/LacunasNoLimiarDeLandman.lean) · [Simultaneous constructions](lean/PrefixosExatosAteOPrimeiroDivisor.lean) · [Landman, Robertson and Culver, §3](https://arxiv.org/abs/math/0507019)
+
 ## Prime lengths and their successors
 
 If k = p ≥ 3 is prime, an exact prefix optimizer must follow the classical greedy p-Stanley sequence, shifted to start at 1. Its p²-prefix has (p−1)² elements. Delete the multiples p,2p,…,(p−1)p and the points at distances 2,…,p−1,p+1 from p². The remaining set has at least (p−1)²+1 points and is still free. A step other than p must meet one of the deleted multiples unless the progression ends at p², where the boundary deletions suffice. For step p each residue contains a deletion. For every n ≤ p(p−1), the nonmultiples of p attain the exact value rₚ(n)=n−⌊n/p⌋ simultaneously. Hence the first incompatible horizon is greater than p(p−1) and at most p². In particular the quadratic order of the universal bound is necessary along primes. The prime factor bound improves to 1+1/(p−1)². [Prime construction](lean/UmaTrocaNoQuadradoPrimo.lean) · [Prime bracket and factor](lean/PrimeiroDefeitoNosPrimos.lean)
