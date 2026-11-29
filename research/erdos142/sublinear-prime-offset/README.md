@@ -1,10 +1,34 @@
-# A sublinear correction at prime lengths
+# Prime grids, sublinear prefix offsets and unbounded surplus
 
 Let rₚ(n) be the largest size of a p-term arithmetic-progression-free subset of [1,n], with nonzero integer difference. At an odd prime p write w=p(p−1), b=(p−1)². A previous kernel-checked reduction identifies F(p), the first incompatible simultaneous prefix horizon, with the least n≥w satisfying rₚ(n)>b. We prove, with a Lean kernel verification, that
 
     F(p) = p(p−1) + o(p)  as p tends to infinity through primes.
 
 Thus for every fixed ε>0 and all sufficiently large primes p, the lower bound (p−1)²+c in Maran, Reddy, Sharma and Tripathi's Theorem 2.1 is strict for all c≥(1+ε)p. The endpoint F(p) and the equivalence are specific to prime lengths. This result concerns intervals whose endpoint varies with p and leaves the fixed-length asymptotic question of Erdős #142 open. [Formal reduction](https://github.com/igor9silva/open-math-agents/blob/34ee3c5e29dc9f453b6fea90483347e432225fc5/research/erdos142/prime-first-horizons/lean/LimiarDeMaranNoPlato.lean) · [Maran et al., 2018](https://web.iitd.ac.in/~atripath/publications/mixed_van_der_Waerden.pdf)
+
+## More than one extra point
+
+For any fixed nonnegative integer m and integer R ≥ 4, every sufficiently large prime p has the following property, uniformly over **every integer k ≥ p**:
+
+    rₖ((k−1)p + ⌊p/R⌋) ≥ (k−1)(p−1) + m.
+
+In particular, for p-term progressions the surplus over (p−1)² tends to infinity at each fixed positive fraction of an additional row. The mixed-number consequence is uniform as well. For every ε>0 and every fixed m, for all sufficiently large primes p, every k ≥ p and every c ≥ (1+ε)k satisfy
+
+    w₂(k;c) ≥ (k−1)(p−1) + c + m.
+
+Finally, for lengths immediately following primes we obtain **F(p+1) = p² + o(p)**. These statements and the explicit one-point bound below were checked in Lean. [Uniform construction](lean/GanhoIlimitadoNaGrade.lean) · [Divergence and mixed numbers](lean/ExcessoNosNumerosMistos.lean) · [Prime successors](lean/HorizonteDosSucessoresPrimos.lean)
+
+### Restoring several multiples
+
+Write j=⌊p/R⌋. Keep the old missing multiples of p up to (k−1−m)p, and restore the last m multiples x=cp with k−m ≤ c ≤ k−1. Reserve a separate band of 8s columns for each restored point, where K=16R(m+1) and s=⌊p/K⌋. The bands lie inside [1,j]. One missing site in each of the first j columns will take care of step p. For steps d<p, the first p sites of a k-term progression meet a multiple of p. If it is a restored multiple, its band must block the progression. The interval is short enough that steps greater than p are impossible.
+
+In each band with column indices left+1 through left+8s, reserve two columns for small steps. Set D=2mK+1 and T=D!. Take b to be the first positive multiple of T above left, and g=b+T+(p mod T). For sufficiently large p, b<g≤left+3s. At x+b and x−(p−g) put two missing points. For every d≤D both displacements are divisible by d, and in units of d their sum is at most p. Every k-term progression of step d containing x therefore meets at least one. [Two-column divisibility lemma](lean/DuasGuardasNaFaixa.lean)
+
+For larger d use the last 4s columns in the same band. Choose Q fixed so the grouped steps number at most s, using the factorial sieve below. Match as in the one-point proof, taking h=⌊p/(4Q)⌋. After deleting at most one column per matched group, at least s columns remain. The incidence estimate gives at most E unmatched groups, for a constant E depending on K and Q, since p³ < (E+1)s h². Each unmatched group yields at most Q separately assigned steps. A multiplier 1≤l≤p−1−s misses at most s nonzero residues under multiplication by −d. For large p there are more than s unused columns even after those exceptional assignments. Every d≥2 thus has a suitable missing point x−ld in its band, with l≤p−1−s. These points remain positive because c≥p−m and s≥m. [Matching in an arbitrary band](lean/FaixaDeMultiplicadores.lean) · [Realizing the displacements](lean/DistanciasEmFaixas.lean)
+
+For d>D there are at most s steps beyond x in the interval: the remaining distance is at most mp≤s(D+1). A progression through x therefore has at least k−1−s steps before x and contains its assigned missing point. Complete each unused column with its top point (k−1)p+b₀. At most k−1−m+j sites have been omitted, which leaves the claimed number. [Checking an individual band](lean/CentroEmUmaFaixa.lean) · [Assembling disjoint bands](lean/ReuneAsFaixas.lean)
+
+For mixed numbers, test the last color at n=(k−1)(p−1)+c+m−1. When c≥k+⌊p/R⌋ the construction already fits, so n−rₖ(n)<c. The remaining c−1 colors can each be assigned to one of those omitted points. For successor lengths k=p+1 a common maximizer through p² must omit 1+vp for 1≤v<p. At p²+j, j−1 other residue classes contain complete step-p progressions, forcing j−1 further omissions. This bounds its count by p(p−1)+2. The construction with m=3 exceeds that bound. The lower side follows from the previously checked simultaneous optimizer through p²+2. [Successor argument](lean/HorizonteDosSucessoresPrimos.lean) · [Classical mixed-number setting](https://web.iitd.ac.in/~atripath/publications/mixed_van_der_Waerden.pdf)
 
 ## Compressing the steps
 
