@@ -41,8 +41,8 @@ theorem slice_cost {p N : ℕ} {H : Finset ℕ} (pp : 0 < p) (hit : hits p N H)
   apply old.trans (card_le_card ?_)
   intro y hy;obtain ⟨mem,lo,hi⟩ := mem_filter.mp hy;exact mem_filter.mpr ⟨mem,lo,by omega⟩
 
-theorem slice_budget {p N A j v : ℕ} {H : Finset ℕ} (pp : 0 < p) (hit : hits p N H)
-    (space : (p-1)*p ≤ N) (budget : H.card ≤ p+j-2) (fits : v+A*p ≤ N) (hj : 1 ≤ j)
+theorem slice_budget_rows {R p N A j v : ℕ} {H : Finset ℕ} (pp : 0 < p) (hit : hits p N H)
+    (space : R*p ≤ N) (budget : H.card ≤ R+j-1) (fits : v+A*p ≤ N) (hj : 1 ≤ j)
     {anchors : Finset ℕ} (incl : anchors ⊆ sliceH H v (v+A*p)) (count : anchors.card=A) :
     (sliceH H v (v+A*p) \ anchors).card ≤ j := by
   classical
@@ -66,9 +66,9 @@ theorem slice_budget {p N A j v : ℕ} {H : Finset ℕ} (pp : 0 < p) (hit : hits
   have sub : (L ∪ W) ∪ T ⊆ H := union_subset (union_subset (filter_subset ..) (filter_subset ..)) (filter_subset ..)
   have total := card_le_card sub
   rw [card_union_of_disjoint (disjoint_union_left.mpr ⟨lt_,wt⟩),card_union_of_disjoint lw] at total
-  have arithmetic : p-1 ≤ v/p+(N-e)/p+A+1 := by
+  have arithmetic : R ≤ v/p+(N-e)/p+A+1 := by
     by_contra! small
-    have bound := Nat.mul_le_mul_right p (show v/p+(N-e)/p+A+2 ≤ p-1 by omega)
+    have bound := Nat.mul_le_mul_right p (show v/p+(N-e)/p+A+2 ≤ R by omega)
     have a0 := Nat.mod_add_div v p
     have a1 := Nat.mod_add_div (N-e) p
     rw [Nat.mul_comm p] at a0 a1
@@ -81,6 +81,12 @@ theorem slice_budget {p N A j v : ℕ} {H : Finset ℕ} (pp : 0 < p) (hit : hits
   change v/p ≤ L.card at left
   change (N-e)/p ≤ T.card at right
   change (W \ anchors).card ≤ j;omega
+
+theorem slice_budget {p N A j v : ℕ} {H : Finset ℕ} (pp : 0 < p) (hit : hits p N H)
+    (space : (p-1)*p ≤ N) (budget : H.card ≤ p+j-2) (fits : v+A*p ≤ N) (hj : 1 ≤ j)
+    {anchors : Finset ℕ} (incl : anchors ⊆ sliceH H v (v+A*p)) (count : anchors.card=A) :
+    (sliceH H v (v+A*p) \ anchors).card ≤ j :=
+  slice_budget_rows pp hit space (by omega) fits hj incl count
 
 #print axioms slice_budget
 end Erdos142PrimeRigidity

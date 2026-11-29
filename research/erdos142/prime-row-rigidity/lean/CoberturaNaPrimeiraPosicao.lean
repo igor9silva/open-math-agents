@@ -10,8 +10,8 @@ set_option maxHeartbeats 2400000
 def StepCover (p A j : ℕ) : Prop := ∃ S : Finset ℕ,S.card ≤ j ∧
   (∀ m∈S,m∈Icc 1 ((p-1)*A)) ∧ ∀ d∈Icc 1 A,∃ t∈Icc 1 (p-1),t*d∈S
 
-theorem frontier_cover {p N A j x : ℕ} {H : Finset ℕ} (prime : p.Prime) (Ap : A < p)
-    (hj : 1 ≤ j) (space : (p-1)*p ≤ N) (hit : hits p N H) (budget : H.card ≤ p+j-2)
+theorem frontier_cover_rows {R p N A j x : ℕ} {H : Finset ℕ} (prime : p.Prime) (Ap : A < p)
+    (hj : 1 ≤ j) (space : R*p ≤ N) (hit : hits p N H) (budget : H.card ≤ R+j-1)
     (inside : x∈Icc 1 N) (kept : x∉H)
     (edge : (x+A*p ≤ N ∧ ∀ k∈Icc 1 A,x+k*p∈H) ∨ (A*p < x ∧ ∀ k∈Icc 1 A,x-k*p∈H)) :
     StepCover p A j := by
@@ -51,7 +51,7 @@ theorem frontier_cover {p N A j x : ℕ} {H : Finset ℕ} (prime : p.Prime) (Ap 
     have e := congrArg (gap x) eq
     rw [dist (Nat.mul_le_mul_right p (mem_Icc.mp hk).2),dist (Nat.mul_le_mul_right p (mem_Icc.mp hl).2)] at e
     exact Nat.eq_of_mul_eq_mul_right prime.pos e
-  have affordable := slice_budget prime.pos hit space budget fits hj sub size
+  have affordable := slice_budget_rows prime.pos hit space budget fits hj sub size
   let S := ((W \ anchors).image (gap x)).filter (fun m => m∈Icc 1 ((p-1)*A))
   refine ⟨S,((card_le_card (filter_subset ..)).trans card_image_le).trans affordable,
     fun _ h => (mem_filter.mp h).2,?_⟩
@@ -91,6 +91,13 @@ theorem frontier_cover {p N A j x : ℕ} {H : Finset ℕ} (prime : p.Prime) (Ap 
     · exact (Nat.le_of_dvd d1 z).not_gt (da.trans_lt Ap)
   refine ⟨t,mem_Icc.mpr ⟨by omega,tl⟩,mem_filter.mpr ⟨?_,mem_Icc.mpr ⟨nz,bound⟩⟩⟩
   exact mem_image.mpr ⟨point (t*d),mem_sdiff.mpr ⟨mem_filter.mpr ⟨mem,inWindow nz short_⟩,no⟩,dist short_⟩
+
+theorem frontier_cover {p N A j x : ℕ} {H : Finset ℕ} (prime : p.Prime) (Ap : A < p)
+    (hj : 1 ≤ j) (space : (p-1)*p ≤ N) (hit : hits p N H) (budget : H.card ≤ p+j-2)
+    (inside : x∈Icc 1 N) (kept : x∉H)
+    (edge : (x+A*p ≤ N ∧ ∀ k∈Icc 1 A,x+k*p∈H) ∨ (A*p < x ∧ ∀ k∈Icc 1 A,x-k*p∈H)) :
+    StepCover p A j :=
+  frontier_cover_rows prime Ap hj space hit (by have := prime.two_le;omega) inside kept edge
 
 theorem band_step_cover {p j u A c : ℕ} {H : Finset ℕ} (prime : p.Prime)
     (hj : 1 ≤ j) (jp : j ≤ p) (a1 : 0 < A) (ap : A < p) (fits : u+A ≤ p-1)
