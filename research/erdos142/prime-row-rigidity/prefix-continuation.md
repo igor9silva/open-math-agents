@@ -12,7 +12,7 @@ When k+1 is a new prime ℓ, suppose f is represented modulo ℓ by a polynomial
 
 The value-set estimate is classical. In the proof, keep one preimage for each present value and compare the remaining values with the missing ones. Their cardinalities coincide. If D values are missing and mD<ℓ−1, their power sums agree through exponent D because sums of polynomials of degree less than ℓ−1 vanish over the field. Newton identities, with D<ℓ, make their elementary symmetric functions equal. Vieta's formula then gives the same root polynomials, contradicting the disjoint supports unless D=0. [Formal Newton identities and root comparison](lean/SomasDeterminamAsRaizes.lean) · [Wan, Shiue and Chen](https://doi.org/10.1090/S0002-9939-1993-1155603-2)
 
-The order claim further requires initializing the globally congruence-preserving polynomial, bounding its extrapolated height uniformly, forcing a charged stopping interval for every nonaffine run in physical row coordinates, and the analytic counting of the adaptive covers for the upper bound. The geometric summation and the separate two-thirds-power lower bound have already been checked. [Geometric transfer](two-thirds-and-global-transfer.md) · [Finite upper transfer](newton-and-adaptive.md)
+The full lower-bound proof now includes initialization, uniform height, a charged stopping interval, and the global count. The analytic group count for the upper direction remains outstanding. [Full lower-bound proof and constants](prime-over-log.md) · [Finite upper transfer](newton-and-adaptive.md)
 
 ## An exact local test
 
