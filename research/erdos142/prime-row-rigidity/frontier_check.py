@@ -120,6 +120,7 @@ def verify():
 if __name__=='__main__':
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('--small-search',action='store_true',help='also exhaust all full-interval transversals at primes 5 through 37')
+    parser.add_argument('--band-search',action='store_true',help='independently exhaust the ten small primes by completing rows from a singleton band')
     args = parser.parse_args()
     verify()
     if args.small_search:
@@ -133,3 +134,18 @@ if __name__=='__main__':
                         assert got == literal(k,n,b), (k,n,b)
             for p in primes(37):
                 print('All affordable transversals exhausted at p =',p,'and n =',verify_direct(p,exe),flush=True)
+
+    if args.band_search:
+        with TemporaryDirectory() as td:
+            exe = Path(td)/'band_search'
+            subprocess.run([os.environ.get('CXX','c++'),'-O3','-std=c++17',str(Path(__file__).with_name('band_search.cpp')),'-o',str(exe)],check=True)
+            for p in primes(37):
+                witness = subprocess.check_output([exe,str(p),'2'],text=True).splitlines()
+                assert witness[0].startswith('found ') and len(witness)==2
+                holes=set(map(int,witness[1].split()))
+                n=p*(p-1)+2
+                assert len(holes) <= p+1 and all(1<=x<=n for x in holes)
+                assert all(any(a+i*d in holes for i in range(p)) for d in range(1,(n-1)//(p-1)+1) for a in range(1,n-(p-1)*d+1))
+                run = subprocess.check_output([exe,str(p)],text=True).splitlines()
+                assert len(run)==1 and run[0].startswith('exhausted '+str(p)+' seeds '), run
+                print('Independent band search:',run[0],flush=True)

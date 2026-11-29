@@ -33,8 +33,8 @@ theorem pair_far {p A s a i : ℕ} {col : ℕ → ℕ} (h : Trace p A col)
     have := force ns one two (by have := (h.bounded a (by omega)).2;have := (h.bounded i iA).1;omega)
     omega
 
-theorem flat_propagates {p A s a : ℕ} {col : ℕ → ℕ} (h : Trace p A col)
-    (s1 : 0 < s) (large : p ≤ s*(s+1)) (length : 2*s+1 ≤ A)
+theorem flat_wing {p A s a : ℕ} {col : ℕ → ℕ} (h : Trace p A col)
+    (s1 : 0 < s) (large : p ≤ s*(s+1)) (wing : s ≤ a ∨ a+1+s < A)
     (aA : a+1<A) (pair : col a=col (a+1)) : ∀ i,i<A → col i=col 0 := by
   have all_ (i : ℕ) (il : i < A) : col i=col a := by
     by_cases left_ : s ≤ a
@@ -57,6 +57,11 @@ theorem flat_propagates {p A s a : ℕ} {col : ℕ → ℕ} (h : Trace p A col)
         have lastPair : col (A-2)=col (A-2+1) := by rw [show A-2+1=A-1 by omega];exact pen.trans last.symm
         exact (pair_far h s1 large lastPair (by omega) il (Or.inl (by omega))).trans pen
   exact fun i il => (all_ i il).trans (all_ 0 (by omega)).symm
+
+theorem flat_propagates {p A s a : ℕ} {col : ℕ → ℕ} (h : Trace p A col)
+    (s1 : 0 < s) (large : p ≤ s*(s+1)) (length : 2*s+1 ≤ A)
+    (aA : a+1<A) (pair : col a=col (a+1)) : ∀ i,i<A → col i=col 0 :=
+  flat_wing h s1 large (by omega) aA pair
 
 #print axioms flat_propagates
 end Erdos142PrimeRigidity
