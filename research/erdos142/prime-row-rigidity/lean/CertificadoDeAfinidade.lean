@@ -27,9 +27,11 @@ theorem prime_product_dvd {p N u L m : ℕ} {H : Finset ℕ} {col : ℕ → ℕ}
     exact Nat.mem_primeFactors.mpr ⟨prime,Int.ofNat_dvd_left.mp witness,zero⟩
   exact (Finset.prod_dvd_prod_of_subset _ _ id sub).trans (Nat.prod_primeFactors_dvd a)
 
-theorem no_curvature {p N u L : ℕ} {H : Finset ℕ} {col : ℕ → ℕ}
+theorem eliminate_highest {p N u L : ℕ} {H : Finset ℕ} {col : ℕ → ℕ}
     (pp : 0 < p) (fits : (u+L)*p ≤ N) (hit : hits p N H) (run : SingletonRun p u L H col)
-    (test : ∀ m,1 < m → m < L → m < degreeLimit p → 2^m*p < testingProduct m L) :
+    (obstruction : ∀ m,1 < m → m < L → m < degreeLimit p →
+      coeff (fun i => (col i:ℤ)) m≠0 →
+      (∀ k,m < k → k < L → coeff (fun i => (col i:ℤ)) k=0) → False) :
     ∀ k,1 < k → k < L → coeff (fun i => (col i:ℤ)) k=0 := by
   classical
   let f : ℕ → ℤ := fun i => col i
@@ -56,13 +58,23 @@ theorem no_curvature {p N u L : ℕ} {H : Finset ℕ} {col : ℕ → ℕ}
   have vanishes (i : ℕ) (above : m < i) (in_ : i < L) : coeff f i=0 := by
     by_contra ne;have mem' : i∈bad := mem_filter.mpr ⟨mem_range.mpr in_,by omega,ne⟩
     exact above.not_ge (le_max' _ _ mem')
+  exact obstruction m mm len short non vanishes
+
+theorem no_curvature {p N u L : ℕ} {H : Finset ℕ} {col : ℕ → ℕ}
+    (pp : 0 < p) (fits : (u+L)*p ≤ N) (hit : hits p N H) (run : SingletonRun p u L H col)
+    (test : ∀ m,1 < m → m < L → m < degreeLimit p → 2^m*p < testingProduct m L) :
+    ∀ k,1 < k → k < L → coeff (fun i => (col i:ℤ)) k=0 := by
+  apply eliminate_highest pp fits hit run
+  intro m mm len short non vanishes
+  have bound (v : ℕ) (vm : v ≤ m) : |(col v:ℤ)| ≤ (p:ℤ) := by
+    rw [abs_of_nonneg (Int.natCast_nonneg _)]
+    exact_mod_cast (run.columns v (by omega)).2
   have dv := prime_product_dvd pp fits hit run mm vanishes
   have cost := (Nat.le_of_dvd (Int.natAbs_pos.mpr non) dv).trans (coefficient_size bound)
   exact (test m mm len short).not_ge cost
 
-theorem affine_by_primes {p N u L : ℕ} {H : Finset ℕ} {col : ℕ → ℕ}
-    (pp : 0 < p) (fits : (u+L)*p ≤ N) (hit : hits p N H) (run : SingletonRun p u L H col)
-    (test : ∀ m,1 < m → m < L → m < degreeLimit p → 2^m*p < testingProduct m L)
+theorem affine_of_vanishing {L : ℕ} {col : ℕ → ℕ}
+    (vanish : ∀ k,1 < k → k < L → coeff (fun i => (col i:ℤ)) k=0)
     {x : ℕ} (xl : x < L) : (col x:ℤ)=col 0+(x:ℤ)*((col 1:ℤ)-col 0) := by
   let f : ℕ → ℤ := fun i => col i
   have eq : partialSum f 2 x=f x := by
@@ -73,8 +85,14 @@ theorem affine_by_primes {p N u L : ℕ} {H : Finset ℕ} {col : ℕ → ℕ}
       intro i hi;obtain ⟨left,right⟩ := mem_sdiff.mp hi
       have ix := mem_range_succ_iff.mp left
       simp only [mem_range,not_lt] at right
-      rw [show coeff f i=0 from no_curvature pp fits hit run test _ (by omega) (by omega),mul_zero]
+      rw [show coeff f i=0 from vanish _ (by omega) (by omega),mul_zero]
   simpa [partialSum,coeff,sum_range_succ,fwdDiff,f] using eq.symm
+
+theorem affine_by_primes {p N u L : ℕ} {H : Finset ℕ} {col : ℕ → ℕ}
+    (pp : 0 < p) (fits : (u+L)*p ≤ N) (hit : hits p N H) (run : SingletonRun p u L H col)
+    (test : ∀ m,1 < m → m < L → m < degreeLimit p → 2^m*p < testingProduct m L)
+    {x : ℕ} (xl : x < L) : (col x:ℤ)=col 0+(x:ℤ)*((col 1:ℤ)-col 0) := by
+  exact affine_of_vanishing (no_curvature pp fits hit run test) xl
 
 #print axioms affine_by_primes
 end Erdos142Newton
