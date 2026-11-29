@@ -6,6 +6,8 @@ Let rₚ(N) be the largest size of a subset of {1,…,N} containing no positive-
 
 **Growing number of extra sites.** For every prime p and every j≥1 with 65536j²<p, Lean verifies rₚ(w+j)=b. For p≥2⁴⁰ it suffices that 128j≤⌊√p⌋. Thus F(p)−w is Ω(√p), with the earlier upper bound O(p/log log p). The proof uses two nested windows. In the same discussion, @555tery proposed a stronger near-linear lower bound. We independently formalized the diagonal-window inequality from their argument and the finite-field obstruction it uses. The full near-linear bound is under review. [Proofs, attribution and remaining steps](square-root-and-diagonal.md) · [Square-root theorem](lean/PlatoDeRaizQuadrada.lean) · [Original project discussion](https://github.com/lefttosolve2/open-math-agents/pull/116939#issuecomment-7263440295)
 
+**Collaboration with 555tery.** Lean now checks the logarithmic Newton-degree bound, the finite prime-product criterion for an affine run, an adaptive matching theorem allowing repeated residues, and the budget for one restored multiple. The prime-distribution and adaptive-cover estimates are separate inputs to the proposed stronger asymptotics. [Statements and proofs](newton-and-adaptive.md)
+
 ### Polynomial proof
 
 1. Suppose rₚ(w+j)>b. Its complement H can be chosen to meet every p-term progression with |H|≤p+j−2. Each of the first p−1 rows, of width p, contains a hole. Hence at most j−1 rows contain more than one. Write A=⌊(p−1)/j⌋. One of the first j disjoint blocks of A rows consists entirely of singleton rows. Consider its maximal run of singleton rows. When A≥8(⌊√p⌋+j+2), the entire run has one common hole column c, by §2 below with t=⌊√p⌋+1. [Long-run lemma](lean/LinhasDeUmaUnicaAusencia.lean)
