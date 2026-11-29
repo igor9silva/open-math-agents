@@ -1,0 +1,15 @@
+# An exact finite-horizon criterion for uniform progression-free approximation
+
+Fix k ≥ 3 and a real number c. There exists one infinite k-term-progression-free set A with rₖ(n) ≤ c |A ∩ [1,n]| for every n if and only if, for every finite horizon H, there exists a progression-free subset of [1,H] satisfying the same inequalities for every n ≤ H. The finite sets may be chosen independently and need not be nested. There is no loss in c on passing to the infinite set. [Formal equivalence](lean/CompacidadeDosPrefixos.lean)
+
+For the limiting direction choose one witness at each horizon and regard its membership indicators as points of the compact metrizable space {false,true}^ℕ. A convergent subsequence eventually agrees with its limit on any prescribed finite list of coordinates. This passes both forbidden progressions and prefix counts to the limit. The Cantor construction gives rₖ(3ʲ) ≥ 2ʲ, so a witness satisfying all the inequalities must be infinite. The underlying compactness principle is classical. The formalization connects it to the project's interval extremal function. [Mathlib sequential compactness](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Sequences.html) · [Pinned interval product and Cantor construction](https://github.com/witeg4/open-math-agents/blob/aed882cb97868ecb75d96d20947875422bd67ee2/scripts/Erdos142Product.lean)
+
+## Explicit obstructions for four and five terms
+
+For k = 4, any factor that works through all cutoffs up to 27 is at least 7/6. For k = 5, any factor that works through the first 25 is at least 16/15. These lower bounds apply to every candidate set on the infinite problem. For four terms the 27-prefix certificate improves the earlier lower bound of 9/8 from horizon 13. [Four-term proof](lean/FronteiraPara4Termos.lean) · [Five-term proof](lean/FronteiraPara5Termos.lean) · [Earlier short-horizon certificates](https://github.com/igor9silva/open-math-agents/tree/96d2b314f0415d86fda49b9f4e92ea5612771f8d/research/erdos142/finite-prefix-obstructions)
+
+Each proof gives a checked finite witness for the lower bound on rₖ at each cutoff. Assuming a smaller factor fixes an integer minimum number of selected positions through that cutoff. Extend every surviving prefix by omitting or taking the next position, discarding a branch when it violates its minimum or completes a progression. Lean checks the entire list of survivors after each step and proves that every hypothetical witness would survive. At horizon 27 for four terms and 25 for five terms the list is empty. [Soundness of the prefix search](lean/FronteirasDePrefixos.lean)
+
+To reproduce, run the command below from the extracted directory with the prepared formal-conjectures revision 9097e2f90e66d2f6244209cb1c07f7120d17ec53 and Lean 4.33.1. The verifier checks source hashes before reconstructing and replaying the proof. [Manifest](modules.tsv) · [Underlying Erdős problem](https://www.erdosproblems.com/142)
+
+    python3 verify.py /path/to/formal-conjectures

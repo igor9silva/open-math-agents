@@ -1,0 +1,134 @@
+import FronteirasDePrefixos
+
+namespace Erdos142Frontier5
+open Finset Erdos142Seven Erdos142TernaryAssembly Erdos142PrefixFrontier
+set_option maxRecDepth 35000
+set_option maxHeartbeats 16000000
+
+private def lower (n : ℕ) := ([0, 1, 2, 3, 4, 4, 5, 6, 7, 8, 8, 9, 10, 11, 12, 12, 13, 14, 15, 16, 16, 16, 16, 16, 17, 18] : List ℕ)[n]?.getD 0
+private def quota (n : ℕ) := ([0, 1, 2, 3, 4, 4, 5, 6, 7, 8, 8, 9, 10, 11, 12, 12, 13, 14, 15, 16, 16, 16, 16, 16, 16, 17] : List ℕ)[n]?.getD 0
+private def witness (n : ℕ) := maskSet n (([0, 2, 6, 14, 30, 46, 94, 222, 478, 990, 1758, 3038, 7134, 15326, 31710, 48622, 97246, 228318, 490462, 1014750, 1555950, 3046366, 5077982, 9141214, 24411102, 57965534] : List ℕ)[n]?.getD 0)
+
+private theorem examples : ∀ i : Fin 26, witness i.val ⊆ Icc 1 i.val ∧
+    ¬containsRun 5 i.val (witness i.val) ∧ (witness i.val).card=lower i.val := by intro i; fin_cases i <;> decide +kernel
+#print axioms examples
+private theorem thresholds : ∀ i : Fin 26, 0 < i.val →
+    0 < lower i.val ∧ 16*(quota i.val-1) ≤ 15*lower i.val := by decide +kernel
+private theorem step0 : frontier 5 quota 0 = {∅} := rfl
+private theorem step1 : frontier 5 quota 1 = {{1}} := by
+  change (((frontier 5 quota 0).biUnion fun S => {S,insert 1 S}).filter fun S => quota 1 ≤ S.card ∧ ¬finishingRun 5 1 S) = _
+  rw [step0]
+  decide +kernel
+private theorem step2 : frontier 5 quota 2 = {{1,2}} := by
+  change (((frontier 5 quota 1).biUnion fun S => {S,insert 2 S}).filter fun S => quota 2 ≤ S.card ∧ ¬finishingRun 5 2 S) = _
+  rw [step1]
+  decide +kernel
+private theorem step3 : frontier 5 quota 3 = {{1,2,3}} := by
+  change (((frontier 5 quota 2).biUnion fun S => {S,insert 3 S}).filter fun S => quota 3 ≤ S.card ∧ ¬finishingRun 5 3 S) = _
+  rw [step2]
+  decide +kernel
+private theorem step4 : frontier 5 quota 4 = {{1,2,3,4}} := by
+  change (((frontier 5 quota 3).biUnion fun S => {S,insert 4 S}).filter fun S => quota 4 ≤ S.card ∧ ¬finishingRun 5 4 S) = _
+  rw [step3]
+  decide +kernel
+private theorem step5 : frontier 5 quota 5 = {{1,2,3,4}} := by
+  change (((frontier 5 quota 4).biUnion fun S => {S,insert 5 S}).filter fun S => quota 5 ≤ S.card ∧ ¬finishingRun 5 5 S) = _
+  rw [step4]
+  decide +kernel
+private theorem step6 : frontier 5 quota 6 = {{1,2,3,4,6}} := by
+  change (((frontier 5 quota 5).biUnion fun S => {S,insert 6 S}).filter fun S => quota 6 ≤ S.card ∧ ¬finishingRun 5 6 S) = _
+  rw [step5]
+  decide +kernel
+private theorem step7 : frontier 5 quota 7 = {{1,2,3,4,6,7}} := by
+  change (((frontier 5 quota 6).biUnion fun S => {S,insert 7 S}).filter fun S => quota 7 ≤ S.card ∧ ¬finishingRun 5 7 S) = _
+  rw [step6]
+  decide +kernel
+private theorem step8 : frontier 5 quota 8 = {{1,2,3,4,6,7,8}} := by
+  change (((frontier 5 quota 7).biUnion fun S => {S,insert 8 S}).filter fun S => quota 8 ≤ S.card ∧ ¬finishingRun 5 8 S) = _
+  rw [step7]
+  decide +kernel
+private theorem step9 : frontier 5 quota 9 = {{1,2,3,4,6,7,8,9}} := by
+  change (((frontier 5 quota 8).biUnion fun S => {S,insert 9 S}).filter fun S => quota 9 ≤ S.card ∧ ¬finishingRun 5 9 S) = _
+  rw [step8]
+  decide +kernel
+private theorem step10 : frontier 5 quota 10 = {{1,2,3,4,6,7,8,9}} := by
+  change (((frontier 5 quota 9).biUnion fun S => {S,insert 10 S}).filter fun S => quota 10 ≤ S.card ∧ ¬finishingRun 5 10 S) = _
+  rw [step9]
+  decide +kernel
+private theorem step11 : frontier 5 quota 11 = {{1,2,3,4,6,7,8,9,11}} := by
+  change (((frontier 5 quota 10).biUnion fun S => {S,insert 11 S}).filter fun S => quota 11 ≤ S.card ∧ ¬finishingRun 5 11 S) = _
+  rw [step10]
+  decide +kernel
+private theorem step12 : frontier 5 quota 12 = {{1,2,3,4,6,7,8,9,11,12}} := by
+  change (((frontier 5 quota 11).biUnion fun S => {S,insert 12 S}).filter fun S => quota 12 ≤ S.card ∧ ¬finishingRun 5 12 S) = _
+  rw [step11]
+  decide +kernel
+private theorem step13 : frontier 5 quota 13 = {{1,2,3,4,6,7,8,9,11,12,13}} := by
+  change (((frontier 5 quota 12).biUnion fun S => {S,insert 13 S}).filter fun S => quota 13 ≤ S.card ∧ ¬finishingRun 5 13 S) = _
+  rw [step12]
+  decide +kernel
+private theorem step14 : frontier 5 quota 14 = {{1,2,3,4,6,7,8,9,11,12,13,14}} := by
+  change (((frontier 5 quota 13).biUnion fun S => {S,insert 14 S}).filter fun S => quota 14 ≤ S.card ∧ ¬finishingRun 5 14 S) = _
+  rw [step13]
+  decide +kernel
+private theorem step15 : frontier 5 quota 15 = {{1,2,3,4,6,7,8,9,11,12,13,14}} := by
+  change (((frontier 5 quota 14).biUnion fun S => {S,insert 15 S}).filter fun S => quota 15 ≤ S.card ∧ ¬finishingRun 5 15 S) = _
+  rw [step14]
+  decide +kernel
+private theorem step16 : frontier 5 quota 16 = {{1,2,3,4,6,7,8,9,11,12,13,14,16}} := by
+  change (((frontier 5 quota 15).biUnion fun S => {S,insert 16 S}).filter fun S => quota 16 ≤ S.card ∧ ¬finishingRun 5 16 S) = _
+  rw [step15]
+  decide +kernel
+private theorem step17 : frontier 5 quota 17 = {{1,2,3,4,6,7,8,9,11,12,13,14,16,17}} := by
+  change (((frontier 5 quota 16).biUnion fun S => {S,insert 17 S}).filter fun S => quota 17 ≤ S.card ∧ ¬finishingRun 5 17 S) = _
+  rw [step16]
+  decide +kernel
+private theorem step18 : frontier 5 quota 18 = {{1,2,3,4,6,7,8,9,11,12,13,14,16,17,18}} := by
+  change (((frontier 5 quota 17).biUnion fun S => {S,insert 18 S}).filter fun S => quota 18 ≤ S.card ∧ ¬finishingRun 5 18 S) = _
+  rw [step17]
+  decide +kernel
+private theorem step19 : frontier 5 quota 19 = {{1,2,3,4,6,7,8,9,11,12,13,14,16,17,18,19}} := by
+  change (((frontier 5 quota 18).biUnion fun S => {S,insert 19 S}).filter fun S => quota 19 ≤ S.card ∧ ¬finishingRun 5 19 S) = _
+  rw [step18]
+  decide +kernel
+private theorem step20 : frontier 5 quota 20 = {{1,2,3,4,6,7,8,9,11,12,13,14,16,17,18,19}} := by
+  change (((frontier 5 quota 19).biUnion fun S => {S,insert 20 S}).filter fun S => quota 20 ≤ S.card ∧ ¬finishingRun 5 20 S) = _
+  rw [step19]
+  decide +kernel
+private theorem step21 : frontier 5 quota 21 = {{1,2,3,4,6,7,8,9,11,12,13,14,16,17,18,19}} := by
+  change (((frontier 5 quota 20).biUnion fun S => {S,insert 21 S}).filter fun S => quota 21 ≤ S.card ∧ ¬finishingRun 5 21 S) = _
+  rw [step20]
+  decide +kernel
+private theorem step22 : frontier 5 quota 22 = {{1,2,3,4,6,7,8,9,11,12,13,14,16,17,18,19}} := by
+  change (((frontier 5 quota 21).biUnion fun S => {S,insert 22 S}).filter fun S => quota 22 ≤ S.card ∧ ¬finishingRun 5 22 S) = _
+  rw [step21]
+  decide +kernel
+private theorem step23 : frontier 5 quota 23 = {{1,2,3,4,6,7,8,9,11,12,13,14,16,17,18,19}} := by
+  change (((frontier 5 quota 22).biUnion fun S => {S,insert 23 S}).filter fun S => quota 23 ≤ S.card ∧ ¬finishingRun 5 23 S) = _
+  rw [step22]
+  decide +kernel
+private theorem step24 : frontier 5 quota 24 = {{1,2,3,4,6,7,8,9,11,12,13,14,16,17,18,19}} := by
+  change (((frontier 5 quota 23).biUnion fun S => {S,insert 24 S}).filter fun S => quota 24 ≤ S.card ∧ ¬finishingRun 5 24 S) = _
+  rw [step23]
+  decide +kernel
+private theorem step25 : frontier 5 quota 25 = ∅ := by
+  change (((frontier 5 quota 24).biUnion fun S => {S,insert 25 S}).filter fun S => quota 25 ≤ S.card ∧ ¬finishingRun 5 25 S) = _
+  rw [step24]
+  decide +kernel
+
+/-- A lower bound on every simultaneous approximation factor, already forced on a finite prefix. -/
+theorem factor_lower {A : Set ℕ} (safe : A.IsAPOfLengthFree 5) {c : ℝ}
+    (bound : ∀ n ≤ 25,(r 5 n:ℝ) ≤ c*count A n) : (16:ℝ)/15 ≤ c := by
+  by_contra! small
+  have feasible := reachable (by decide) safe quota 25 (fun n hn => by
+    by_cases z : n=0
+    · subst n; exact Nat.zero_le _
+    let i : Fin 26 := ⟨n,by omega⟩
+    obtain ⟨fit,free,size⟩ := examples i
+    have site := certified_lower (by decide) (witness i.val) fit free size
+    obtain ⟨pos,step⟩ := thresholds i (by change 0<n; omega)
+    exact quota_necessary (a:=16) (b:=15) (by decide) pos site (bound n hn) small _ step)
+  simpa [step25] using feasible
+
+#print axioms factor_lower
+end Erdos142Frontier5
