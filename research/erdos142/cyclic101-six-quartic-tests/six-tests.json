@@ -1,0 +1,306 @@
+{
+  "model_count": 16,
+  "words": 564,
+  "placements": 868,
+  "incidence_histogram": {
+    "1": 416,
+    "2": 84,
+    "3": 27,
+    "4": 17,
+    "5": 9,
+    "6": 5,
+    "7": 4,
+    "8": 2
+  },
+  "minimum": 6,
+  "cover": [
+    {
+      "word": 346085,
+      "classes": [
+        0,
+        1
+      ],
+      "leaves": 3196,
+      "completions": 2
+    },
+    {
+      "word": 1279737,
+      "classes": [
+        12
+      ],
+      "leaves": 3704,
+      "completions": 1
+    },
+    {
+      "word": 2317609,
+      "classes": [
+        14,
+        15
+      ],
+      "leaves": 2537,
+      "completions": 2
+    },
+    {
+      "word": 2511215,
+      "classes": [
+        13
+      ],
+      "leaves": 3797,
+      "completions": 1
+    },
+    {
+      "word": 2845283,
+      "classes": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "leaves": 19705,
+      "completions": 10
+    },
+    {
+      "word": 3320181,
+      "classes": [
+        6,
+        11
+      ],
+      "leaves": 5335,
+      "completions": 2
+    }
+  ],
+  "packing": [
+    0,
+    2,
+    6,
+    12,
+    13,
+    14
+  ],
+  "maximum_packings": 28,
+  "least_leaf_cover": [
+    {
+      "word": 346085,
+      "classes": [
+        0,
+        1
+      ],
+      "leaves": 3196,
+      "completions": 2
+    },
+    {
+      "word": 738927,
+      "classes": [
+        7,
+        8,
+        9
+      ],
+      "leaves": 1448,
+      "completions": 3
+    },
+    {
+      "word": 1155773,
+      "classes": [
+        6
+      ],
+      "leaves": 1280,
+      "completions": 1
+    },
+    {
+      "word": 1279737,
+      "classes": [
+        12
+      ],
+      "leaves": 3704,
+      "completions": 1
+    },
+    {
+      "word": 2302575,
+      "classes": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        10
+      ],
+      "leaves": 9935,
+      "completions": 6
+    },
+    {
+      "word": 2312155,
+      "classes": [
+        11
+      ],
+      "leaves": 3094,
+      "completions": 1
+    },
+    {
+      "word": 2317609,
+      "classes": [
+        14,
+        15
+      ],
+      "leaves": 2537,
+      "completions": 2
+    },
+    {
+      "word": 2511215,
+      "classes": [
+        13
+      ],
+      "leaves": 3797,
+      "completions": 1
+    }
+  ],
+  "witnesses": [
+    {
+      "word": 346085,
+      "mask": "1307387690205224301549891784802",
+      "model": 0,
+      "multiplier": 95,
+      "quartics": 11,
+      "shift": 27,
+      "squares": 18
+    },
+    {
+      "word": 346085,
+      "mask": "1307387690205224301549891780707",
+      "model": 1,
+      "multiplier": 95,
+      "quartics": 11,
+      "shift": 27,
+      "squares": 18
+    },
+    {
+      "word": 2845283,
+      "mask": "198151265030015694454875451443",
+      "model": 2,
+      "multiplier": 20,
+      "quartics": 12,
+      "shift": 86,
+      "squares": 20
+    },
+    {
+      "word": 2845283,
+      "mask": "198151265030016820354782277683",
+      "model": 3,
+      "multiplier": 35,
+      "quartics": 12,
+      "shift": 34,
+      "squares": 19
+    },
+    {
+      "word": 2845283,
+      "mask": "198151265177554744147439726643",
+      "model": 4,
+      "multiplier": 35,
+      "quartics": 12,
+      "shift": 34,
+      "squares": 19
+    },
+    {
+      "word": 2845283,
+      "mask": "277384116858774581804362043446",
+      "model": 5,
+      "multiplier": 31,
+      "quartics": 12,
+      "shift": 37,
+      "squares": 19
+    },
+    {
+      "word": 3320181,
+      "mask": "517942589847127761016963899502",
+      "model": 6,
+      "multiplier": 35,
+      "quartics": 12,
+      "shift": 28,
+      "squares": 19
+    },
+    {
+      "word": 2845283,
+      "mask": "198151265177589638248458842163",
+      "model": 7,
+      "multiplier": 42,
+      "quartics": 12,
+      "shift": 31,
+      "squares": 19
+    },
+    {
+      "word": 2845283,
+      "mask": "198151265177553618247532900403",
+      "model": 8,
+      "multiplier": 42,
+      "quartics": 12,
+      "shift": 31,
+      "squares": 20
+    },
+    {
+      "word": 2845283,
+      "mask": "277384267974502033615829012534",
+      "model": 9,
+      "multiplier": 17,
+      "quartics": 12,
+      "shift": 43,
+      "squares": 20
+    },
+    {
+      "word": 2845283,
+      "mask": "277384267965278380121177395255",
+      "model": 10,
+      "multiplier": 17,
+      "quartics": 12,
+      "shift": 43,
+      "squares": 20
+    },
+    {
+      "word": 3320181,
+      "mask": "517947420671243537937393168494",
+      "model": 11,
+      "multiplier": 93,
+      "quartics": 12,
+      "shift": 13,
+      "squares": 20
+    },
+    {
+      "word": 1279737,
+      "mask": "1070143251180024275510173657123",
+      "model": 12,
+      "multiplier": 59,
+      "quartics": 12,
+      "shift": 84,
+      "squares": 22
+    },
+    {
+      "word": 2511215,
+      "mask": "435754975146986886101046987170",
+      "model": 13,
+      "multiplier": 73,
+      "quartics": 12,
+      "shift": 72,
+      "squares": 18
+    },
+    {
+      "word": 2317609,
+      "mask": "50761254789366116935784202242",
+      "model": 14,
+      "multiplier": 99,
+      "quartics": 11,
+      "shift": 95,
+      "squares": 19
+    },
+    {
+      "word": 2317609,
+      "mask": "50761254789366081202193203202",
+      "model": 15,
+      "multiplier": 99,
+      "quartics": 11,
+      "shift": 95,
+      "squares": 18
+    }
+  ]
+}
