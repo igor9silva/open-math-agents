@@ -1,0 +1,81 @@
+{
+  "ordinary_kernel_modules": [
+    "CompletamentosEmBlocos101",
+    "CatalogoDoNonoQuarto101",
+    "RodadasDeLayout101",
+    "LivroDeClassificacao101",
+    "CasoQuartico1702345"
+  ],
+  "independent_replays_completed_at_packaging": [
+    "CompletamentosEmBlocos101",
+    "CatalogoDoNonoQuarto101",
+    "RodadasDeLayout101",
+    "LivroDeClassificacao101"
+  ],
+  "ordinary_kernel_case": {
+    "word": 1702345,
+    "leaves": 1453,
+    "explicit_models": 1
+  },
+  "global_theorem": "Erdos142ClassifiedForest.large_of_complete",
+  "global_theorem_hypothesis": "complete acc = true",
+  "ordinary_kernel_global_coverage": false,
+  "full_executable_replay_completed": false,
+  "initial_catalogue": {
+    "pages": 128,
+    "words": 143926,
+    "weight_nine": 46185,
+    "sha256": "3f65a9e8eda76754def9c3323ddacda60ebd4a421e229467abe8426a4555df5e"
+  },
+  "sample": [
+    {
+      "root": 3758931,
+      "leaves": 14054,
+      "exceptional_rows": [
+        1411,
+        1433
+      ],
+      "models": [
+        "0x82932e1981820812292914822",
+        "0x82b12e1981820812292914822"
+      ]
+    },
+    {
+      "root": 1702345,
+      "leaves": 1453,
+      "exceptional_rows": [
+        117
+      ],
+      "models": [
+        "0x12209b90d32380002026a009a3"
+      ]
+    },
+    {
+      "root": 447249,
+      "leaves": 37291,
+      "exceptional_rows": [
+        23968
+      ],
+      "models": [
+        "0x1009a06b182010252b13024c52"
+      ]
+    }
+  ],
+  "sample_sha256": "9eae0b9e872efc0ef857bcdea319a475f495e8b8990b066c5b167c7675fafcd7",
+  "sample_totals": {
+    "roots": 3,
+    "leaves": 52798,
+    "recognized": 4
+  },
+  "negative_controls": [
+    "missing exception marker",
+    "incomplete global register"
+  ],
+  "independent_cpp_certificate_audit_at_packaging": {
+    "completed_parts": 155,
+    "total_parts": 1021,
+    "roots": 24070,
+    "leaves": 422987440,
+    "explicit_models": 148
+  }
+}
