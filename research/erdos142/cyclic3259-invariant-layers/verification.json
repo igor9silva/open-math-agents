@@ -1,0 +1,46 @@
+{
+  "lean": "4.33.1",
+  "formal_conjectures": "9097e2f90e66",
+  "endpoints_replayed": [
+    "MaximoInvariante1088",
+    "CincoFibras1632Em9724",
+    "CincoFibras1634Em11450",
+    "CincoFibras1646Em13992",
+    "CincoFibras1649Em16138"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "checks": {
+    "normalized_pairs": 324,
+    "explicit_obstructions": 318,
+    "compatible_pairs": 6,
+    "invariant_maximum": 1088,
+    "period_for_interval_bounds": 16295,
+    "rows": [
+      [
+        1632,
+        9724
+      ],
+      [
+        1634,
+        11450
+      ],
+      [
+        1646,
+        13992
+      ],
+      [
+        1649,
+        16138
+      ]
+    ]
+  },
+  "supplementary_executable_census": {
+    "ordered_extremizers": 720,
+    "orbits": 13,
+    "equivalence": "common multiplicative dilation and arbitrary permutation of the three layers"
+  }
+}
