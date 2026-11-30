@@ -1,0 +1,40 @@
+# The composite diagonal of the mixed van der Waerden table
+
+Maran, Reddy, Sharma and Tripathi asked whether w₂(p+2;p+2)=p(p+1)+3 whenever p is an odd prime and p+2 is composite. We submit a computer-assisted proof of this identity, their Conjecture 4.1. Here w₂(k;k) is the first length for which k−1 singleton color classes cannot hit all k-term arithmetic progressions of positive step. In the extremal-set formulation, the fewest sites needed to hit those progressions in [1,n] equal n−rₖ(n). The original fixed-k asymptotic in Erdős #142 remains open. [Original paper, p. 900](https://web.iitd.ac.in/~atripath/publications/mixed_van_der_Waerden.pdf#page=16) · [Erdős #142](https://www.erdosproblems.com/142)
+
+## What was checked
+
+Lean and leanchecker prove the formula for every admissible prime p≥41, including the separate p=43 case, and the lower bound for every prime p≥3. The six remaining primes are 7, 13, 19, 23, 31 and 37. Two independent exhaustive programs rule out a coloring at the target length for each of them. This is a proposed proof for independent review. Its six finite upper bounds currently rely on executable searches. [Theorem for p≥41](lean/DiagonalCompostaDesdeQuarentaUm.lean) · [Uniform proof from 47](lean/DiagonalCompostaDesdeQuarentaSete.lean) · [Lower bound and hitting-set equivalence](lean/ColoracaoDaDiagonalComposta.lean)
+
+| p | Progression length | w₂(p+2;p+2) | States in the row search |
+|---:|---:|---:|---:|
+| 7 | 9 | 59 | 21,446 |
+| 13 | 15 | 185 | 52,309 |
+| 19 | 21 | 383 | 199,571 |
+| 23 | 25 | 555 | 484,792 |
+| 31 | 33 | 995 | 1,401,759 |
+| 37 | 39 | 1,409 | 2,996,452 |
+| 43 | 45 | 1,895 | 5,847,547 |
+
+At p=7 the value already appears in Table 3 of the paper. The six entries beyond it were independently checked here. Historical priority for these values and for the general argument is unestablished.
+
+## Proof
+
+Put k=p+2 and N=p(p+1)+3=(p−1)k+5. The authors give the lower-bound coloring at N−1. Use singleton colors on 1 and on 2+ip for 1≤i≤p. For 1≤d<p, the middle p terms of any k-term progression visit every residue modulo p. If its first term is greater than 1, its middle term congruent to 2 lies strictly between 2 and N−1 and is therefore a singleton. At step p the only starts are 1 and 2, and each progression meets a singleton. [Theorem 2.1 of Maran et al.](https://web.iitd.ac.in/~atripath/publications/mixed_van_der_Waerden.pdf#page=4)
+
+For the upper bound, suppose a set H of at most p+1 holes meets every k-term progression in [1,N]. Each of the p−1 full rows of width k needs a hole. Only two holes remain outside this requirement. Thus one of three disjoint consecutive blocks of A=⌊(p−1)/3⌋ rows has exactly one hole per row. Let cᵢ be its column in local row i. The sequence is nonincreasing, d divides cᵢ−cᵢ₊d, and every adjacent drop is even. These properties follow by considering k-term progressions across successive windows of d rows.
+
+**The spacing of the holes.** In a long block a pair of equal columns propagates to all columns. This follows from divisibility by two consecutive integers of the difference to any sufficiently distant column, followed by monotonicity. A constant block is impossible. If d is the least prime factor of the composite k, then d≤√k. In d consecutive rows all holes of a constant block would have the same residue modulo d, whereas the block contains a full k-term progression in each residue. Consequently all column drops are at least two. If none equals two, parity forces a drop of at least four at each step, exceeding the available k columns. The modified sequence cᵢ+2i is bounded, nonincreasing, has the same divisibility property and now contains an equal pair. It is therefore constant. The actual holes in this block are spaced exactly k−2=p apart. The proof gives the needed block lengths for all p≥47. At p=43, a central pair in a block of 14 rows is handled directly with the divisors 6, 7 and 13. [Column argument](lean/TracoDaDiagonalComposta.lean) · [Central pair](lean/DiagonalCompostaDesdeQuarentaUm.lean)
+
+**Continuing the diagonal.** Extend these holes to a maximal consecutive chain of sites of step p. Suppose x is the first missing site at one end, away from the interval boundary. Reflect the interval if necessary so the nearest A anchors are x+p,…,x+Ap. For each d≤A, the k-term progression from x−2d to x+(p−1)d has to meet H. Its anchor-free property uses p prime and d<p. It supplies a further hole at a positive distance vd from x with 1≤v≤p−1. All candidates lie in an interval of Ak+1 sites containing the A anchors. The two pieces outside it have total length (p−1−A)k+4 and together require at least p−2−A holes, by packing length-k intervals. At most three nonanchors remain in the middle. Thus three distances would have to serve every d≤A. The divisor-cover bound from the earlier prime-row work excludes this for all p≥41. This adapts 555tery's shifted-progression argument to lengths two larger than the prime anchor spacing. [Boundary and budget lemmas](lean/FronteiraDaDiagonalComposta.lean) · [555tery's research log 7](https://github.com/555tery/quandle-orbit-series/issues/84#issuecomment-7263391318) · [Divisor tests](lean/CertificadosDePassos.lean)
+
+**The endpoints.** Write a for the first site in the maximal chain and B for the number of sites. The preceding argument gives a≤2p and a+Bp>N−p=p²+3. So B≥p−1. The three k-term step-p progressions starting at 1, 2 and 3 must all meet H. If the chain occupies a different residue, they require three more holes. If its residue is one of 1,2,3, then a≤p+3, so B≥p, and the other two progressions require two more holes. Either case needs at least p+2 holes. [Endpoint argument](lean/ExtensaoDaDiagonalComposta.lean)
+
+## Reproduction
+
+Use Lean 4.33.1 with the [pinned formal-conjectures checkout](https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53). With its mathlib dependencies built, run the following in this directory.
+
+    python3 verify.py /path/to/formal-conjectures
+    python3 verify_finite.py --both
+
+The first command checks source hashes, compiles the import closure and independently replays its proof objects. The previous contributors whose modules it uses are identified by immutable URLs in modules.tsv. The second compiles both C++ programs, checks positive colorings directly against every progression and exhausts the finite upper bounds. The row program tries each possible clean third, then adds whole rows while enforcing every completed progression and the budget of two excess holes. The ordered-hole program instead places holes from left to right, using residue-line deadlines and disjoint packing bounds. It shares neither the singleton-block assumption nor the row extension. The row search also checks p=43 independently of its kernel proof. [Row search](band_search.cpp) · [Ordered-hole search](ray_search.cpp) · [Finite audit](verify_finite.py)
