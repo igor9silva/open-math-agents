@@ -1,0 +1,41 @@
+[
+  {
+    "width": 7743,
+    "outsiders": 2,
+    "excluded": true,
+    "counts": {
+      "single_placements": 7126,
+      "groups": 5602,
+      "tuples": 1524,
+      "decision_nodes": 92,
+      "excluded_instances": 92,
+      "repeated_instances": 1432
+    }
+  },
+  {
+    "width": 7881,
+    "outsiders": 3,
+    "excluded": true,
+    "counts": {
+      "single_placements": 21806,
+      "groups": 12500,
+      "tuples": 3732,
+      "decision_nodes": 507,
+      "excluded_instances": 427,
+      "repeated_instances": 3305
+    }
+  },
+  {
+    "width": 8015,
+    "outsiders": 4,
+    "excluded": true,
+    "counts": {
+      "single_placements": 60012,
+      "groups": 17732,
+      "tuples": 77252,
+      "decision_nodes": 2508686,
+      "excluded_instances": 10652,
+      "repeated_instances": 66600
+    }
+  }
+]
