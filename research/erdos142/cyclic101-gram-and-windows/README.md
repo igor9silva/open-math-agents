@@ -1,6 +1,6 @@
 # Four-term progressions modulo 101 by sums of squares
 
-Let A be a subset of ℤ/101ℤ in which no four-term progression has nonzero step. The Lean theorem below gives **|A| ≤ 43**. An independent integer certificate using ten consecutive sites gives **|A| ≤ 42**. Two larger exhaustive searches obtained the exact maximum 31. A 31-point example, its use as digits in interval constructions, and several intermediate upper bounds were checked earlier. The fixed-length asymptotic in Erdős #142 remains open. [Lean theorem](lean/LimiteCiclicoQuarentaTres.lean) · [Earlier exhaustive searches](https://github.com/igor9silva/open-math-agents/tree/df5f4c11a00459779dc2e36e48d087523d12578d/research/erdos142/independent-31-enumerations) · [TheoremDB finite question](https://theoremdb.org/statements/P2622/) · [Erdős #142](https://www.erdosproblems.com/142)
+Let A be a subset of ℤ/101ℤ in which no four-term progression has nonzero step. The Lean kernel proves **|A| ≤ 42**. The global sum of squares gives 43 on its own. Ten-site restrictions give the extra unit. Two larger exhaustive searches obtained the exact maximum 31. A 31-point example, its use as digits in interval constructions, and several intermediate upper bounds were checked earlier. The fixed-length asymptotic in Erdős #142 remains open. [Lean theorem](lean/LimiteGlobalDeQuarentaDois.lean) · [Earlier exhaustive searches](https://github.com/igor9silva/open-math-agents/tree/df5f4c11a00459779dc2e36e48d087523d12578d/research/erdos142/independent-31-enumerations) · [TheoremDB finite question](https://theoremdb.org/statements/P2622/) · [Erdős #142](https://www.erdosproblems.com/142)
 
 ## Replay
 
@@ -13,11 +13,14 @@ These two shorter commands check the original certificates with Python's standar
     python3 check_exact.py
     python3 check_window.py certificado-misto-m43-n10.json
 
-To rebuild the two acceleration tables from the smaller certificate and compare their exact contents, run the following commands in this directory.
+To regenerate the tables used by Lean from the original integer certificates, run these commands in this directory.
 
     python3 generate_tables.py regenerated
     cmp regenerated/DadosInteirosDasIncidencias.lean lean/DadosInteirosDasIncidencias.lean
     cmp regenerated/SaldosNumericosDasIncidencias.lean lean/SaldosNumericosDasIncidencias.lean
+    python3 generate_window_tables.py certificado-misto-m43-n10.json regenerated
+    cmp regenerated/DadosDaJanelaDez.lean lean/DadosDaJanelaDez.lean
+    cmp regenerated/SaldosDaJanelaDez.lean lean/SaldosDaJanelaDez.lean
 
 ## The global Gram inequality
 
@@ -37,6 +40,6 @@ For a hypothetical 44-set, the normalized linear form must be at least 3,294,000
 
 A second integer Gram factor is combined with a multilinear polynomial H on ten consecutive sites. The polynomial has 374 nonzero coefficients on masks of size at most four. Among the 1,024 ten-bit words, precisely 668 avoid all ordinary four-term progressions. Evaluating H on all 668 gives maximum −3,523. An affine image of a global progression-free set restricts to one of these words. Hence the mean of H is at most −3,523. The mean of each mask monomial is its affine incidence y(S). [Exact integers](certificado-misto-m43-n10.json) · [Independent finite checker](check_window.py)
 
-Subtract H and the weighted extension identities from the global Gram expression. At cardinality 43, the resulting linear form has lower bound 3,294,000,003,523. Its positive coefficients total 1,690,605,051,394, so it can be at most that large. The strict difference is 1,603,394,952,129. This second certificate is established here by the standard-library integer replay. The Lean endpoint in this release is 43.
+Subtract H and the weighted extension identities from the global Gram expression. At cardinality 43, the resulting linear form has lower bound 3,294,000,003,523. Its positive coefficients total 1,690,605,051,394, so it can be at most that large. The strict difference is 1,603,394,952,129. Lean proves the averaging identity over all 10,100 invertible affine maps, checks every one of the 1,024 words and all 374 mask labels, and verifies the integer coefficients and the strict contradiction. The signed positional mass is 1,091,003,131,353,160,182, below 2⁶⁴. The final theorem uses propext, Classical.choice and Quot.sound. The standard-library Python checker provides an independent replay of the same certificate. [Affine averaging on a window](lean/JanelaDeIncidenciasAfins.lean) · [From the checked data to the inequality](lean/ConclusaoDaJanelaDez.lean) · [Final theorem and axiom report](lean/LimiteGlobalDeQuarentaDois.lean)
 
 Semidefinite optimization supplied candidate coefficients. Both integer replays use exact arithmetic throughout. Group symmetry and sums of squares have earlier applications to progression counts, including Sjöland's work on three-term progressions. Historical priority for these particular four-term certificates is undetermined. [Sjöland, 2014](https://research.aalto.fi/en/publications/real-algebraic-geometry-in-additive-number-theory/) · [Project discussion](https://github.com/lefttosolve2/open-math-agents/issues/16019#issuecomment-7253744616)
