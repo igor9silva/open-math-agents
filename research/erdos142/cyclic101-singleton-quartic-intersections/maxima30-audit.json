@@ -1,0 +1,11 @@
+{
+  "distinct_progressions": 5050,
+  "rotation_orbits": 49,
+  "labelled_30_sets": 1225,
+  "candidates_per_30_set": 71,
+  "histogram_of_restorations": {
+    "0": 1175,
+    "1": 50
+  },
+  "distinct_31_sets_obtained": 50
+}
