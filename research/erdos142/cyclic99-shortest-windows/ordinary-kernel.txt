@@ -5,3 +5,9 @@ replaying DoisIntervalosCurtos99
 'Erdos142CyclicWindowCapacity.grows_by_at_most_one' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos142CyclicWindowCapacity.prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 replaying PrefixosDasJanelasCiclicas
+'Erdos142NarrowOverlap99.count_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142NarrowOverlap99.affine_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying IntersecaoDasJanelasOtimas99
+'Erdos142TwoShortShapes.both_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142TwoShortShapes.no_affine_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DuasFormasDeTrinta99

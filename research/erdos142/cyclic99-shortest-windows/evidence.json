@@ -1,7 +1,7 @@
 {
   "modulus": 99,
   "through": 67,
-  "induction_with_replayed_cnfs_through": 62,
+  "induction_with_replayed_cnfs_through": 65,
   "profile": [
     {
       "width": 1,
@@ -573,19 +573,685 @@
       "width": 63,
       "cardinality": 29,
       "witness": "2686180583480578413",
-      "search_nodes": 115871365
+      "search_nodes": 115871365,
+      "proof": "Lean Std LRAT replay of every selector assignment",
+      "cover": {
+        "width": 63,
+        "target": 30,
+        "selectors": [
+          3,
+          6,
+          9,
+          13
+        ],
+        "parts": [
+          {
+            "case": 0,
+            "units": [
+              -3,
+              -6,
+              -9,
+              -13
+            ],
+            "cnf_sha256": "b06ef23304f81e00f10cef11ffc8556c557c5110cb4ee9370c1e2ebb4fccc7e5",
+            "lrat_sha256": "f5291047bcae5a0792eeaa3a082f5f3b9cb807c1f170a4672c165f4ae44113c0",
+            "actions": 201204,
+            "clauses": 4824
+          },
+          {
+            "case": 1,
+            "units": [
+              3,
+              -6,
+              -9,
+              -13
+            ],
+            "cnf_sha256": "e2a3a69131ea4d8655e4bd2037cd3ecf0b55fd821962709a9cc5c63c4e6b11c6",
+            "lrat_sha256": "9acfd0e6ed29cfaec2ee40f16fa66f9fe67e73d2704b2dbe21d671eb03a6f86f",
+            "actions": 115058,
+            "clauses": 4824
+          },
+          {
+            "case": 2,
+            "units": [
+              -3,
+              6,
+              -9,
+              -13
+            ],
+            "cnf_sha256": "83e5956bdcf4227c7734c45eaa1a7512a51b7df498a46c434fef47195a302aa9",
+            "lrat_sha256": "498f24ee211e878db45d2ee26159b8be3b35e8a88400adddf7c1f5892d91b1f5",
+            "actions": 174133,
+            "clauses": 4824
+          },
+          {
+            "case": 3,
+            "units": [
+              3,
+              6,
+              -9,
+              -13
+            ],
+            "cnf_sha256": "2a3b6239ae1831630da3c2bd7b986cade0d37dc71493153ab3d9ad6ee9f03ca3",
+            "lrat_sha256": "7bd7644e219a35487f87a74967d5981948db5b7138ec23099bde0d81bc155298",
+            "actions": 158238,
+            "clauses": 4824
+          },
+          {
+            "case": 4,
+            "units": [
+              -3,
+              -6,
+              9,
+              -13
+            ],
+            "cnf_sha256": "d6369029c2c3ad12934a733c794ab9f2175acc5253eb90f6ad860db8a3d3792b",
+            "lrat_sha256": "f2e4ed00c860f60b8edf4016230663cbd82ef280d41f35d357461cb5947fdaa9",
+            "actions": 153887,
+            "clauses": 4824
+          },
+          {
+            "case": 5,
+            "units": [
+              3,
+              -6,
+              9,
+              -13
+            ],
+            "cnf_sha256": "90ccf768a13d6fae466328a8b1487e274dbe67f96100f84241ddd9b5e5ae786b",
+            "lrat_sha256": "b07ba7735551fc7a110a24c87df9362f95b8a1311e6a5d75fdb12afff9342e88",
+            "actions": 82499,
+            "clauses": 4824
+          },
+          {
+            "case": 6,
+            "units": [
+              -3,
+              6,
+              9,
+              -13
+            ],
+            "cnf_sha256": "348ed6418488c4885856e2bbad421a3686e01195c2109058f5cce429871c4410",
+            "lrat_sha256": "24d75e52c9e2360514f561a4a1d43b86f39c76ba869fb75a9983f780bd973cff",
+            "actions": 82785,
+            "clauses": 4824
+          },
+          {
+            "case": 7,
+            "units": [
+              3,
+              6,
+              9,
+              -13
+            ],
+            "cnf_sha256": "0272e5420787cd920a8b2c1c106f3ec2057cbe92af651b43045d9e69cb3cae89",
+            "lrat_sha256": "ed2b92415c2a523afbfe0c97bba41a82991e4b816f02d9676c8c4b894ea5311d",
+            "actions": 52275,
+            "clauses": 4824
+          },
+          {
+            "case": 8,
+            "units": [
+              -3,
+              -6,
+              -9,
+              13
+            ],
+            "cnf_sha256": "aef6742208352cad202c52ae656f7e6ae85999b8bf4394f40895688d96cd8c5b",
+            "lrat_sha256": "a5c1290f1d4d5e63cfdbd19cb1e7bf843b0e9c58eb6cdab58beb9a2b3cfbe0c0",
+            "actions": 113097,
+            "clauses": 4824
+          },
+          {
+            "case": 9,
+            "units": [
+              3,
+              -6,
+              -9,
+              13
+            ],
+            "cnf_sha256": "06dd60f00ffb7870b94888d529188c6859c1719c0c484cf1320e2fa879ecafcc",
+            "lrat_sha256": "51ebe803e357a69170ee1c0168179c6569e98efb87ee201a49b5668f4f4b191c",
+            "actions": 49621,
+            "clauses": 4824
+          },
+          {
+            "case": 10,
+            "units": [
+              -3,
+              6,
+              -9,
+              13
+            ],
+            "cnf_sha256": "4cedbcddc22209aa753dd971ca8050a81b3e649d16420574517857afe79b5a4e",
+            "lrat_sha256": "fc192fecb10792b66c43459d0a344d9654ccb22ee6481a5e54a565959e74f7a6",
+            "actions": 51030,
+            "clauses": 4824
+          },
+          {
+            "case": 11,
+            "units": [
+              3,
+              6,
+              -9,
+              13
+            ],
+            "cnf_sha256": "5dd3cf447116f33e152faa58f157b36cd72dda0ad88173dc1158ffe800628013",
+            "lrat_sha256": "a4090b41d1a0dc73ef53778a901bc20e968c267b059e3d3d9ef3d8c55b2849a7",
+            "actions": 56803,
+            "clauses": 4824
+          },
+          {
+            "case": 12,
+            "units": [
+              -3,
+              -6,
+              9,
+              13
+            ],
+            "cnf_sha256": "b0b65af152552b5bf5df5a6b95c782145b0105ae773d2f7b0fc6f0839327b970",
+            "lrat_sha256": "a1ba44f25e3ec8f8ca2306143b82f168ab604b91b3bfacd775144115ce1270ac",
+            "actions": 22492,
+            "clauses": 4824
+          },
+          {
+            "case": 13,
+            "units": [
+              3,
+              -6,
+              9,
+              13
+            ],
+            "cnf_sha256": "445cf7a1265473986af920ce6b80758ea19b28050535881ee1a3027cfbaab66e",
+            "lrat_sha256": "e94dd433ab572360cc12008513864251876ff9c63a30053618ada917f432f3fd",
+            "actions": 19371,
+            "clauses": 4824
+          },
+          {
+            "case": 14,
+            "units": [
+              -3,
+              6,
+              9,
+              13
+            ],
+            "cnf_sha256": "253c33bf5d360e17edf9c7d644290db4e154090db2da28da4e3d84d3e6901368",
+            "lrat_sha256": "8f67d46d35b8d7a998544bfd5eea9ed6c5750e13df7165564982b74e971104b4",
+            "actions": 35195,
+            "clauses": 4824
+          },
+          {
+            "case": 15,
+            "units": [
+              3,
+              6,
+              9,
+              13
+            ],
+            "cnf_sha256": "6b33c474054fd1b71c15c89d116da8caf66b6e89aa07750de8aaaaa4164bc123",
+            "lrat_sha256": "65d01bb77848d758f2ff699715ecba2ee8f16b838c12debc7cef1154d7eae01e",
+            "actions": 21695,
+            "clauses": 4824
+          }
+        ],
+        "previous_capacities_sha256": "0ed02ff7ac3cc663db9dd45105b0165f0726227ad1afc097eb430e44d6160853"
+      }
     },
     {
       "width": 64,
       "cardinality": 29,
       "witness": "2686180583480578413",
-      "search_nodes": 332683190
+      "search_nodes": 332683190,
+      "proof": "Lean Std LRAT replay of every selector assignment",
+      "cover": {
+        "width": 64,
+        "target": 30,
+        "selectors": [
+          3,
+          6,
+          9,
+          13
+        ],
+        "parts": [
+          {
+            "case": 0,
+            "units": [
+              -3,
+              -6,
+              -9,
+              -13
+            ],
+            "cnf_sha256": "f52ba44c08c8a3b54695d55d53db3f15ad11ede27ed2f9af0a7805c5a10bfb80",
+            "lrat_sha256": "05bfdff4a05d1780b64b88c381b897f888528df84eccd1c17932105b07db4cd7",
+            "actions": 666263,
+            "clauses": 5549
+          },
+          {
+            "case": 1,
+            "units": [
+              3,
+              -6,
+              -9,
+              -13
+            ],
+            "cnf_sha256": "7d806196b4ab61ea3109e03c96c0d17d3a12b89ad87994f9aaf355086364012f",
+            "lrat_sha256": "c49c92b7f30ba3f47628e803e2532641e0a271e4292aa83aeec9233e523e7239",
+            "actions": 694126,
+            "clauses": 5549
+          },
+          {
+            "case": 2,
+            "units": [
+              -3,
+              6,
+              -9,
+              -13
+            ],
+            "cnf_sha256": "525b77a4f117b75ee843c4d0ae9854891e5ea9ea63d5f692531195cfea038a5e",
+            "lrat_sha256": "a71d6b0d77b2eb2a95a88e4777f5e8fbb8dcad465d69b5ee554793f17594976f",
+            "actions": 392951,
+            "clauses": 5549
+          },
+          {
+            "case": 3,
+            "units": [
+              3,
+              6,
+              -9,
+              -13
+            ],
+            "cnf_sha256": "d524dd54c8eafa72eeaad607f7e6e10e7ee7f5c1ce65f40cbe048e9f10d85b3d",
+            "lrat_sha256": "82c1ca97ab1969b186198c6a34623ae7995f056fae83e5a74ceb028c0627d17b",
+            "actions": 633897,
+            "clauses": 5549
+          },
+          {
+            "case": 4,
+            "units": [
+              -3,
+              -6,
+              9,
+              -13
+            ],
+            "cnf_sha256": "1095233786bd7f459a94cc16b4f2958d120c33f8630386de357c29cc328ff75a",
+            "lrat_sha256": "838a951a8655c24a8d6db0931829fccfa80e0cc16e14a1c80ab08c3a8a340f7d",
+            "actions": 439551,
+            "clauses": 5549
+          },
+          {
+            "case": 5,
+            "units": [
+              3,
+              -6,
+              9,
+              -13
+            ],
+            "cnf_sha256": "cffb6c12846792378021c1b5e49fd177853bc9eb3c90317a7b2d54170f0bff5f",
+            "lrat_sha256": "680a9a411d3c9a314003cbedc01af325b100e027adbefaa53276a87aa08e8e39",
+            "actions": 776871,
+            "clauses": 5549
+          },
+          {
+            "case": 6,
+            "units": [
+              -3,
+              6,
+              9,
+              -13
+            ],
+            "cnf_sha256": "594657663dd464369ba8525daf9ea19aae46da9e6ead35dd44b7176ea940ee08",
+            "lrat_sha256": "c895e231730cc41d394a24f573802d5f0c214ffb57fa471b226e3dada9fc345f",
+            "actions": 248438,
+            "clauses": 5549
+          },
+          {
+            "case": 7,
+            "units": [
+              3,
+              6,
+              9,
+              -13
+            ],
+            "cnf_sha256": "97458c549c1d1bf111326561bfd6bbefcf24398dcdb4e4ce093ae7a3cccea118",
+            "lrat_sha256": "fe1030a3444b771f1c39b7f4c20f773353c23af6ed61f782b9f9b49802a15d7e",
+            "actions": 421971,
+            "clauses": 5549
+          },
+          {
+            "case": 8,
+            "units": [
+              -3,
+              -6,
+              -9,
+              13
+            ],
+            "cnf_sha256": "c9fcfbd74aa134d68720462417a6d77061c4e1b6d867df3e6e19954377cf959f",
+            "lrat_sha256": "9a23e5ca581e24d1ef6d4ccce5ca7ef746f8e4a5604153398ae5ad5978f810a1",
+            "actions": 270942,
+            "clauses": 5549
+          },
+          {
+            "case": 9,
+            "units": [
+              3,
+              -6,
+              -9,
+              13
+            ],
+            "cnf_sha256": "0c4e3a506a719b8d61500edfe847c6f3fedc6009e12e0ea5f179fc9a3d224bc1",
+            "lrat_sha256": "e56501d0deda22968d17105cf669ead29f59c34cb3dd0f4c7a31b337550ad047",
+            "actions": 356935,
+            "clauses": 5549
+          },
+          {
+            "case": 10,
+            "units": [
+              -3,
+              6,
+              -9,
+              13
+            ],
+            "cnf_sha256": "bd620604635aa3497e11fa6710f37f1b384fc0155fadb30389574e167cb867f8",
+            "lrat_sha256": "9bfc54e30e95cb960ffe458e56fb1a0893d78dc1524bf5a0ab61853aaad3dd48",
+            "actions": 204590,
+            "clauses": 5549
+          },
+          {
+            "case": 11,
+            "units": [
+              3,
+              6,
+              -9,
+              13
+            ],
+            "cnf_sha256": "98f8a190debfe8e6ebe08476094c645db51fa956cdf5e1aa1e1d62d76ae94ae9",
+            "lrat_sha256": "e14d1ee700abf0b7f314598ebd26bc25e596473e75be4336c5eb1829d02bc423",
+            "actions": 281567,
+            "clauses": 5549
+          },
+          {
+            "case": 12,
+            "units": [
+              -3,
+              -6,
+              9,
+              13
+            ],
+            "cnf_sha256": "efb35d0b358a9af7074a3527b6b6a13ddc6f57615f150bbfa276abe238a225ee",
+            "lrat_sha256": "10d5474309bbe13aa78bd6d37a8311df1fa0fbac5ba0461f8e3f94d082217c17",
+            "actions": 139384,
+            "clauses": 5549
+          },
+          {
+            "case": 13,
+            "units": [
+              3,
+              -6,
+              9,
+              13
+            ],
+            "cnf_sha256": "e7418a2fc5931ca1817990a9938f2422dc06c30b8adc0d9ddc4e8e7119da666d",
+            "lrat_sha256": "adbf9c14fbecabf798650f61e2775fb71835a66dd0bf79bbb6f7cd136f9b4314",
+            "actions": 241114,
+            "clauses": 5549
+          },
+          {
+            "case": 14,
+            "units": [
+              -3,
+              6,
+              9,
+              13
+            ],
+            "cnf_sha256": "afe21d8240eeb110c1407aaa3046ff29b473e65182721949f2c30bb8d262937a",
+            "lrat_sha256": "7c6eb357fdad0840034091884d1c87659b64e549a85c2d689a14936d4b8f2f07",
+            "actions": 89570,
+            "clauses": 5549
+          },
+          {
+            "case": 15,
+            "units": [
+              3,
+              6,
+              9,
+              13
+            ],
+            "cnf_sha256": "ae4638f297e5f1130f518d927f3e5c9f7c3b2660195b1896583a03213bf53d09",
+            "lrat_sha256": "39f55951492e3b379219f85896b333f89a9c85c9c3cb09471b9ff6e2852dfa90",
+            "actions": 185608,
+            "clauses": 5549
+          }
+        ],
+        "previous_capacities_sha256": "09a753170074546b7ae71b3187169c3ede502dc187092c64e30254132b58518a"
+      }
     },
     {
       "width": 65,
       "cardinality": 29,
       "witness": "2686180583480578413",
-      "search_nodes": 835568174
+      "search_nodes": 835568174,
+      "proof": "Lean Std LRAT replay of every selector assignment",
+      "cover": {
+        "width": 65,
+        "target": 30,
+        "selectors": [
+          3,
+          6,
+          9,
+          13
+        ],
+        "parts": [
+          {
+            "case": 0,
+            "units": [
+              -3,
+              -6,
+              -9,
+              -13
+            ],
+            "cnf_sha256": "b67f3e2eb94c9fb311b9234156a5bf0a705f7f3e463aaaa13d85492cbddbdb25",
+            "lrat_sha256": "1810d9bc8d0dffad34e6405214c7130f09434a5adfa3600c3c1aed4dfc3d820e",
+            "actions": 1156616,
+            "clauses": 6327
+          },
+          {
+            "case": 1,
+            "units": [
+              3,
+              -6,
+              -9,
+              -13
+            ],
+            "cnf_sha256": "61fea42ddee7694b1d4fc9d9a5db8bd68a50fd6a15073fdef5d89deeb3e61938",
+            "lrat_sha256": "b82f7ce155df531bd0ad5b3ff43f436cc06647e268861b6d8b77ca8891dd5117",
+            "actions": 1430630,
+            "clauses": 6327
+          },
+          {
+            "case": 2,
+            "units": [
+              -3,
+              6,
+              -9,
+              -13
+            ],
+            "cnf_sha256": "6fa5a1185bf5a847461b47da258c37bea21684a84b3abe90b305cbef801d4363",
+            "lrat_sha256": "f0e65e8c2fafc147d7f754caddebe309c8e208718bfc799071021038949ed9da",
+            "actions": 988452,
+            "clauses": 6327
+          },
+          {
+            "case": 3,
+            "units": [
+              3,
+              6,
+              -9,
+              -13
+            ],
+            "cnf_sha256": "27edb88873f4ba5908cfdf3fd0386ae137d9dbb55f653801fbdb2fa45db815f7",
+            "lrat_sha256": "c1dfd2afb6b3117cd4d19ea57a94d7ea8fea2eaabc119acbf0e8ee54353e793d",
+            "actions": 1219366,
+            "clauses": 6327
+          },
+          {
+            "case": 4,
+            "units": [
+              -3,
+              -6,
+              9,
+              -13
+            ],
+            "cnf_sha256": "b30cb9245c47f32c8fa21c15f0fae8f23240361c851852cb891e91f7ad227e86",
+            "lrat_sha256": "9ce1f85224ee49b79305908fb977048682ba004b131477b57f9a062c2435ed41",
+            "actions": 1217278,
+            "clauses": 6327
+          },
+          {
+            "case": 5,
+            "units": [
+              3,
+              -6,
+              9,
+              -13
+            ],
+            "cnf_sha256": "a3f5a61748fb64335d469eead2ea60bb06530dfb8d1aab3c108435a3210af2ef",
+            "lrat_sha256": "70d5c93b65b5fce03fbc6ab3068550f870fa9d33c4fddcc87aa398a9e1c0be9b",
+            "actions": 1813797,
+            "clauses": 6327
+          },
+          {
+            "case": 6,
+            "units": [
+              -3,
+              6,
+              9,
+              -13
+            ],
+            "cnf_sha256": "a353c6f300fca254a9b48cd056a2ff914c10aa11746165ad5438b81a69635b2e",
+            "lrat_sha256": "e096d647ef49ed22ea78a9b44ce3c824e9ec29231d586bdc93a2de64bda1d96f",
+            "actions": 761725,
+            "clauses": 6327
+          },
+          {
+            "case": 7,
+            "units": [
+              3,
+              6,
+              9,
+              -13
+            ],
+            "cnf_sha256": "905e131d393909daa5a93364b2d9e5076bb3bc99a2f2b363545d32872e69d25c",
+            "lrat_sha256": "469182720fbbdfdb0d6a748a31a7aa77107fe4a0700d3edee21d5c40a60e1d96",
+            "actions": 820597,
+            "clauses": 6327
+          },
+          {
+            "case": 8,
+            "units": [
+              -3,
+              -6,
+              -9,
+              13
+            ],
+            "cnf_sha256": "60b0f91a32709d3fdf20cb4fe7882aae4b6de2e23c7fa7706bc28da9da253fa7",
+            "lrat_sha256": "c15614863a3dc74093daa80d6a4127b82b062a7082d3bf12e45a36f16bb196e7",
+            "actions": 753705,
+            "clauses": 6327
+          },
+          {
+            "case": 9,
+            "units": [
+              3,
+              -6,
+              -9,
+              13
+            ],
+            "cnf_sha256": "838e8ee7ef0d4466a2de9c38c58ca1db2f2114b91ef34460f315ca9c25f6712c",
+            "lrat_sha256": "0c2e985a0f143b305e53749d760ddc7697c3059e09895fdbf591511196d3320d",
+            "actions": 845779,
+            "clauses": 6327
+          },
+          {
+            "case": 10,
+            "units": [
+              -3,
+              6,
+              -9,
+              13
+            ],
+            "cnf_sha256": "58f8e5144b645e7a9b7197b8ca11802765e79d7e9c0cb05d1279cc972ed5db9f",
+            "lrat_sha256": "2683cfd2d370cd2d1b64a8ccd7d1146f8b722cd32a3528dbf8ff9726ad769e0e",
+            "actions": 695521,
+            "clauses": 6327
+          },
+          {
+            "case": 11,
+            "units": [
+              3,
+              6,
+              -9,
+              13
+            ],
+            "cnf_sha256": "3fb1ce30d32021af66be67f5d226abc311073d8d98e0d98a8982f48b38c721e4",
+            "lrat_sha256": "f6141e3ae79ec3d395126edcdd5403447619ba517b01c6bdfa74ca6ed972c94a",
+            "actions": 633617,
+            "clauses": 6327
+          },
+          {
+            "case": 12,
+            "units": [
+              -3,
+              -6,
+              9,
+              13
+            ],
+            "cnf_sha256": "716dddc6dc42116e3925812c9268e2f11b6b1fb940c253f81e1239f55f42d053",
+            "lrat_sha256": "9b692b041c39b4d584fda28e730eab09f9c71508dd3b960b46d93f82c1aa6241",
+            "actions": 287490,
+            "clauses": 6327
+          },
+          {
+            "case": 13,
+            "units": [
+              3,
+              -6,
+              9,
+              13
+            ],
+            "cnf_sha256": "09a58ee864b829c35503d8f2aa78327ebd6246f16b0d6a16b61d72108153c418",
+            "lrat_sha256": "8161ba85e0e919fa53c23b4ab5f471e61be1ebd4186133730d3aec53dece674c",
+            "actions": 672775,
+            "clauses": 6327
+          },
+          {
+            "case": 14,
+            "units": [
+              -3,
+              6,
+              9,
+              13
+            ],
+            "cnf_sha256": "1e89a166004b731c4e00aaa5c43c55e5f76599afca513d51b8cf6962a0ad8c0e",
+            "lrat_sha256": "05bfe370e14b0d7297c1fc5a787a9062cbdb4a0395d995d97da91013033c95b7",
+            "actions": 397657,
+            "clauses": 6327
+          },
+          {
+            "case": 15,
+            "units": [
+              3,
+              6,
+              9,
+              13
+            ],
+            "cnf_sha256": "dad97b7bc9afea587bb42aca3c0c50651bc4ad25fc9d2e9c27408cff1833ec17",
+            "lrat_sha256": "5092d230396c663e142423ae65527bf028b9dec57ecbc363e36ef944864a27ea",
+            "actions": 414668,
+            "clauses": 6327
+          }
+        ],
+        "previous_capacities_sha256": "4d08516d0fb6b50277d8d5049e26b5eced5ad8b1f268be69b51f812d2daf7ca0"
+      }
     },
     {
       "width": 66,
@@ -608,7 +1274,12 @@
       "cnf_sha256": "0fa2c791d48991c59e6484e0962a8365433ae201769df24f5fc018c147be06c5",
       "lrat_sha256": "36ef1385d05a825e6b6e2b9ffe090ce221eab260b69c92d00859df21e7b8803d"
     },
-    "62": null,
+    "62": {
+      "actions": 4771560,
+      "clauses": 5842,
+      "cnf_sha256": "245e4a84564ec19de3d7d3ae9dbe564f4beb065ce05d5b180794c6087421f663",
+      "lrat_sha256": "a41d6e85f54eea41fe34ab8567ca68b7ee016885412c43b9aa4820689c2c4b3b"
+    },
     "67": null
   },
   "width58_to_width62": {
