@@ -608,7 +608,8 @@
       "cnf_sha256": "0fa2c791d48991c59e6484e0962a8365433ae201769df24f5fc018c147be06c5",
       "lrat_sha256": "36ef1385d05a825e6b6e2b9ffe090ce221eab260b69c92d00859df21e7b8803d"
     },
-    "62": null
+    "62": null,
+    "67": null
   },
   "width58_to_width62": {
     "maximum_overlap": 16,
