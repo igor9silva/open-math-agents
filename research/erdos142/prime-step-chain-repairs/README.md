@@ -46,6 +46,27 @@ With q holes, the q disjoint full tiles each contain one. Their offsets are weak
 
 If each allowed residue may be used **at most once**, the longest prefix [0,n) whose p-windows can all be hit has length **s p + min T**, for every nonempty T. At this length place the s offsets in decreasing order, one per tile. For a longer prefix, the first s tiles force all s columns to be used. Extending by one site would require every offset to exceed min T, or would force an additional whole tile. For example, p=7 and T={1,3,5} give n=22. Holes at {5,10,15} hit every 7-window at length 22, and length 23 is impossible with those three columns used once each. [Exact distinct-column horizon](lean/HorizonteDeColunasDistintas.lean)
 
+## Physical windows, ordered fringe matching and the one-exception grid
+
+Work in zero-based coordinates [0,N), with N=pd+t and 0≤t≤pd. Split the interval into a left fringe [0,t), a center [t,pd), and a right fringe [pd,N). A set H hits **every actual length-p progression of step d** precisely when each residue modulo d satisfies one of the following conditions.
+
+* The residue contains a hole in the center.
+* It contains a left hole x and a right hole y with **y−pd≤x**.
+
+If a residue has no central hole, take its last left hole x. The progression starting at x+d forces a right hole by x+pd. Conversely the ordered pair hits every p-window in that residue. This characterization includes progressions starting between full-row boundaries. If t+d≤pd, let D be the number of residues failing both tests. The exact number of additions needed for this one direction is D. One new central site in each failed residue suffices. Even when deletions are allowed and the net size can increase by at most s, any repaired configuration differs at at least 2D−s sites. [Window equivalence](lean/BordasDeUmPasso.lean) · [Exact additive and edit bounds](lean/DefeitoExatoDeUmPasso.lean) · [555tery's full-row defect criterion, log 22](https://github.com/555tery/quandle-orbit-series/issues/84#issuecomment-7265651451)
+
+For the prime-plateau parameters N=p(p−1)+j, 1≤j<p, choose d=p−s with 1≤s<p and t=p(s−1)+j≤pd. Assume H hits steps 1 and d, and |H|≤p+j−2. The two fringes admit a matching that leaves **at most j−1 holes on either side**. Each matched pair has x≡y (mod d) and y−pd≤x. The pairs can even use distinct residues. For any thresholds u(c), count left holes x with x<u(x mod d) and right holes y with y−pd<u(y mod d). The first count exceeds the second by at most j−1. Each residue may choose its own threshold. The allowance j−1 is sharp for every 1≤j<p under these hypotheses, already at d=p−1. These conclusions require no assumption about concentration in a column. [Ordered matching](lean/EmparelhamentoDasBordas.lean) · [Offset and prefix inequalities](lean/OrcamentoNasDuasBordas.lean) · [Sharpness](lean/ExcessoOtimoNasBordas.lean)
+
+Apply this to the grid of multiples of b in [1,N] from 555tery's one-exception example. Let b be prime, p=b+g, g≥1, g²+2<b, j=g+2 and N=p(p−1)+j. The grid hits every feasible direction except b. Adding exactly **b−1** holes suffices for *all* directions and is optimal. Each optimal repair has one new site in the common window intersection of each missing residue. Writing v=g²+2 gives the number of optimal repairs
+
+    b^v (b+1)^(b−1−v).
+
+For p=13 and b=11 the grid has 14 holes in [1,160]. Ten additions suffice, and there are exactly **36,735,088,896** minimum repairs. Lean checks the general count. The original affordable budget is one above the initial grid size. Even covering just the exceptional step under that budget requires at least 2b−3 changed sites, counting both removals and additions. The leading-constant question remains open. The one-exception construction and additive lower bound come from 555tery. Their log 31 also observes that one common site per tested missing residue suffices in this length range. The results here give the exact multiplicity, the physical-window matching and its sharp offset bound. [555tery's obstruction](https://github.com/555tery/quandle-orbit-series/issues/84#issuecomment-7271126720) · [555tery's log 31](https://github.com/555tery/quandle-orbit-series/issues/84#issuecomment-7271331508) · [Minimum-repair classification](lean/TodosOsReparosDaGrade.lean) · [Closed count](lean/ContagemDeResiduosNasBordas.lean) · [Complete nearby-grid theorem](lean/GradeDePrimosProximos.lean)
+
+For an independent finite audit, enumerate all mark sets in intervals up to length 12 and solve the minimum-additions problem by dynamic programming over supersets. The script also tests the worst residue-dependent prefix thresholds in 165 affordable two-step examples and the product formula in 53 nearby-prime grids below 300.
+
+    python3 verify_fringes.py
+
 ## Verification and context
 
 Use Lean 4.33.1 with the pinned formal-conjectures build. Every module in the manifest is compiled from source and independently replayed by leanchecker. The endpoint axiom reports list propext, Classical.choice and Quot.sound. The two short numerical audits use Python’s standard library. [Pinned project](https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53)
