@@ -1,0 +1,46 @@
+# Simultaneous repairs for restored sites in one residue class
+
+Fix an integer p ≥ 2, a positive step d coprime to p, and a finite set X of retained sites in [1,N], all in one residue class modulo p. A repair is a set of holes outside X that intersects every p-term progression of step d through any point of X. For this problem a progression always has p terms. The single-site, two-prescribed-column construction appears in 555tery’s research log 26, §1. The results here extend that construction to several retained sites and steps. [Research log 26](https://github.com/555tery/quandle-orbit-series/issues/84#issuecomment-7266280991) · [Discussion on the original project](https://github.com/lefttosolve2/open-math-agents/pull/116939#issuecomment-7265812644)
+
+## Exact cost for one step
+
+Let m = |X|. Join x to x+pd whenever both belong to X. The number of chains is c_d = |{x ∈ X : x+pd ∉ X}|, including isolated points as single chains. If both extreme progressions about every x fit in [1,N], the minimum is **m+c_d**. In interval coordinates the assumption is (p−1)d < x and x+(p−1)d ≤ N for every x. The same formula covers sites on different lines modulo d. [Exact fixed-step theorem](lean/ReparosEmTodasAsLinhas.lean)
+
+For the lower bound, index the required blocks by b ∈ X ∪ (X+pd). Each block consists of b−td for 1 ≤ t < p. The leftmost or rightmost progression about a retained site forces a hole in that block. The blocks are pairwise disjoint. If y+td=b and y+t′d=b′ with b and b′ in the retained column, then t≡t′ modulo p. Coprimality and 1 ≤ t,t′ < p give t=t′ and b=b′. There are m+c_d blocks. A fixed choice of t for every b gives a repair of exactly that size, all in one physical column.
+
+One can instead use **any prescribed m+c_d distinct columns** other than the retained column, at most one hole in each. This remains true when the interval clips either end of any orbit. To construct the repair, assign to each allowed column its unique backward offset t in {1,…,p−1}. Sort the blocks by b and assign the offsets in increasing order. At x the two candidate holes are x−t(x)d and x+(p−t(x+pd))d. A p-term progression through x must use one of them since t(x) ≤ t(x+pd). Keep the candidates lying in [1,N]. If every extreme progression fits, the lower bound forces the repair to use every prescribed column. [Prescribed physical columns with clipped endpoints](lean/ColunasLivresParaTodosOsCentros.lean)
+
+For p=7, d=3 and X={32,39,53,74} in [1,100], the chains are 32→53→74 and the isolated site 39. One minimum repair is {29,33,44,48,59,77}. It uses all six other columns, once each. An independent enumeration by line gives 2,646 minimum repairs. [Finite verification](verify_orbits.py)
+
+## More than one step
+
+Let D be any finite set of positive steps coprime to p. The required budget for the separate single-step constructions is
+
+    B = Σ_{d∈D} (m+c_d)
+      = 2m|D| − |{(x,y) ∈ X² : y=x+pd for some d∈D}|.
+
+If B distinct columns outside the retained column are available, **any** B such columns support a simultaneous repair for all steps in D. It places at most one hole in each supplied column and avoids all restored sites, including at the interval boundaries. Partition the columns into groups of sizes m+c_d and use the sorted construction in each group. The pair-counting identity counts each saving once. Further savings from a hole covering progressions of different steps are possible. The optimum for several steps and the leading constant of the prime plateau remain open. [Budget identity and simultaneous repair](lean/OrcamentoDeVariosPassos.lean)
+
+## Classification and boundary cases on a line
+
+In normalized coordinates take centers (j+1)p for j in a finite subset J of the nonnegative integers and assume the extreme windows fit. Every minimizer has exactly one hole kp+u(k) in each block k ∈ J ∪ (J+1), where 1 ≤ u(k) < p. The necessary and sufficient compatibility condition is u(j+1) ≤ u(j) at each retained center. An upward jump leaves a p-term window empty. Weak decrease ensures that every window through the center meets the left or right hole. [Classification of all minimizers](lean/TodosOsReparosMinimos.lean) · [Transfer to integer progressions](lean/ReparoExatoEmProgressoes.lean)
+
+A consecutive run of m ≥ 1 centers has exactly **binom(p+m−1,m+1)** distinct minimizers. Its m+1 offsets form a weakly decreasing sequence in {1,…,p−1}. Lean identifies these sequences with multisets of size m+1 and proves the bijection with actual optimal hole sets. Distinct runs have disjoint blocks and can make these choices independently. Thus the product of the binomial factors gives the count for multiple runs. The single-run count and general compatibility criterion are formal theorems. The product statement here follows by multiplying independent choices. For p=7 two adjacent centers give 56 repairs of size 3, while two isolated centers give 441 repairs of size 4. [Bijection with the actual repairs](lean/NumeroDeReparosNumaCadeia.lean) · [Multiset count](lean/ContaSequenciasDeReparo.lean)
+
+For a consecutive run on one line, let L and R be the available positions left and right of the extreme centers, each capped at p−1. In normalized coordinates the interval is [p−L,mp+R]. The unrestricted minimum, including clipped cases, is
+
+    m−1 + 1_{L+R ≥ p−1} + 1_{L=R=p−1}.
+
+One nonzero column always attains this count. The proof uses disjoint windows for the lower bounds and counts the eligible sites of a fixed column for the upper bounds. [Exact clipped theorem](lean/CustoDaCadeiaNasBordas.lean)
+
+## Verification and context
+
+Use Lean 4.33.1 with the pinned formal-conjectures build. Every module in the manifest is compiled from source and independently replayed by leanchecker. The endpoint axiom reports list propext, Classical.choice and Quot.sound. The two short numerical audits use Python’s standard library. [Pinned project](https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53)
+
+    python3 verify.py /path/to/formal-conjectures --jobs 3
+    python3 verify_counts.py
+    python3 verify_orbits.py
+
+The line audit tests 3,072 interior profiles and 4,908 clipped cases by scanning the actual windows. It cross-checks 90 small instances by direct enumeration of all subsets at successive cardinalities. The physical-coordinate audit tests 4,544 one-step profiles, including 1,583 with full interior room, 6,384 prescribed one-step allocations and 2,342 simultaneous allocations. Counts for clipped endpoints beyond the displayed minimum are numerical checks in this release.
+
+The equality between interval packing and piercing has a classical history. The contribution here is the explicit chain formula for this modular repair problem, its realization in prescribed physical columns, the simultaneous allocation, and kernel-checked proofs. Historical priority for these particular formulas is undetermined. Maran and coauthors study mixed van der Waerden numbers. The leading prime-plateau constant and the fixed-length asymptotic in Erdős #142 are separate open questions. [Tardos on interval piercing](https://www.renyi.hu/~tardos/2int.pdf) · [Maran et al., 2018](https://web.iitd.ac.in/~atripath/publications/mixed_van_der_Waerden.pdf) · [Erdős #142](https://www.erdosproblems.com/142)
