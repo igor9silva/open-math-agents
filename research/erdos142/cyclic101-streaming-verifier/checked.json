@@ -1,0 +1,66 @@
+{
+  "modulus": 101,
+  "progression_length": 4,
+  "quartic_slice": {
+    "evaluation": "Lean executable",
+    "roots": 3056,
+    "leaves": 3094458,
+    "roots_by_quartic_occupancy": {
+      "13": 2818,
+      "14": 232,
+      "15": 6
+    },
+    "global_leaves": 3094458,
+    "square_leaves": 0,
+    "largest_root_leaves": 3446,
+    "total_size_upper_bound": 31,
+    "matching_witness": "kernel theorem Erdos142SquareExamples.attainable_thirteen"
+  },
+  "kernel_pages": {
+    "pages": [
+      22,
+      25
+    ],
+    "roots": 16,
+    "leaves": 8213,
+    "global_leaves": 6387,
+    "square_leaves": 1826,
+    "groups": [
+      {
+        "module": "FlorestaM32G000D",
+        "page": 22,
+        "leaves": 1932,
+        "roots": 4
+      },
+      {
+        "module": "FlorestaM32G001D",
+        "page": 25,
+        "leaves": 1972,
+        "roots": 3
+      },
+      {
+        "module": "FlorestaM32G002D",
+        "page": 25,
+        "leaves": 866,
+        "roots": 2
+      },
+      {
+        "module": "FlorestaM32G003D",
+        "page": 25,
+        "leaves": 1907,
+        "roots": 2
+      },
+      {
+        "module": "FlorestaM32G004D",
+        "page": 25,
+        "leaves": 1536,
+        "roots": 5
+      }
+    ]
+  },
+  "unrestricted": {
+    "normalized_root_count": 97741,
+    "kernel_coverage": "pages 22 and 25 in this package",
+    "conditional_theorem": "Erdos142Streaming.upper_of_complete"
+  }
+}
