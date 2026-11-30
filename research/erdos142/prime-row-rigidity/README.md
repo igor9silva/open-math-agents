@@ -128,3 +128,5 @@ With Lean 4.33.1 and a prepared [formal-conjectures checkout at 9097e2f](https:/
     python3 audit_remainder.py
     python3 frontier_check.py --small-search
     python3 frontier_check.py --band-search
+
+The six exceptional p=23 placements now use 671 AP nodes in six modules. The verifier accepts an optional `--jobs 3` to compile independent modules concurrently. Each module receives its own Lean compilation and independent kernel replay in a fresh build directory.
