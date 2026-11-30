@@ -1,6 +1,12 @@
 # An extremal 31-point set meets every affine quartic class modulo 101
 
-Let H be the 25 nonzero fourth powers in ℤ/101ℤ. The maximum cardinality of a four-term-progression-free set disjoint from a prescribed affine image of H is **30**. Thus every progression-free 31-point set meets each of the 404 distinct affine images. Some intersections have just one point. This is a computer-assisted result. Lean proves the attaining example and the reduction to an explicit finite exclusion. C++ exhausts the whole exclusion.
+Let H be the 25 nonzero fourth powers in ℤ/101ℤ. The maximum cardinality of a four-term-progression-free set disjoint from a prescribed affine image of H is **30**. Thus every progression-free 31-point set meets each of the 404 distinct affine images. Some intersections have just one point. This is a computer-assisted result. Lean proves the attaining example and the reduction to an explicit finite exclusion. A separate Lean executable has now checked the complete finite exclusion against the certified root table.
+
+## Full certificate replay
+
+The Lean reader accepted all 97,741 words for each of the three possible anchors. Its checks covered 9,627,294, 7,566,238 and 6,050,902 terminal bounds respectively, for 23,244,434 leaves in all. It also rejected a damaged certificate, a duplicate word and a catalogue with missing entries. The inference from a complete checked catalogue to the sharp maximum of 30 has a separate ordinary-kernel proof. The full numerical forest ran through the Lean executable. An ordinary-kernel replay of every concrete leaf remains open. [Formal inference](lean/LivroDeCoberturaQuartica101.lean) · [Lean reader](CheckEmptyQuartic101.lean) · [Receipts and controls](forest-run.txt)
+
+Run `python3 verify.py /path/to/formal-conjectures --quartic-forest all` with Lean 4.33.1 and the pinned project identified below. This rebuilds the mathematical dependencies, runs the small control and streams all three regenerated catalogues through Lean. Use `--quartic-forest control` to run only the positive and negative controls after the proof build.
 
 ## Lower bound
 

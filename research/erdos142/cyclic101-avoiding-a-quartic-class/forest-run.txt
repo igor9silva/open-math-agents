@@ -1,0 +1,14 @@
+anchor 0 part 0/1 roots 97741 leaves 9627294
+anchor 1 part 0/1 roots 97741 leaves 7566238
+anchor 2 part 0/1 roots 97741 leaves 6050902
+All three catalogues covered. The maximum outside the fixed quartic coset is 30.
+
+anchor 0 part 0/1 roots 8 leaves 762
+anchor 0: accepted 8 words, 762 leaves
+anchor 1 part 0/1 roots 8 leaves 460
+anchor 1: accepted 8 words, 460 leaves
+anchor 2 part 0/1 roots 8 leaves 270
+anchor 2: accepted 8 words, 270 leaves
+Rejected: invalid certificate for anchor 0, word 1023
+Rejected: duplicate word 1023
+Rejected: missing required words for anchor 0

@@ -9,6 +9,7 @@ from pathlib import Path
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 from urllib.request import urlopen
 
@@ -20,6 +21,7 @@ def main():
     parser.add_argument("--jobs", type=int, default=1, help="maximum number of simultaneous module checks")
     parser.add_argument("--endpoint", action="append", help="rebuild this theorem module and its dependencies")
     parser.add_argument("--cli-replay", action="store_true", help="use the leanchecker command-line prefix search")
+    parser.add_argument("--quartic-forest", choices=["control","all"])
     args = parser.parse_args()
     if args.jobs < 1:
         parser.error("--jobs must be positive")
@@ -97,6 +99,14 @@ def main():
                     completed += 1
                     print(f"Verified {completed}/{len(selected)} {name}",flush=True)
                     graph.done(name)
+        if args.quartic_forest:
+            if "LivroDeCoberturaQuartica101" not in selected:
+                raise ValueError("the forest reader requires LivroDeCoberturaQuartica101")
+            env["PATH"] = str(Path(bins["lean"]).parent) + os.pathsep + env["PATH"]
+            subprocess.run([sys.executable, root / "control_empty_forest.py"], cwd=root, env=env, check=True)
+            if args.quartic_forest == "all":
+                subprocess.run([sys.executable, root / "replay_empty_forest.py", "--lean", bins["lean"]],
+                               cwd=root, env=env, check=True)
     print(f"Compiled and independently replayed all {len(selected)} modules.",flush=True)
 
 if __name__ == "__main__":

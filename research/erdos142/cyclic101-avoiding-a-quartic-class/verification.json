@@ -1,7 +1,8 @@
 {
   "ordinary_kernel_replays": [
     "ExemploLivreForaDoQuarto101",
-    "CoberturaForaDeUmQuarto101"
+    "CoberturaForaDeUmQuarto101",
+    "LivroDeCoberturaQuartica101"
   ],
   "lean": "4.33.1",
   "axioms": [
@@ -29,5 +30,21 @@
     "actions": 2604,
     "checker": "executable Lean standard-library LRAT checker",
     "proof_sha256": "3e39963044419f84f62dbbbb1c217d883af426f2a776394b37ca0f5af3849c13"
+  },
+  "lean_executable_upper_bound": {
+    "anchors": 3,
+    "roots_per_anchor": 97741,
+    "total_roots": 293223,
+    "leaves_by_anchor": [
+      9627294,
+      7566238,
+      6050902
+    ],
+    "total_leaves": 23244434,
+    "controls": [
+      "corrupted bound",
+      "duplicate word",
+      "missing root coverage"
+    ]
   }
 }
