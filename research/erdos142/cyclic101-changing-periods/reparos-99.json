@@ -1,0 +1,57 @@
+[
+  {
+    "losses": 0,
+    "maximum": 29,
+    "ways": 1,
+    "nodes": 2,
+    "width": 77,
+    "digits": 75607946709985688527499,
+    "scale": 1,
+    "origin": 0,
+    "untransformed": 75607946709985688527499
+  },
+  {
+    "losses": 1,
+    "maximum": 28,
+    "ways": 31,
+    "nodes": 59,
+    "width": 66,
+    "digits": 50082984071365108363,
+    "scale": 1,
+    "origin": 0,
+    "untransformed": 50082984071365108363
+  },
+  {
+    "losses": 2,
+    "maximum": 28,
+    "ways": 57,
+    "nodes": 585,
+    "width": 72,
+    "digits": 2411266225505919279755,
+    "scale": 1,
+    "origin": 0,
+    "untransformed": 2411266225505919279755
+  },
+  {
+    "losses": 3,
+    "maximum": 29,
+    "ways": 4,
+    "nodes": 3678,
+    "width": 76,
+    "digits": 49927419076891208715011,
+    "scale": 4,
+    "origin": 88,
+    "untransformed": 226723674161788565430925
+  },
+  {
+    "losses": 4,
+    "maximum": 29,
+    "ways": 30,
+    "nodes": 24964,
+    "width": 65,
+    "digits": 26388033973887517975,
+    "scale": 1,
+    "origin": 98,
+    "untransformed": 316912650070251367361119560331
+  }
+]

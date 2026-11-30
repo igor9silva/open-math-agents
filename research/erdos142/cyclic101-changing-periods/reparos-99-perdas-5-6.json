@@ -1,0 +1,24 @@
+[
+  {
+    "losses": 5,
+    "maximum": 29,
+    "ways": 115,
+    "nodes": 141672,
+    "width": 64,
+    "digits": 13194018360763261577,
+    "scale": 1,
+    "origin": 0,
+    "untransformed": 13194018360763261577
+  },
+  {
+    "losses": 6,
+    "maximum": 30,
+    "ways": 5,
+    "nodes": 700409,
+    "width": 76,
+    "digits": 37803030942420438181143,
+    "scale": 1,
+    "origin": 98,
+    "untransformed": 316912668958572821584394891915
+  }
+]

@@ -1,0 +1,258 @@
+{
+  "cut_coverage": [
+    {
+      "family": 0,
+      "parents": 16,
+      "origins_and_scales": 49600,
+      "checked_and_pruned": [
+        3620800,
+        3024000,
+        594856,
+        1944
+      ],
+      "original_period_widths": {
+        "28": 65,
+        "29": 67,
+        "30": 71,
+        "31": 76
+      }
+    },
+    {
+      "family": 1,
+      "parents": 47,
+      "origins_and_scales": 141000,
+      "checked_and_pruned": [
+        10434000,
+        8676200,
+        1744231,
+        13569
+      ],
+      "original_period_widths": {
+        "27": 59,
+        "28": 61,
+        "29": 67,
+        "30": 71
+      }
+    },
+    {
+      "family": 2,
+      "parents": 2,
+      "origins_and_scales": 6000,
+      "checked_and_pruned": [
+        444000,
+        369200,
+        74148,
+        652
+      ],
+      "original_period_widths": {
+        "27": 63,
+        "28": 68,
+        "29": 71,
+        "30": 79
+      }
+    }
+  ],
+  "counts_under_101": [
+    {
+      "family": 0,
+      "size": 28,
+      "modulus": 99,
+      "patterns": 4
+    },
+    {
+      "family": 1,
+      "size": 27,
+      "modulus": 95,
+      "patterns": 76
+    },
+    {
+      "family": 1,
+      "size": 27,
+      "modulus": 97,
+      "patterns": 144
+    },
+    {
+      "family": 1,
+      "size": 27,
+      "modulus": 99,
+      "patterns": 618
+    },
+    {
+      "family": 1,
+      "size": 28,
+      "modulus": 95,
+      "patterns": 2
+    },
+    {
+      "family": 1,
+      "size": 28,
+      "modulus": 97,
+      "patterns": 2
+    },
+    {
+      "family": 1,
+      "size": 28,
+      "modulus": 99,
+      "patterns": 8
+    },
+    {
+      "family": 2,
+      "size": 27,
+      "modulus": 95,
+      "patterns": 2
+    },
+    {
+      "family": 2,
+      "size": 27,
+      "modulus": 99,
+      "patterns": 10
+    }
+  ],
+  "exceptional": [
+    {
+      "word": "75607946709985688461963",
+      "width": 77,
+      "parent": [
+        11,
+        1,
+        1,
+        [
+          0,
+          15,
+          79
+        ]
+      ],
+      "map_from_first_mod99": [
+        1,
+        0
+      ],
+      "addition99": 16,
+      "ordered_triples101": 170
+    },
+    {
+      "word": "123531527024415986264065",
+      "width": 77,
+      "parent": [
+        11,
+        100,
+        77,
+        [
+          0,
+          15,
+          79
+        ]
+      ],
+      "map_from_first_mod99": [
+        98,
+        76
+      ],
+      "addition99": 60,
+      "ordered_triples101": 170
+    },
+    {
+      "word": "309485070139473498615399349",
+      "width": 89,
+      "parent": [
+        11,
+        100,
+        66,
+        [
+          0,
+          15,
+          77
+        ]
+      ],
+      "map_from_first_mod99": [
+        98,
+        65
+      ],
+      "addition99": 49,
+      "ordered_triples101": 172
+    },
+    {
+      "word": "420126520844925369178914817",
+      "width": 89,
+      "parent": [
+        11,
+        1,
+        79,
+        [
+          0,
+          15,
+          77
+        ]
+      ],
+      "map_from_first_mod99": [
+        1,
+        23
+      ],
+      "addition99": 39,
+      "ordered_triples101": 172
+    }
+  ],
+  "repairs": [
+    {
+      "losses": 0,
+      "best": 29,
+      "ways": 1,
+      "width": 77,
+      "deletion_sets": 1
+    },
+    {
+      "losses": 1,
+      "best": 28,
+      "ways": 31,
+      "width": 66,
+      "deletion_sets": 28
+    },
+    {
+      "losses": 2,
+      "best": 28,
+      "ways": 57,
+      "width": 72,
+      "deletion_sets": 378
+    },
+    {
+      "losses": 3,
+      "best": 29,
+      "ways": 4,
+      "width": 76,
+      "deletion_sets": 3276
+    },
+    {
+      "losses": 4,
+      "best": 29,
+      "ways": 30,
+      "width": 65,
+      "deletion_sets": 20475
+    },
+    {
+      "losses": 5,
+      "best": 29,
+      "ways": 115,
+      "width": 64,
+      "deletion_sets": 98280
+    },
+    {
+      "losses": 6,
+      "best": 30,
+      "ways": 5,
+      "width": 76,
+      "deletion_sets": 376740
+    },
+    {
+      "losses": 7,
+      "best": 30,
+      "ways": 18,
+      "width": 67,
+      "deletion_sets": 1184040
+    },
+    {
+      "losses": 8,
+      "best": 30,
+      "ways": 47,
+      "width": 67,
+      "deletion_sets": 3108105
+    }
+  ]
+}

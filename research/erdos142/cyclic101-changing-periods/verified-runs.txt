@@ -1,0 +1,49 @@
+Run record, 2026-11-30T20:38+00:00
+Lean 4.33.1, formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53.
+
+Ordinary kernel replays completed on the indicated mathematical endpoints.
+  TrintaEmSetentaEUm101 — Erdos142NarrowThirty.interval
+  OrdemDosBlocosCiclicos — Erdos142RadixOrdering.best_order, Erdos142RadixOrdering.best_interval
+  QuatroCortesDeDuploPeriodo — Erdos142SharedDigits.two_periods, Erdos142SharedDigits.source, Erdos142SharedDigits.two_types_101, Erdos142SharedDigits.one_type_99, Erdos142SharedDigits.interval_99
+  CertificaCortesDePeriodo — Erdos142CutCertificate.sound, Erdos142CutCertificate.good_of_cyclic
+  LivroDosPeriodosMenores101 — Erdos142CutPages.normalize, Erdos142CutPages.classify
+  TesteExatoDePassosCiclicos — Erdos142ExactCyclicTest.exact_test
+  UmaAdicaoEmNoventaENove — Erdos142SharedRepairs.unique_addition, Erdos142SharedRepairs.six_losses_attain_thirty, Erdos142SharedRepairs.interval29, Erdos142SharedRepairs.interval30, Erdos142SharedRepairs.mixed, Erdos142SharedRepairs.order_for_every_input
+  TransladaOsCortesDePeriodo — Erdos142TranslatedCuts.all_translates
+  DoisIntervalosCurtos99 — Erdos142NarrowWindows99.twenty_eight, Erdos142NarrowWindows99.twenty_nine
+  CortesComObstaculosIndicados — Erdos142AdvisedCuts.exact_of_accepts
+
+Two independent C++ implementations and the Python reconciliation were rebuilt and run.
+Reproduced tres.txt
+Reproduced independentes-31.txt
+Reproduced independentes-30.txt
+Reproduced independentes-restauraveis.txt
+Reproduced reparos-cpp.txt
+0 29 1 77 2
+1 28 31 66 59
+2 28 57 72 585
+3 29 4 76 3678
+4 29 30 65 24964
+5 29 115 64 141672
+6 30 5 76 700409
+All cuts, cross-period counts, witnesses, affine types and repair profiles agree.
+
+The independent Lean executable checked the following finite pages.
+Four controls passed (positive placement, missing model, zero step, original period).
+Accepted parent 0, cumulative 100 pages and 226300 cut/period checks.
+Accepted parent 1, cumulative 200 pages and 452600 cut/period checks.
+Accepted parent 2, cumulative 300 pages and 678900 cut/period checks.
+Accepted parent 3, cumulative 400 pages and 905200 cut/period checks.
+Accepted parent 4, cumulative 500 pages and 1131500 cut/period checks.
+Accepted parent 5, cumulative 600 pages and 1357800 cut/period checks.
+Accepted parent 6, cumulative 700 pages and 1584100 cut/period checks.
+Accepted parent 7, cumulative 800 pages and 1810400 cut/period checks.
+Accepted parent 8, cumulative 900 pages and 2036700 cut/period checks.
+
+A completed executable page and an independently replayed ordinary-kernel page provide distinct levels of verification.
+The published classification of all catalogued cuts uses executable enumeration.
+The interval inequalities and each positive model are unconditional theorems in the ordinary kernel.
+The variable-page theorem is Erdos142TranslatedCuts.all_translates.
+Ordinary-kernel replay for the four full origin searches was still pending at this snapshot.
+Ordinary-kernel replay for all translations at the two exceptional scales was still pending at this snapshot.
+An ordinary-kernel replay covering all 1,600 pages was still outstanding at this snapshot.
