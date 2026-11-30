@@ -1,0 +1,52 @@
+{
+  "rows": {
+    "22": {
+      "normalized_words": 49834,
+      "certificate_leaves": 9519704,
+      "independent_native_audit": "accepted",
+      "proof_backed_Lean_executable": "partial: 5 explicit exceptions handled separately, residual run in progress",
+      "concrete_forest_ordinary_Lean_kernel": "in progress"
+    },
+    "23": {
+      "normalized_words": 16700,
+      "certificate_leaves": 782922,
+      "independent_native_audit": "accepted",
+      "proof_backed_Lean_executable": "complete",
+      "concrete_forest_ordinary_Lean_kernel": "in progress"
+    },
+    "24": {
+      "normalized_words": 16700,
+      "certificate_leaves": 209721,
+      "independent_native_audit": "accepted",
+      "proof_backed_Lean_executable": "complete",
+      "concrete_forest_ordinary_Lean_kernel": "in progress"
+    },
+    "25": {
+      "normalized_words": 3056,
+      "certificate_leaves": 9212,
+      "independent_native_audit": "accepted",
+      "proof_backed_Lean_executable": "complete",
+      "concrete_forest_ordinary_Lean_kernel": "in progress"
+    }
+  },
+  "ordinary_kernel_recognition": {
+    "module": "CincoNucleosQuadraticosK1279737",
+    "leaves": 6748,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "rejected_damaged_inputs": [
+    "bad-file-signature",
+    "truncated-color-data",
+    "invalid-branch-site",
+    "candidate-outside-scope",
+    "missing-word",
+    "duplicate-word",
+    "compatible-pair-same-color",
+    "unjustified-deletion",
+    "unforced-solution"
+  ]
+}

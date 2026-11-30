@@ -1,0 +1,35 @@
+# Square concentration and a twelve-point recognition lemma modulo 101
+
+Let $Q$ be the 50 nonzero squares and $H$ the 25 nonzero fourth powers in the field of 101 elements. Call a set free if it contains no four terms $a,a+d,a+2d,a+3d$ with nonzero $d$. For a fixed $Q$, precisely **150** free sets have both at least 31 points and at least 22 points in $Q$. Each has size 31 and contains exactly 22 squares. They form three orbits under multiplication by nonzero squares. [The three representatives and witnesses](results.json) · [Earlier profile and two exhaustive searches](https://github.com/igor9silva/open-math-agents/tree/9cd6aef32bfc44f639bfd51b4b8a45c2d6ba5654/research/erdos142/cyclic101-quadratic-concentration)
+
+## An unconditional theorem in Lean
+
+The twelve residues {1, 5, 36, 52, 56, 78, 79, 80, 84, 87, 88, 95} are all fourth powers. There is exactly one free subset of the field of size at least 31 containing them. The full set of 31 residues is given in the data. The twelve inclusions are the only membership conditions in the theorem. The proof checks a 6,748-leaf certificate in the Lean kernel. Its declarations were independently replayed with the standard axioms `propext`, `Classical.choice` and `Quot.sound`. [The recognition theorem](lean/CincoNucleosQuadraticosK1279737.lean) · [The finite certificate](lean/CincoNucleosQuadraticosK1279737P00.lean) · [All 31 residues](results.json)
+
+## Finite certificates for the profile
+
+| Minimum points in $Q$ | Maximum total size | Normalized starting words | Certificate leaves |
+| ---: | ---: | ---: | ---: |
+| 22 | 31 | 49,834 | 9,519,704 |
+| 23 | 30 | 16,700 | 782,922 |
+| 24 | 30 | 16,700 | 209,721 |
+| 25 | 29 | 3,056 | 9,212 |
+
+The certificate for 22 squares closes 6,735,931 leaves by a square count, 2,783,768 by a whole-field count, and five by a forced explicit solution. The independent reader constructs the three square-dilation orbits, verifies their 150 distinct members are free, and checks that adding any site to any member creates a four-term progression. This makes a terminal solution a proof of uniqueness on its search branch. [Independent certificate reader](CheckSquareCertificates.cpp)
+
+To obtain the starting words, split $Q=H\mathbin{\dot\cup}4H$. One part contains at least half the required squares. Multiplication by a square puts that part into $H$. Rotation by powers of 16 then puts its 25-bit membership word in least numerical order. The reader enumerates every possible word from scratch and discards words containing a progression in $H$. On a branching step it verifies both possibilities for the chosen site. For an exclusion leaf, each omitted site must be absent or complete a progression with three forced sites. Any two candidates sharing a color must complete a progression with two forced sites. At most one site of each color can be used. [Search program](producer.cpp) · [Normalization in Lean](lean/ConverteCotasQuadraticas.lean)
+
+The three numerical maxima and the 150 placements agree with the earlier profile. This supplement adds independently verifiable certificates, the explicit recognition theorem and a Lean reader for the exclusion data. The ordinary Lean kernel proves that a complete collection of accepted exclusions implies the corresponding upper bound. Executing that reader on an entire stream and replaying every concrete exclusion in the ordinary kernel are separate checks. The executable accepted every branch and the full coverage test at thresholds 23, 24 and 25. Ordinary kernel replay of the full rows is still in progress. [Coverage theorem](lean/CoberturaDeQuadradosExecutavel.lean) · [Reduction for the five exceptional words](lean/CoberturaDosVinteEDoisQuadrados.lean)
+
+## Reproduction
+
+Use Python 3.10 or later and a C++17 compiler that supports unsigned 128-bit integers. On a Unix-like system the following command generates each tree and streams it to a separate verifier. The verifier enumerates its own starting words and reconstructs every path. To retain the bytes, add `--keep` followed by the path of a new directory.
+
+    python3 reproduce.py 25 24 23 22
+
+For the 12-point theorem use a built checkout of formal-conjectures at the revision below with Lean 4.33.1. For a square threshold, replace the endpoint option with `--search 25`, `--search 24`, `--search 23` or `--search 22`. At 22 the Lean reader covers all starting words outside the five explicitly listed ones. The independent C++ reader checks the five as well. [Pinned environment](https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53) · [Source hashes](modules.tsv)
+
+    python3 verify_lean.py /path/to/formal-conjectures --endpoint CincoNucleosQuadraticosK1279737
+    python3 verify_lean.py /path/to/formal-conjectures --search 25 --lanes 3
+
+The finite cyclic question and the asymptotic interval question have different scopes. All the bounds above concern the fixed field of 101 elements. Historical priority for the recognition lemma remains undetermined. [Finite problem P2622](https://theoremdb.org/statements/P2622/) · [Erdős #142](https://www.erdosproblems.com/142)
