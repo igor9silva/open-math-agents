@@ -21,3 +21,5 @@ For every fixed k≥3, the same conclusions follow mathematically from Szemeréd
 **Passing to colors.** At n=w₂(k;c) one has n−rₖ(n)=c. The threshold increases strictly with c and satisfies w₂(k;c)≤kc. Monotonicity gives w₂(k+1;c)−w₂(k;c)≥rₖ₊₁(n)−rₖ(n). Consequently the number of color counts c<X with w₂(k+1;c+a)<w₂(k;c)+M is at most 2t(1+rₖ(kX)). Dividing by X proves the density assertion. One can take t=3ᴹ by the elementary ternary construction. [Exact inverse relation](lean/InverteAsLinhasMistas.lean) · [Finite color estimate and limit](lean/DiferencasMistasEmDensidadeUm.lean)
 
 This concerns consecutive progression lengths and the mixed-color conjecture in the 2018 paper. The asymptotic formula for fixed-length sets in Erdős #142 is still open. [Original research problem](https://lefttosolve.com/p/Erdos142.erdos_142)
+
+The exceptional fractions also tend to zero uniformly over all translated windows. A quantitative bound permits the target gap to grow with X. [Uniform estimates and their proof](uniform-gaps.md)
