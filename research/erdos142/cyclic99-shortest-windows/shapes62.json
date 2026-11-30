@@ -1,0 +1,15 @@
+{
+  "modulus": 99,
+  "width": 62,
+  "cardinality": 29,
+  "normalized_count": 2,
+  "search_nodes": 448431656,
+  "reflection_orbits": 1,
+  "affine_orbits": 1,
+  "affine_class_sizes": [
+    2
+  ],
+  "representatives": [
+    "2686180583480578413"
+  ]
+}

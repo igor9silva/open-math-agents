@@ -1,0 +1,635 @@
+{
+  "modulus": 99,
+  "through": 67,
+  "induction_with_replayed_cnfs_through": 62,
+  "profile": [
+    {
+      "width": 1,
+      "cardinality": 1,
+      "witness": "1",
+      "search_nodes": 0,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 2,
+      "cardinality": 2,
+      "witness": "3",
+      "search_nodes": 0,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 3,
+      "cardinality": 3,
+      "witness": "7",
+      "search_nodes": 2,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 4,
+      "cardinality": 3,
+      "witness": "7",
+      "search_nodes": 2,
+      "actions": 3,
+      "clauses": 7,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "a05cc75b8f6291613a4f3c2bf25ec017d700b26bbb8130c90f303167e82b9db1",
+      "lrat_sha256": "24f82fe02b9fc29143b015650997924f0d30aed099bb1299b36262332e08279d"
+    },
+    {
+      "width": 5,
+      "cardinality": 4,
+      "witness": "23",
+      "search_nodes": 3,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 6,
+      "cardinality": 5,
+      "witness": "55",
+      "search_nodes": 4,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 7,
+      "cardinality": 5,
+      "witness": "55",
+      "search_nodes": 3,
+      "actions": 5,
+      "clauses": 14,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "c5f121e1e0d650d404635a95055f69bb83db74c5d71047d288be4cece8774bb1",
+      "lrat_sha256": "9960d6a52285a04ff989eeddd01c544a5f73795bf2ea8490627fb698b966c20c"
+    },
+    {
+      "width": 8,
+      "cardinality": 6,
+      "witness": "183",
+      "search_nodes": 5,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 9,
+      "cardinality": 7,
+      "witness": "439",
+      "search_nodes": 6,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 10,
+      "cardinality": 8,
+      "witness": "951",
+      "search_nodes": 7,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 11,
+      "cardinality": 8,
+      "witness": "951",
+      "search_nodes": 3,
+      "actions": 1,
+      "clauses": 18,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "c8c68bb30942ddf45b39eae5041795fd05dec8a754bb056d47e98a3507a696a7",
+      "lrat_sha256": "982e97693669e873858316814ef46109f15c52b4dc274d76583724e903778ce5"
+    },
+    {
+      "width": 12,
+      "cardinality": 8,
+      "witness": "951",
+      "search_nodes": 14,
+      "actions": 13,
+      "clauses": 51,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "5f780ee27c941a257aac0ed7af8f1e6e6880dcd6fa2c8436bdfe969f1afbe9de",
+      "lrat_sha256": "33c034c8d281e42f895b780be88a222e1539d8955093c8832694eca85f48d3ab"
+    },
+    {
+      "width": 13,
+      "cardinality": 9,
+      "witness": "5863",
+      "search_nodes": 13,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 14,
+      "cardinality": 9,
+      "witness": "5863",
+      "search_nodes": 25,
+      "actions": 17,
+      "clauses": 78,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "3db1005aa04a3af25e73770cbc81f94d8d3e8fe3665a52d4e969f4ef13464e4e",
+      "lrat_sha256": "478a603ee5acfb10766881c982fdf263cf72f20b3daf949276f0f8bcaef4ae56"
+    },
+    {
+      "width": 15,
+      "cardinality": 10,
+      "witness": "27099",
+      "search_nodes": 48,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 16,
+      "cardinality": 10,
+      "witness": "27099",
+      "search_nodes": 42,
+      "actions": 34,
+      "clauses": 106,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "89420e2497ed8892de0d5b719b1326dd7cf875bc6b7a4c4d78604507401c68a5",
+      "lrat_sha256": "ef9a6f1012e6bd7a403e98c698de8e566aa5494ca90b885fc92e5714f45fec61"
+    },
+    {
+      "width": 17,
+      "cardinality": 11,
+      "witness": "115639",
+      "search_nodes": 10,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 18,
+      "cardinality": 11,
+      "witness": "115639",
+      "search_nodes": 77,
+      "actions": 37,
+      "clauses": 133,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "b8d8763a30d65038329af5657b1c649bef863102c086fa7408beb896d4462d40",
+      "lrat_sha256": "bfe461dbd185b63ee3ce0037a54e882aa1b137556d3e77d95b51f228a95dbd1d"
+    },
+    {
+      "width": 19,
+      "cardinality": 12,
+      "witness": "377783",
+      "search_nodes": 11,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 20,
+      "cardinality": 12,
+      "witness": "377783",
+      "search_nodes": 102,
+      "actions": 54,
+      "clauses": 162,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "f9a6de0cd033a6c8b0dbe71eca3c8d32eb5dc0bebd8b8d2a906ae29ce5924499",
+      "lrat_sha256": "1f354f037c797226283c0cd58332bca32e528aadecefd61325a0b7484847b595"
+    },
+    {
+      "width": 21,
+      "cardinality": 13,
+      "witness": "1803191",
+      "search_nodes": 12,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 22,
+      "cardinality": 13,
+      "witness": "1803191",
+      "search_nodes": 166,
+      "actions": 61,
+      "clauses": 192,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "a52c3a7597098155c2ff7b8adb82a661be30309223a773ec4f5cb03d72c1dfcf",
+      "lrat_sha256": "7045f8b0c91d0d88013b8a37f4a67b0c724bc043f042a2346ca06ff0d43559a5"
+    },
+    {
+      "width": 23,
+      "cardinality": 14,
+      "witness": "7452855",
+      "search_nodes": 27,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 24,
+      "cardinality": 14,
+      "witness": "7452855",
+      "search_nodes": 220,
+      "actions": 88,
+      "clauses": 223,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "378a38499c9e29bfeb9c07974afc88381ab3c43119b4562984c6e9dbb65a29b2",
+      "lrat_sha256": "04eedf0a561e039cd3f564be5d764d92d7d8aed00073023ff7060d210936e3fb"
+    },
+    {
+      "width": 25,
+      "cardinality": 15,
+      "witness": "29735095",
+      "search_nodes": 51,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 26,
+      "cardinality": 15,
+      "witness": "29735095",
+      "search_nodes": 290,
+      "actions": 93,
+      "clauses": 256,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "8e9ae5fb5369605c277f89836c6407f1ca0f87cb007387f49101dc7877b5e0c1",
+      "lrat_sha256": "3549f08038cf554f453e5afe1fe484a82888728cf26d1db4d9de3096a253c568"
+    },
+    {
+      "width": 27,
+      "cardinality": 16,
+      "witness": "96843959",
+      "search_nodes": 97,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 28,
+      "cardinality": 17,
+      "witness": "231061687",
+      "search_nodes": 50,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 29,
+      "cardinality": 17,
+      "witness": "231061687",
+      "search_nodes": 24,
+      "actions": 41,
+      "clauses": 225,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "60d39a9ed71f33ac2b2085e802c5e0e099d056f9750460bee5941ee35b685437",
+      "lrat_sha256": "2ff8470a8753bd39011fab0ce029c0fd38cf8ab233d957ed2fb34c5f5d7c9af8"
+    },
+    {
+      "width": 30,
+      "cardinality": 18,
+      "witness": "767932599",
+      "search_nodes": 76,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 31,
+      "cardinality": 18,
+      "witness": "767932599",
+      "search_nodes": 46,
+      "actions": 42,
+      "clauses": 259,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "2b835697df179892d8d4efed43d04c481be9f561cc1b8f2eacee9ce532c4638d",
+      "lrat_sha256": "dbda0ac38a37b45e9a7e07d564cb7429df4864d260aa0ec6a66330d7a8112b2f"
+    },
+    {
+      "width": 32,
+      "cardinality": 18,
+      "witness": "767932599",
+      "search_nodes": 579,
+      "actions": 325,
+      "clauses": 399,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "2edb3e262699deaee0819f1a02427def22548ea5278bbd3ee59720c2c6465017",
+      "lrat_sha256": "74a3f696f71a07407939471ab2d45393ab0fd8ee94c2f5174d20305da01d2063"
+    },
+    {
+      "width": 33,
+      "cardinality": 19,
+      "witness": "7350354871",
+      "search_nodes": 33,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 34,
+      "cardinality": 20,
+      "witness": "15940289463",
+      "search_nodes": 34,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 35,
+      "cardinality": 20,
+      "witness": "15940289463",
+      "search_nodes": 73,
+      "actions": 49,
+      "clauses": 341,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "3a7fd80e30a99e407cd1f95968ffb660bd5efaca904fccbd7de60ecfdc225980",
+      "lrat_sha256": "336f56e6a82fb7ad0fc1900ecde61acf4d99a10fa942b792c83faf1c9410e5a9"
+    },
+    {
+      "width": 36,
+      "cardinality": 20,
+      "witness": "15940289463",
+      "search_nodes": 928,
+      "actions": 645,
+      "clauses": 504,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "adc0c84fec6528f1d6c6b76c445ceb945e14b581a67568db0fb35982eacbdffd",
+      "lrat_sha256": "bc83a8eafff030863c7f4ce32e6edf850d7fee1ea5e4309b59ac35558dbfd932"
+    },
+    {
+      "width": 37,
+      "cardinality": 21,
+      "witness": "127642862519",
+      "search_nodes": 62,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 38,
+      "cardinality": 21,
+      "witness": "127642862519",
+      "search_nodes": 887,
+      "actions": 341,
+      "clauses": 552,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "4ec0bf3727e6f9dec8a6db24f8c5e1ec51f424cc99f16f9ab84b802a3ada205b",
+      "lrat_sha256": "8946d9fdb082dffd8a31acb90122d4477c0a6ef56a51506dffd76bb292486c95"
+    },
+    {
+      "width": 39,
+      "cardinality": 21,
+      "witness": "127642862519",
+      "search_nodes": 6571,
+      "actions": 3371,
+      "clauses": 820,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "fbf6719a70d218908e7c15c52eec12d2c14c76940d594c156810f9afbbde7556",
+      "lrat_sha256": "64ee4ab614922f738eccc494966c8ebd6317a0b36262f3aaee170961a6a095c0"
+    },
+    {
+      "width": 40,
+      "cardinality": 22,
+      "witness": "993760019383",
+      "search_nodes": 183,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 41,
+      "cardinality": 22,
+      "witness": "993760019383",
+      "search_nodes": 6041,
+      "actions": 2656,
+      "clauses": 856,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "76a932e982cbdd918cf340b51480f3cf1e51d05ac9a7f420ff8621ab9b001831",
+      "lrat_sha256": "b58cfe4a81348ae2d5a2c7bdbf6b7099b0d20c460429cc2e577bed163330e807"
+    },
+    {
+      "width": 42,
+      "cardinality": 22,
+      "witness": "993760019383",
+      "search_nodes": 37806,
+      "actions": 12971,
+      "clauses": 1212,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "f12c29f03b4a7ed15fb37bd72848f9286a61cc57c01dc929493eebb956bf0c49",
+      "lrat_sha256": "8ec25cb6abc3a61574c4e4f35de45043041288d4522fc0b2e242244981295c8b"
+    },
+    {
+      "width": 43,
+      "cardinality": 23,
+      "witness": "7951070167991",
+      "search_nodes": 388,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 44,
+      "cardinality": 23,
+      "witness": "7951070167991",
+      "search_nodes": 33297,
+      "actions": 9858,
+      "clauses": 1222,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "68c74f4c27b278dc2e0cf532d1539f6dad89256c729a3ca6bc27e66ad3a67f93",
+      "lrat_sha256": "deb3653f9e0c71b56cd98c3174853cab07cd2fd51629286047c0ababbf4912a5"
+    },
+    {
+      "width": 45,
+      "cardinality": 24,
+      "witness": "31804531573431",
+      "search_nodes": 5491,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 46,
+      "cardinality": 24,
+      "witness": "31804531573431",
+      "search_nodes": 33454,
+      "actions": 12200,
+      "clauses": 1229,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "57070d0a64d802c367a9f3fa8aec6013074301c75f28027cc812a3ea0a352c95",
+      "lrat_sha256": "436b4b73337261cd5f89695b974f42e600e3d4748a4a6389b419a51a0aa5b54b"
+    },
+    {
+      "width": 47,
+      "cardinality": 24,
+      "witness": "31804531573431",
+      "search_nodes": 187604,
+      "actions": 34546,
+      "clauses": 1629,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "a61a4f38c22ec12135372a7acee3588a97fcdb56ea45e797f1ff8b9555de753a",
+      "lrat_sha256": "75922fb5df2d2a2b1a2105edd33e05c9536aacec47e8c77fff3143f8d66bf81c"
+    },
+    {
+      "width": 48,
+      "cardinality": 25,
+      "witness": "232605787789883",
+      "search_nodes": 232440,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 49,
+      "cardinality": 25,
+      "witness": "232605787789883",
+      "search_nodes": 147819,
+      "actions": 18384,
+      "clauses": 1612,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "c0240e7cdea934e5a6f91cba364bca6137a906f9a5aebf4e5eed5eb6006ab0ec",
+      "lrat_sha256": "36cac8966277a8e204e03522101d3c7c8a549e0e2b56089925937d73425b6c20"
+    },
+    {
+      "width": 50,
+      "cardinality": 26,
+      "witness": "1017736229623527",
+      "search_nodes": 136364,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 51,
+      "cardinality": 26,
+      "witness": "1017736229623527",
+      "search_nodes": 125631,
+      "actions": 3,
+      "clauses": 1592,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "2fe9e75d87abee835c428b57ab4ca613e22ca8f6e5adc29984481c2016a57d78",
+      "lrat_sha256": "1f41b261c4cd66968d852f62df1c7a749a1110cda49903f7909dfbb6a9abb817"
+    },
+    {
+      "width": 52,
+      "cardinality": 26,
+      "witness": "1017736229623527",
+      "search_nodes": 659951,
+      "actions": 67746,
+      "clauses": 2046,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "5a39e2ac753fcbb2810f16c131e8701995c983ab57be5297bf54cc641246a5ef",
+      "lrat_sha256": "89f366f7dc96234f1f9342cba1840d860f20064108e143da4bb1f9c40013dcd7"
+    },
+    {
+      "width": 53,
+      "cardinality": 27,
+      "witness": "6251426211699949",
+      "search_nodes": 1854946,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 54,
+      "cardinality": 27,
+      "witness": "6251426211699949",
+      "search_nodes": 531098,
+      "actions": 27580,
+      "clauses": 2011,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "a8b5571fbcccbf0601db40d771671da27472a71a3fe80e38e25f94e0d03943ba",
+      "lrat_sha256": "f17cfdd261a9b32094ece1f0c00aa0dd330fb4da3594f2265f9f06822b46095d"
+    },
+    {
+      "width": 55,
+      "cardinality": 27,
+      "witness": "6251426211699949",
+      "search_nodes": 2211272,
+      "actions": 126653,
+      "clauses": 2541,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "919802880c568aff1e2ad7fa9d15536cf2f6e7aab7663a2c6434277d0a886edb",
+      "lrat_sha256": "1ac1e9dbdd30c2ed3b17c80576ed8201a076bdd3a704b781281934645f11bd3c"
+    },
+    {
+      "width": 56,
+      "cardinality": 27,
+      "witness": "6251426211699949",
+      "search_nodes": 7844422,
+      "actions": 378311,
+      "clauses": 3161,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "49db8cc63fb5ce3da498fc105e68625c118217a418c6c3a4d64d11351dfb1182",
+      "lrat_sha256": "eceae717fa518f2155461c91286332a61fa5501b8ce61ed4ce8eb836dca5d330"
+    },
+    {
+      "width": 57,
+      "cardinality": 27,
+      "witness": "6251426211699949",
+      "search_nodes": 25274172,
+      "actions": 696853,
+      "clauses": 3843,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "c65ae91a02791dccad21f077637afd49374e0307911e7bb135f142d5da9570ae",
+      "lrat_sha256": "4b2409bc0a25525f1e2f437a537ab8bdd44ef132476c6057639c597fa929e9dd"
+    },
+    {
+      "width": 58,
+      "cardinality": 28,
+      "witness": "248057669542348567",
+      "search_nodes": 6044855,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 59,
+      "cardinality": 28,
+      "witness": "248057669542348567",
+      "search_nodes": 18025288,
+      "actions": 227155,
+      "clauses": 3674,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "82a2c67fac6f6e2c3e2a989ff835865d02389fde26f6ffd3ca974714973a431c",
+      "lrat_sha256": "d6a6795e9ff428a93b5552c34c1675ad585edd427f8f8d3294c347b863375a99"
+    },
+    {
+      "width": 60,
+      "cardinality": 28,
+      "witness": "248057669542348567",
+      "search_nodes": 73316409,
+      "actions": 1027001,
+      "clauses": 4348,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "02b2f4e509fd4117bf29287f06b9a596457de022f7f23ae9a8272da52421913c",
+      "lrat_sha256": "c55609a33d29e193919c0e80658a4719d96a15436051d547348f2da17565f73d"
+    },
+    {
+      "width": 61,
+      "cardinality": 28,
+      "witness": "248057669542348567",
+      "search_nodes": 184253126,
+      "actions": 2652531,
+      "clauses": 5075,
+      "proof": "Lean Std LRAT replay on the generated CNF",
+      "cnf_sha256": "6bed6b26e5c6fc2d423c1dc758a6320f0f82770d3d36dfd3dbfecf067726bd67",
+      "lrat_sha256": "7967b59999b1043b2c8a17e2453d47fafb77895be2f251dd57563d89e7faafb4"
+    },
+    {
+      "width": 62,
+      "cardinality": 29,
+      "witness": "2686180583480578413",
+      "search_nodes": 270399221,
+      "proof": "witness and one-point increase bound"
+    },
+    {
+      "width": 63,
+      "cardinality": 29,
+      "witness": "2686180583480578413",
+      "search_nodes": 115871365
+    },
+    {
+      "width": 64,
+      "cardinality": 29,
+      "witness": "2686180583480578413",
+      "search_nodes": 332683190
+    },
+    {
+      "width": 65,
+      "cardinality": 29,
+      "witness": "2686180583480578413",
+      "search_nodes": 835568174
+    },
+    {
+      "width": 66,
+      "cardinality": 29,
+      "witness": "2686180583480578413",
+      "search_nodes": 1827259298
+    },
+    {
+      "width": 67,
+      "cardinality": 30,
+      "witness": "89642216391038551351",
+      "search_nodes": 32932728,
+      "proof": "witness and one-point increase bound"
+    }
+  ],
+  "blocked_model_refutations": {
+    "58": {
+      "actions": 1456124,
+      "clauses": 4561,
+      "cnf_sha256": "0fa2c791d48991c59e6484e0962a8365433ae201769df24f5fc018c147be06c5",
+      "lrat_sha256": "36ef1385d05a825e6b6e2b9ffe090ce221eab260b69c92d00859df21e7b8803d"
+    },
+    "62": null
+  },
+  "width58_to_width62": {
+    "maximum_overlap": 16,
+    "attaining_affine_maps": [
+      [
+        1,
+        2
+      ],
+      [
+        59,
+        3
+      ],
+      [
+        59,
+        45
+      ],
+      [
+        86,
+        54
+      ]
+    ],
+    "affine_maps_examined": 5940
+  }
+}

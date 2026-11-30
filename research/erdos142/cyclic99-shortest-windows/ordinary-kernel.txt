@@ -1,0 +1,7 @@
+'Erdos142NarrowWindows99.twenty_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142NarrowWindows99.twenty_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DoisIntervalosCurtos99
+'Erdos142CyclicWindowCapacity.strict_increase_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142CyclicWindowCapacity.grows_by_at_most_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142CyclicWindowCapacity.prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PrefixosDasJanelasCiclicas
