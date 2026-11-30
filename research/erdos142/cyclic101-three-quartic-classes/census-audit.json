@@ -1,0 +1,20 @@
+{
+  "normalized": 9,
+  "ordered_profile_before_rotations": 225,
+  "represented_affine_classes": 6,
+  "normalized_by_representative": {
+    "0": 1,
+    "1": 1,
+    "2": 2,
+    "11": 2,
+    "14": 1,
+    "15": 2
+  },
+  "maximum_affine_quartic_occupancies": {
+    "12": 4,
+    "13": 5
+  },
+  "roots": 46185,
+  "nodes": 1690076531,
+  "census_source_sha256": "a92a3e73794b9b4335598c64cd16fa98a82c39d5d1ec7bc7dac7bff0bde0980d"
+}

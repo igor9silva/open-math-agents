@@ -1,0 +1,13 @@
+{
+  "blocked_sha256": "0791e8a8c2ed8b3b0ebb9a8422d9a92e5582e199292df408803ac01459a832f8",
+  "unblocked_sha256": "e76a08b2b271fd4655b9feba7faab83a08842ba72377afa23ccf338711709b1a",
+  "lrat_sha256": "80896d52a898d74aa7cb27b62c566cd3579e42d39f0b710643c96a79a134360e",
+  "root": 238215,
+  "variables": 351,
+  "blocked_clauses": 3139,
+  "unblocked_clauses": 3138,
+  "actions": 49054,
+  "rup_additions": 38201,
+  "deletions": 10853,
+  "validation": "Std.Tactic.BVDecide.LRAT.check executed on the concrete CNF"
+}

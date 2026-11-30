@@ -7,13 +7,33 @@
     "Quot.sound"
   ],
   "known_placements": 9,
-  "exhaustive_search_at_packaging": {
-    "finished_parts": 10,
-    "total_parts": 61,
-    "checked_roots": 7643,
-    "total_roots": 46185,
-    "found_placements": 1,
-    "all_observed_match_known": true,
-    "status": "partial"
-  }
+  "exhaustive_census": {
+    "normalized": 9,
+    "ordered_profile_before_rotations": 225,
+    "represented_affine_classes": 6,
+    "normalized_by_representative": {
+      "0": 1,
+      "1": 1,
+      "2": 2,
+      "11": 2,
+      "14": 1,
+      "15": 2
+    },
+    "maximum_affine_quartic_occupancies": {
+      "12": 4,
+      "13": 5
+    },
+    "roots": 46185,
+    "nodes": 1690076531,
+    "census_source_sha256": "a92a3e73794b9b4335598c64cd16fa98a82c39d5d1ec7bc7dac7bff0bde0980d"
+  },
+  "formal_implication": "Erdos142QuarticCensus.ten_of_census",
+  "formal_local_witnesses": [
+    "Erdos142NineQuarticRecords.known",
+    "Erdos142NineQuarticRecords.all_free",
+    "Erdos142NineQuarticRecords.dense_quarter"
+  ],
+  "ordinary_kernel_full_census": false,
+  "full_census_sha256": "f0e95a0c31b86a604e8ec9f3f81281078de5153c3293f0c25d6437a4ae21fa47",
+  "lrat_pilot": "238215, one 31-point assignment; its exclusion gives a checked unsatisfiable CNF"
 }
