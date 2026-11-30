@@ -22,6 +22,8 @@ Many consecutive extremal functions can therefore agree. Suppose p+1,…,p+H are
 
 For example, p=1327 and H=12 give eleven consecutive lengths from 1329 through 1339. The 1290 bands indexed by c=37,…,1326 each contain 1307 consecutive endpoints. Across these disjoint bands there are **1,686,030** integers N where all eleven functions equal N−c for the corresponding c. The first band starts at 49,123 and the last ends at 1,760,932. [Numerical specialization in Lean](lean/CoincidenciaEmLacunasDePrimos.lean)
 
+At 1327² the eleven lengths 1329,…,1339 all have maximum 1,759,603. There are respectively 4,6,…,24 distinct maximizing sets. The complete interval classification identifies the sets and counts their extensions in both parameters. [Families of largest sets and proof](optimizer-families.md)
+
 ## The whole initial segment at displacement two
 
 For every odd prime p such that p+2 is composite, let d be the least prime factor of p+2 and let A=p(p+1). The following table gives rₚ₊₂(N) for **every** N from 0 through A+3.

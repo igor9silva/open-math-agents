@@ -6,6 +6,8 @@ Maran, Reddy, Sharma and Tripathi asked whether w₂(p+2;p+2)=p(p+1)+3 whenever 
 
 A disjoint-interval proof gives an exact formula for the entire initial segment of rₚ₊₂ through p(p+1)+3 and for quadratic-length ranges at many other progression lengths. Arbitrarily many consecutive extremal functions can agree on arbitrarily long intervals close to the square of their progression lengths. At p=1327, eleven functions agree on 1,686,030 specified endpoints. [Statements, proofs, sources and finite replay](prime-gap-profiles.md)
 
+At 1327² the eleven lengths 1329,…,1339 all have maximum 1,759,603. There are respectively 4,6,…,24 distinct maximizing sets. The complete interval classification identifies the sets and counts their extensions in both parameters. [Families of largest sets and proof](optimizer-families.md)
+
 ## The last colorable interval
 
 At n=p(p+1)+2, Lean classifies every largest progression-free subset for every admissible p. Each has p²+1 points. There are exactly 2(p+2) regular patterns, parametrized by a boundary column and a single hole in the opposite column, plus eleven exceptions at p=7 and one at p=13. One site earlier there is a unique optimizer. With m=p(p+1), the exact values of rₚ₊₂ at m,m+1,m+2,m+3 are p²,p²+1,p²+1,p²+1. The neighboring mixed number w₂(p+2;p+1) is m+2. [Classification, proof and small cases](extremizers.md) · [All-prime Lean statements](lean/ConjecturaEExtremosDaDiagonal.lean)

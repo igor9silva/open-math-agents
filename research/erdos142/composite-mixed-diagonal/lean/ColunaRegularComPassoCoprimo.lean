@@ -11,6 +11,50 @@ def regularSites (s m c : ℕ) := (Icc 1 (c-1)).image (fun h => m+h*s)
 theorem regular_mem {s m c i : ℕ} (one : 0 < i) (ic : i < c) : m+i*s∈regularSites s m c :=
   mem_image.mpr ⟨i,mem_Icc.mpr ⟨one,by omega⟩,rfl⟩
 
+/-- The regular column hits each eligible coprime progression
+individually. Other steps fitting in the same ambient interval may be
+handled separately at a penultimate mixed threshold. -/
+theorem regular_step {s m c a d : ℕ} (m2 : 2 ≤ m) (ms : m ≤ s)
+    (a1 : 1 ≤ a) (dp : 0 < d) (ap : a+(s+m-1)*d ≤ c*s+2*m-1)
+    (dc : d < c) (cop : d.Coprime s) :
+    ∃ i,i < s+m ∧ a+i*d∈regularSites s m c := by
+  let n:=c*s+2*m-1
+  change a+(s+m-1)*d ≤ n at ap
+  have sp : 0 < s := by omega
+  let inst : NeZero s:=⟨sp.ne'⟩
+  let z:ZMod s:=((m:ZMod s)-a)*(d:ZMod s)⁻¹
+  have ident : z*d+(a:ZMod s)=m := by
+    dsimp only [z]
+    rw [mul_assoc,mul_comm (d:ZMod s)⁻¹,ZMod.coe_mul_inv_eq_one d cop,mul_one,sub_add_cancel]
+  let i:=z.val
+  let x:=a+i*d
+  have ismall : i < s := z.val_lt
+  have same : x%s=m%s := (ZMod.natCast_eq_natCast_iff ..).mp (by
+    change ((a+z.val*d:ℕ):ZMod s)=(m:ZMod s)
+    push_cast;rw [ZMod.natCast_zmod_val];linear_combination ident)
+  let h:=row s x
+  have x1 : 1 ≤ x := by dsimp [x];omega
+  have form:=index_in_column sp (show 1 ≤ m by omega) ms x1 same
+  change x=h*s+m at form
+  have after:=Nat.mul_le_mul_right d (show i+m ≤ s+m-1 by omega)
+  rw [Nat.add_mul] at after
+  have room:=Nat.le_mul_of_pos_right m dp
+  have hc : h < c := by
+    by_contra! high
+    have top:=Nat.mul_le_mul_right s high
+    dsimp only [x,n] at form ap;omega
+  by_cases zero : h=0
+  · rw [zero,Nat.zero_mul,Nat.zero_add] at form
+    have before:=Nat.le_mul_of_pos_right i dp
+    change a+i*d=m at form
+    refine ⟨i+s,by omega,?_⟩
+    rw [Nat.add_mul,←Nat.add_assoc,form,Nat.mul_comm s d]
+    exact regular_mem dp dc
+  · refine ⟨i,by omega,?_⟩
+    change x∈regularSites s m c
+    rw [form,Nat.add_comm]
+    exact regular_mem (by omega) hc
+
 theorem regular_valid_for_steps {s m c : ℕ} (m2 : 2 ≤ m) (ms : m ≤ s) (c3 : 3 ≤ c)
     (units : ∀ d,0 < d → d < c → 1+(s+m-1)*d ≤ c*s+2*m-1 → d.Coprime s) :
     let n:=c*s+2*m-1
@@ -38,40 +82,7 @@ theorem regular_valid_for_steps {s m c : ℕ} (m2 : 2 ≤ m) (ms : m ≤ s) (c3 
     rw [←count] at edge
     have price:=Nat.mul_le_mul_left (m-1) c3
     dsimp only [n] at ap;omega
-  let inst : NeZero s:=⟨sp.ne'⟩
-  let z:ZMod s:=((m:ZMod s)-a)*(d:ZMod s)⁻¹
-  have ident : z*d+(a:ZMod s)=m := by
-    dsimp only [z]
-    rw [mul_assoc,mul_comm (d:ZMod s)⁻¹,ZMod.coe_mul_inv_eq_one d (units d dp dc (by change _ ≤ n;omega)),mul_one,sub_add_cancel]
-  let i:=z.val
-  let x:=a+i*d
-  have ismall : i < s := z.val_lt
-  have same : x%s=m%s := (ZMod.natCast_eq_natCast_iff ..).mp (by
-    change ((a+z.val*d:ℕ):ZMod s)=(m:ZMod s)
-    push_cast;rw [ZMod.natCast_zmod_val];linear_combination ident)
-  let h:=row s x
-  have x1 : 1 ≤ x := by dsimp [x];omega
-  have form:=index_in_column sp (show 1 ≤ m by omega) ms x1 same
-  change x=h*s+m at form
-  have after:=Nat.mul_le_mul_right d (show i+m ≤ s+m-1 by omega)
-  rw [Nat.add_mul] at after
-  have room:=Nat.le_mul_of_pos_right m dp
-  have hc : h < c := by
-    by_contra! high
-    have top:=Nat.mul_le_mul_right s high
-    dsimp only [x,n] at form ap;omega
-  by_cases zero : h=0
-  · rw [zero,Nat.zero_mul,Nat.zero_add] at form
-    have before:=Nat.le_mul_of_pos_right i dp
-    change a+i*d=m at form
-    refine ⟨i+s,by omega,?_⟩
-    change a+(i+s)*d∈regularSites s m c
-    rw [Nat.add_mul,←Nat.add_assoc,form,Nat.mul_comm s d]
-    exact regular_mem dp dc
-  · refine ⟨i,by omega,?_⟩
-    change x∈regularSites s m c
-    rw [form,Nat.add_comm]
-    exact regular_mem (by omega) hc
+  exact regular_step m2 ms a1 dp ap dc (units d dp dc (by change _ ≤ n;omega))
 
 theorem regular_valid {s m c : ℕ} (m2 : 2 ≤ m) (ms : m ≤ s) (c3 : 3 ≤ c)
     (units : ∀ d,0 < d → d < c → d.Coprime s) :
