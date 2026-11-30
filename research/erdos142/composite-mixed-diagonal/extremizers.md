@@ -1,12 +1,12 @@
 # The optimizing progression-free sets on the composite diagonal
 
-Let p≥41 be a prime with p+2 composite and put n=p(p+1)+2. The maximum number of points of [1,n] avoiding a positive-step progression of length p+2 is **p²+1**. There are exactly **2(p+2)** subsets attaining it. These are ordinary subsets of the labeled interval, before identifying reflections. [Extremal cardinality, complete family and count in Lean](lean/ContagemDasDuasColunas.lean) · [Definition of the extremal function](https://www.erdosproblems.com/142)
+Let p be an odd prime with p+2 composite and put n=p(p+1)+2. The maximum number of points of [1,n] avoiding a positive-step progression of length p+2 is **p²+1**. There are exactly **2(p+2)** regular subsets attaining it, together with eleven exceptional subsets at p=7 and one at p=13. These are ordinary subsets of the labeled interval, before identifying reflections. [Extremal cardinality, complete family and count in Lean](lean/ConjecturaEExtremosDaDiagonal.lean) · [Definition of the extremal function](https://www.erdosproblems.com/142)
 
-Each optimizer omits the p sites
+Each regular optimizer omits the p sites
 
     c+p, c+2p, …, c+p²
 
-for one choice c∈{1,2}. It omits one further site (3−c)+jp, with 0≤j≤p+1, and keeps every other point. This classifies the witnesses at the length immediately below the transition in Conjecture 4.1 of Maran, Reddy, Sharma and Tripathi. Their lower-bound coloring is the choice c=2, j=0. The statement counts the underlying sets of omissions. Assigning labels to singleton colors introduces a separate combinatorial factor. [2018 paper, Theorem 2.1 and Conjecture 4.1](https://web.iitd.ac.in/~atripath/publications/mixed_van_der_Waerden.pdf) · [All patterns hit every progression](lean/ConstrucaoDasDuasColunas.lean)
+for one choice c∈{1,2}. It omits one further site (3−c)+jp, with 0≤j≤p+1, and keeps every other point. Together with the twelve exceptional sets this classifies the witnesses at the length immediately below the transition in Conjecture 4.1 of Maran, Reddy, Sharma and Tripathi. Their lower-bound coloring is the choice c=2, j=0. The statement counts the underlying sets of omissions. Assigning labels to singleton colors introduces a separate combinatorial factor. [2018 paper, Theorem 2.1 and Conjecture 4.1](https://web.iitd.ac.in/~atripath/publications/mixed_van_der_Waerden.pdf) · [All patterns hit every progression](lean/ConstrucaoDasDuasColunas.lean)
 
 ## Why there are only two possible columns
 
@@ -18,13 +18,27 @@ Reflect if necessary so that 2c≥p+3. Reflection replaces c by p+3−c. Put D=�
 
 If the line has residue c=1 or 2, it starts no later than p+c. The far-end inequality now gives B≥p. The other boundary column needs another hole, so B=p, a=p+c and exactly one extra hole lies in that other column. Conversely, every listed pattern hits every progression. For a step below p the p middle terms visit every residue. If the middle occurrence in column c lands on its first or last missing endpoint, a second occurrence lies on the line. A progression of step p starts at 1 or 2, so it meets either the line or the extra hole. Taking complements yields the claimed progression-free sets.
 
-## Smaller primes and independent reproduction
+## Finite certificates and the exceptional sets
 
-At p=7 the row enumeration gives 29 optimizers, including 11 additional shapes. At p=13 it gives 31, with one extra set of omissions:
+The kernel checks each small classification by allocating the two surplus holes among the rows. Long runs of singleton rows either force one of the regular patterns or are impossible. Every remaining placement is checked by partitioning the possible row choices according to the first segment that meets a specified progression. A cut with step zero partitions by the complement of an already listed set. A hitting set distinct from every listed set would have to survive all the cuts. Lean verifies the coverage of the placements as well as the soundness of every cut. [Row choices and placement theorem](lean/ClassificacaoFinitaDaDiagonal.lean) · [Soundness of the exclusions](lean/ArvoreComExclusaoDeOtimos.lean)
 
-    14, 21, 34, 47, 60, 73, 86, 99, 112, 125, 138, 151, 164, 171.
+| p | Optima | Additional patterns | Placements checked by certificates | Total cuts |
+|---:|---:|---:|---:|---:|
+| 7 | 29 | 11 | 28 | 2,351 |
+| 13 | 31 | 1 | 86 | 3,530 |
+| 19 | 42 | 0 | 120 | 2,961 |
+| 23 | 50 | 0 | 159 | 3,817 |
+| 31 | 66 | 0 | 45 | 744 |
+| 37 | 78 | 0 | 6 | 32 |
 
-For p=19,23,31,37 the enumeration gives exactly the displayed two-column family, with 42, 50, 66 and 78 sets. The ordered-hole search independently generated exactly the same sets at these six primes, including both exceptions lists. The verifier tests every returned witness against every progression and can reproduce both enumerations. The generic Lean classification above applies from 41. Historical priority for the classification is unestablished. The 2021 paper of Sim, Tan and Wong treats the range with at most k colors at length k. Its abstract alone does not determine whether its results imply this classification. [Finite enumerators and checks](verify_classification.py) · [Sim, Tan and Wong, publisher DOI](https://doi.org/10.4134/BKMS.b200718)
+The exceptional set of omissions at p=13 is {14,21,34,47,60,73,86,99,112,125,138,151,164,171}. The Lean file contains all eleven at 7. Both C++ enumerators returned precisely the same entire families at these six primes and at p=43 (90 sets). A third program checks every witness against every progression. The optional generator reconstructs every certificate action and compares it against the integers embedded in the proof. At p=37, the longest certificate requires seven cuts. [Explicit exceptional sets](lean/PadroesDosOtimosPequenos.lean) · [Direct witness verification and terminal progressions](lean/VerificaOsPadroesExcepcionais.lean) · [Reconstruct the separation trees](regenerate_classification.py)
+
+## The adjacent intervals
+
+Set m=p(p+1). All the listed omission sets have p+1 sites and avoid site 3. A smaller hitting set would admit an enlargement to p+1 holes containing 3, contradicting the classification. Each listed set misses a specific progression ending at m+3. Thus no set of at most p+1 holes hits all progressions at m+3, which proves Conjecture 4.1. In the regular case the missed progression starts at 3 and has step p. [Kernel proof from the complete list](lean/ConsequenciasDaListaDeOtimos.lean)
+
+Only one listed set contains the final site m+2. Its progression-free complement is the unique optimum on [1,m+1]. In the shorter interval it omits precisely 1+p,1+2p,…,1+p² and includes m+1. By uniqueness, deleting this last site forces the maximum to drop by one. This gives rₚ₊₂(m)=p², and rₚ₊₂(m+j)=p²+1 for j=1,2,3. The neighboring mixed number w₂(p+2;p+1)=m+2 follows from the first interval with at least p+1 necessary omissions. [Uniqueness and the four values](lean/IntervaloComUmUnicoOtimo.lean)
 
     python3 verify.py /path/to/formal-conjectures
-    python3 verify_classification.py --both --primes 7 13 19 23 31 37
+    python3 verify_classification.py --both
+    python3 regenerate_classification.py

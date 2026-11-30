@@ -9,10 +9,10 @@ namespace Erdos142CompositeFinite
 open Finset Erdos142MissingSites Erdos142PrimeRigidity Erdos142DomainProof
 set_option maxHeartbeats 2800000
 
-theorem family_covers {p R w a b : ℕ} {H : Finset ℕ} (pp : 3≤p)
+theorem family_choice {p R w a b : ℕ} {H : Finset ℕ} (pp : 3≤p)
     (rw : R≤p) (w2 : 2≤w) (wp : w≤p) (fit : H⊆Icc 1 (R*p+w)) (hit : hits p (R*p+w) H)
     (ab : a≤b) (br : b≤R) (quota : ∀ i,(rowHoles p i H).card ≤ rowQuota R a b i) :
-    survives p (R*p+w) (family p R w a b) := by
+    ∃ xs,Selection xs (family p R w a b) ∧ ∀ x∈H,∃ z∈xs,z.testBit x=true := by
   have kp : 0<p := by omega
   have run {u v : ℕ} (uv : u ≤ v) (vr : v ≤ R) (clear : ∀ i, u ≤ i → i < v → i ≠ a ∧ i ≠ b) :
       Piece p H u v (translatedDomain p u (v-u)) := by
@@ -67,8 +67,16 @@ theorem family_covers {p R w a b : ℕ} {H : Finset ℕ} (pp : 3≤p)
       exact add_piece first (add_piece firstCut (add_piece mid (add_piece second (add_piece last_
         (add_piece (tail 0 (by simp [rowQuota,endA,endB]) (by omega)) (done_rows ..))))))
   obtain ⟨xs,choice,cov⟩ := assemble
-  exact ⟨xs,choice,admissible_of_covered hit (fun x hx => cov x hx (mem_Icc.mp (fit hx)).1 (Nat.zero_le _)
-    (by have := row_within_width kp wp (fit hx);omega))⟩
+  exact ⟨xs,choice,fun x hx => cov x hx (mem_Icc.mp (fit hx)).1 (Nat.zero_le _)
+    (by have := row_within_width kp wp (fit hx);omega)⟩
 
+theorem family_covers {p R w a b : ℕ} {H : Finset ℕ} (pp : 3≤p)
+    (rw : R≤p) (w2 : 2≤w) (wp : w≤p) (fit : H⊆Icc 1 (R*p+w)) (hit : hits p (R*p+w) H)
+    (ab : a≤b) (br : b≤R) (quota : ∀ i,(rowHoles p i H).card ≤ rowQuota R a b i) :
+    survives p (R*p+w) (family p R w a b) := by
+  obtain ⟨xs,picked,cover⟩:=family_choice pp rw w2 wp fit hit ab br quota
+  exact ⟨xs,picked,admissible_of_covered hit cover⟩
+
+#print axioms family_choice
 #print axioms family_covers
 end Erdos142CompositeFinite

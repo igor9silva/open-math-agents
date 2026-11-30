@@ -1,0 +1,31 @@
+import DominiosDoTracoNormalizado
+
+open Erdos142DomainProof Erdos142CompositeFinite
+namespace ArvoreDiagonal19Parte8
+set_option maxHeartbeats 0
+set_option maxRecDepth 150000
+
+private theorem case_5_11 : ¬survives 21 383 (family 21 18 5 5 11) :=
+  verify_sound (by decide +kernel : verify 21 383 (family 21 18 5 5 11) 52 0x1c50142b0710a389f24539229c812c50ae046c023e8a12a50b5285a0a37050b2481910620831130046816280f8a320913098032033a600cb13e40b50c382600ca146686e144b142b0419c20b12048902d0c10c388608338432051b81867043e8c18821be08f82442021c811e8096b=true)
+
+private theorem case_5_12 : ¬survives 21 383 (family 21 18 5 5 12) :=
+  verify_sound (by decide +kernel : verify 21 383 (family 21 18 5 5 12) 56 0x206e8a34871bc6070107710138a058783514188c16860ce206f043b1c19c10b6706308338437c41a24885206e9802820c29008205d9220091082839200618014d0bc0876146d883f4b13040cc185a10374712410de184f1c094d0f48012086f8217d101a104c043b2600c417a20f3087c021c81212096b=true)
+
+private theorem case_5_13 : ¬survives 21 383 (family 21 18 5 5 13) :=
+  verify_sound (by decide +kernel : verify 21 383 (family 21 18 5 5 13) 48 0xc790e2484190310614880844c10b6980310301c0f9201830c90c379622430b6401a2c15a600c120640a8204a9025831dc40a82c4082410a15c29050c2b0e15c60ac205e083d1006880e019130c7d06384814e09052c46861c031ea091e08318246810ec096b=true)
+
+private theorem case_5_14 : ¬survives 21 383 (family 21 18 5 5 14) :=
+  verify_sound (by decide +kernel : verify 21 383 (family 21 18 5 5 14) 70 0x51d260802c428844c620c9803244c083d0918e48ab3042162185218192a48061e0d48094085f4c018445c9132900e042f961d0a15848c728571620431e829100c31863d41268404a3c1a8216d3006085f4c0120090123c301a4c0086110d01c5054284314225300670631c6c824eca14a6064088384470c034385b2c088413020f020e610848618c31ea093704980418c10ec096b=true)
+
+def pairs : List (ℕ×ℕ) := [(5,11),(5,12),(5,13),(5,14)]
+theorem checked : ∀ v∈pairs,¬survives 21 383 (family 21 18 5 v.1 v.2) := by
+  intro v h
+  simp only [pairs,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl
+  · exact case_5_11
+  · exact case_5_12
+  · exact case_5_13
+  · exact case_5_14
+
+#print axioms checked
+end ArvoreDiagonal19Parte8

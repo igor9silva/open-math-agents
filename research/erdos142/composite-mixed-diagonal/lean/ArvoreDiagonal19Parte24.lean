@@ -1,0 +1,31 @@
+import DominiosDoTracoNormalizado
+
+open Erdos142DomainProof Erdos142CompositeFinite
+namespace ArvoreDiagonal19Parte24
+set_option maxHeartbeats 0
+set_option maxRecDepth 150000
+
+private theorem case_9_18 : ¬survives 21 383 (family 21 18 5 9 18) :=
+  verify_sound (by decide +kernel : verify 21 383 (family 21 18 5 9 18) 17 0x96a28238a2b9300440781c2d84270a16a20ab203c0e16c213898030466822d0d0dc08cb=true)
+
+private theorem case_10_10 : ¬survives 21 383 (family 21 18 5 10 10) :=
+  verify_sound (by decide +kernel : verify 21 383 (family 21 18 5 10 10) 21 0x96b085ca600cc0249801146408308d06a40782c0626005201c38a010622403860e2288c4c0194114d08408dd=true)
+
+private theorem case_10_11 : ¬survives 21 383 (family 21 18 5 10 11) :=
+  verify_sound (by decide +kernel : verify 21 383 (family 21 18 5 10 11) 41 0x706348070e28011a060124c00843b4617610c34c019a0d5201c20de24382600c41dc20de18778e28011f468421077043c4c022782324380e280c022288c0862082c411c608fa0c63921085116404348071221011e8096b=true)
+
+private theorem case_10_12 : ¬survives 21 383 (family 21 18 5 10 12) :=
+  verify_sound (by decide +kernel : verify 21 383 (family 21 18 5 10 12) 126 0x51fa310610780c3c01188900e48090c315300640b10c84823b8a08a28ea3421102c4618a488408620239411dc900e08769221011e6584f2442121c011c028782418042dc21889803046b044207140504510781a108817650ae282c12210218808e5282c2403831f418f5282c1613c910810f804700a1e0906010b708622600c11ac21092c48121c1300610de087694161201c10ed106116244a11050584c01882c4521048701058883b8917648a73437023087140687a4c011407c917658a3085c98049300268354807023601188706308620638411e648703831a40389108190214828640c90e04884243812211201c686e18830430cd08430ee48070236071e0090e18808242c1212096b=true)
+
+def pairs : List (ℕ×ℕ) := [(9,18),(10,10),(10,11),(10,12)]
+theorem checked : ∀ v∈pairs,¬survives 21 383 (family 21 18 5 v.1 v.2) := by
+  intro v h
+  simp only [pairs,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl
+  · exact case_9_18
+  · exact case_10_10
+  · exact case_10_11
+  · exact case_10_12
+
+#print axioms checked
+end ArvoreDiagonal19Parte24
