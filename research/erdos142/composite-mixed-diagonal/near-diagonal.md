@@ -1,5 +1,7 @@
 # Exact values throughout an interval of quadratic length
 
+The later disjoint-interval argument extends the exact range to the whole prefix and to progressions deeper in a prime gap. [Extended formulas and attribution](prime-gap-profiles.md)
+
 Let p≥37 be a prime such that p+2 is composite. Write
 
     S = max(17, 1 + floor((p+5)/4)),     L = 2S+2.
