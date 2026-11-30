@@ -1,0 +1,17 @@
+Four controls passed (positive placement, missing model, zero step, original period).
+Accepted parent 0, cumulative 100 pages and 226300 cut/period checks.
+Accepted parent 1, cumulative 200 pages and 452600 cut/period checks.
+Accepted parent 2, cumulative 300 pages and 678900 cut/period checks.
+Accepted parent 3, cumulative 400 pages and 905200 cut/period checks.
+Accepted parent 4, cumulative 500 pages and 1131500 cut/period checks.
+Accepted parent 5, cumulative 600 pages and 1357800 cut/period checks.
+Accepted parent 6, cumulative 700 pages and 1584100 cut/period checks.
+Accepted parent 7, cumulative 800 pages and 1810400 cut/period checks.
+Accepted parent 8, cumulative 900 pages and 2036700 cut/period checks.
+Accepted parent 9, cumulative 1000 pages and 2263000 cut/period checks.
+Accepted parent 10, cumulative 1100 pages and 2489300 cut/period checks.
+Accepted parent 11, cumulative 1200 pages and 2715600 cut/period checks.
+Accepted parent 12, cumulative 1300 pages and 2941900 cut/period checks.
+Accepted parent 13, cumulative 1400 pages and 3168200 cut/period checks.
+Accepted parent 14, cumulative 1500 pages and 3394500 cut/period checks.
+Accepted parent 15, cumulative 1600 pages and 3620800 cut/period checks.
