@@ -86,6 +86,39 @@ def j_interval(m=22,n=44):
     tail=z*z*(z**(2*m)+z**n)/(4*(1-z*z)*(1-z))
     return joint,joint+tail
 
+def extra_interval(cutoff,terms=24):
+    # Integral on cutoff < u < 1/4, with z=u/(1-u).
+    left=cutoff/(1-cutoff)
+    right=Q(1,3)
+    assert 0<left<right
+    partial=sum((right**(2*i+1)-left**(2*i+1))/(4*(2*i+1)**2)
+                for i in range(terms))
+    tail=right**(2*terms+1)/(4*(2*terms+1)**2*(1-right**2))
+    return partial,partial+tail
+
+def packing_capacity(n):
+    edges=[frozenset(v) for v in combinations(range(n),3)]
+    def pair(a,b):
+        return len(a&b)>={5:0,7:1,8:2}[n]
+    def triple(a,b,c):
+        if n==8:
+            return True
+        if a|b==a|c or b|a==b|c or c|a==c|b:
+            return False
+        return n==5 or not (len(a&b)==1 and a&b==a&c==b&c)
+    best=0
+    def extend(selected,pool):
+        nonlocal best
+        best=max(best,len(selected))
+        for i,x in enumerate(pool):
+            if len(selected)+len(pool)-i<=best:
+                break
+            rest=[y for y in pool[i+1:]
+                  if pair(x,y) and all(triple(x,y,z) for z in selected)]
+            extend(selected+[x],rest)
+    extend([],edges)
+    return best
+
 def enclosure(lo,hi,places=13):
     unit=10**places
     def display(n):return f'{n//unit}.{n%unit:0{places}d}'
@@ -99,3 +132,10 @@ if __name__=='__main__':
     assert a>Q(11148535266,10**10)
     assert x>Q(9,512) and a+x>Q(113325611,10**8)
     print('B*',enclosure(a,b),'J',enclosure(x,y),'B*+J',enclosure(a+x,b+y),flush=True)
+    capacities={n:packing_capacity(n) for n in (5,7,8)}
+    assert capacities=={5:4,7:8,8:6}
+    e,f=extra_interval(Q(1,6))
+    assert a+x+e>Q(116743641,10**8)
+    print('Capacities on five, seven and eight sites:',capacities,flush=True)
+    print('One-sixth triple integral',enclosure(x+e,y+f),
+          'B* plus this integral',enclosure(a+x+e,b+y+f),flush=True)

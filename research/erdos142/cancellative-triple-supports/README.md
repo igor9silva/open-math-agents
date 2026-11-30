@@ -1,5 +1,7 @@
 # Cancellative triple supports in the restricted prime plateau problem
 
+The stronger one-sixth cutoff gives a proposed lower bound greater than 1.16743641. Lean verifies both of its new finite product bounds. The one-quarter argument below develops the initial case and the counting framework. [One-sixth theorem, proof and verification](one-sixth.md)
+
 For primes p let D₁(p) be the minimum offset in the one-restoration problem defined by 555tery. The weighted covering argument below gives
 
     liminf D₁(p) log(p)/p ≥ B* + J > 1.13325611,
