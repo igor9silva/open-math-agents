@@ -9,6 +9,7 @@ from pathlib import Path
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 from urllib.request import urlopen
 
@@ -42,6 +43,9 @@ def main():
         build = Path(fresh)
         for name, digest, origin in rows:
             dest = build/(name+".lean")
+            if origin == "generated":
+                deps[name] = {"LiteraisDeCertificados101", "ExtensoesDeUmNucleo101", "PassosEmQuatroGrupos101"}
+                continue
             if origin == "local":
                 shutil.copyfile(root/"lean"/dest.name, dest)
             elif args.community_sources is not None:
@@ -66,6 +70,18 @@ def main():
             targets.update(("RodadasComCache101","CoberturaDeQuadradosExecutavel","CoberturaDosVinteEDoisQuadrados"))
         for module in targets:
             select(module)
+        generated = [(n,h) for n,h,origin in rows if n in selected and origin=="generated"]
+        if generated:
+            subprocess.run([sys.executable,str(root/"templates"/"generate_certificates.py"),
+                            "--output",str(build)],check=True)
+            for n,h in generated:
+                src = build/(n+".lean")
+                if hashlib.sha256(src.read_bytes()).hexdigest() != h:
+                    raise ValueError("regenerated source hash mismatch for "+n)
+                actual = set(re.findall(r"^(?:public |private )?import ([A-Za-z0-9_.]+)\s*$",
+                                        src.read_text(),re.MULTILINE))
+                if actual != deps[n]:
+                    raise ValueError("unexpected imports for "+n)
         deps={n:d for n,d in deps.items() if n in selected}
         inherited = subprocess.check_output(["lake","env","printenv","LEAN_PATH"],cwd=project,text=True).strip()
         env = {**os.environ,"LEAN_PATH":str(build)+os.pathsep+inherited}

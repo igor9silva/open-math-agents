@@ -4,8 +4,24 @@
       "normalized_words": 49834,
       "certificate_leaves": 9519704,
       "independent_native_audit": "accepted",
-      "proof_backed_Lean_executable": "partial: 5 explicit exceptions handled separately, residual run in progress",
-      "concrete_forest_ordinary_Lean_kernel": "in progress"
+      "proof_backed_Lean_executable": "complete on the 49829 residual starting words outside the five explicit words",
+      "concrete_forest_ordinary_Lean_kernel": "residual coverage has an executable replay; the concrete residual forest has not been replayed in the ordinary kernel",
+      "residual_leaves_checked_by_Lean_executable": 9517355,
+      "ordinary_kernel_positive_words": [
+        583397,
+        1279737,
+        1335759,
+        1481521,
+        2385369
+      ],
+      "ordinary_kernel_orbit_size": 150,
+      "conditional_slice_theorem": "Erdos142SquareOrbits.exact_slice",
+      "conditional_affine_range_for_32": {
+        "lower": 10,
+        "lower_if_zero_absent": 11,
+        "upper": 21,
+        "theorem": "Erdos142SquareOrbits.affine_range_for_32"
+      }
     },
     "23": {
       "normalized_words": 16700,
