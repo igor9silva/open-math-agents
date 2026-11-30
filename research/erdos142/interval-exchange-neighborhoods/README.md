@@ -4,16 +4,16 @@ Draconna published two sets of the target size, each containing one forbidden pr
 
 | Interval and target size | Only progression in the seed, as (start, step) | Exhaustive C++ exclusion | Independently certified SAT exclusion |
 | --- | --- | --- | --- |
-| 70 points in [1,119], avoiding five terms | (6,25) | All distances 0 through 10 | Entire closed ball of radius 8 |
-| 96 points in [1,149], avoiding six terms | (37,15) | All distances 0 through 9 | Entire closed ball of radius 8 |
+| 70 points in [1,119], avoiding five terms | (6,25) | All distances 0 through 11 | Entire closed ball of radius 8 |
+| 96 points in [1,149], avoiding six terms | (37,15) | All distances 0 through 10 | Entire closed ball of radius 8 |
 
-The bit masks, with bit x denoting the integer x, are respectively 1286348455206290918068438501522635742 and 1404227383535053699527719348398816073529290620. Both verifiers check the size and progression content of their inputs. The statements apply to sets with exactly the indicated number of points. Any successful equal-size repair must change at least eleven old points in the first instance and at least ten in the second. The unrestricted values of r₅(119) and r₆(149) are left undetermined by these searches.
+The bit masks, with bit x denoting the integer x, are respectively 1286348455206290918068438501522635742 and 1404227383535053699527719348398816073529290620. Both verifiers check the size and progression content of their inputs. The statements apply to sets with exactly the indicated number of points. Any successful equal-size repair must change at least twelve old points in the first instance and at least eleven in the second. The unrestricted values of r₅(119) and r₆(149) are left undetermined by these searches.
 
 ## A finite hitting-set certificate for the search model
 
 For a fixed seed B, choose the new sites Y outside B. Every forbidden progression in B∪Y must lose one of its old sites. Thus it suffices to decide whether at most |Y| old sites hit every such progression. A hitting set of smaller size can be padded up to |Y| deletions inside B. Conversely a repaired set A gives Y=A∖B and the hitting set B∖A. The Lean theorem `Erdos142Exchange.sphere_iff` proves this equivalence for an arbitrary finite family of forbidden sets. [Kernel proof](lean/ReparoPorTransversais.lean)
 
-The C++ program enumerates the additions and solves their hitting-set constraints. Before extending a choice, it discards singletons and pairs of additions that already need too many deletions. A proper coloring of the compatibility graph bounds the number of further additions. The hitting-set recursion uses disjoint edges and a maximum-incidence bound to prune. It branches on the old sites of one uncovered edge. Every search uses only the progressions intrinsic to the specified interval. An exhaustive comparison on small inputs checks 801 exact-distance instances and verifies every positive witness returned. The next single spheres, at distances 11 and 10 respectively, exceeded the original ten-minute limit. [Exhaustive search](exchange.cpp) · [Independent small controls](verify_exchanges.py)
+The C++ program enumerates the additions and solves their hitting-set constraints. Before extending a choice, it discards singletons and pairs of additions that already need too many deletions. A proper coloring of the compatibility graph bounds the number of further additions. If a family of disjoint uncovered edges exhausts the remaining deletion budget, every further deletion belongs to their union. If every uncovered edge containing a site x also contains y, a cover can replace x by y. Lean proves both rules. The search also drops redundant constraints, takes forced singletons and visits disjoint branches at each uncovered edge. An independent exhaustive comparison on small inputs checks 801 exact-distance instances and every positive witness returned. At distance 11 in [1,119] the program exhausted 968,214 insertion choices visited by the recursion. At distance 10 in [1,149] it visited 381,262. [Exhaustive search](exchange.cpp) · [Lean proofs of the two pruning rules](lean/CortesDeTransversais.lean) · [Independent small controls](verify_exchanges.py)
 
 ## SAT certificates for the closed radius-eight balls
 
@@ -43,4 +43,4 @@ Use a C++17 compiler with unsigned 128-bit integers, Python 3, the named solver 
     python3 verify_ball.py 6
     python3 verify.py /path/to/formal-conjectures --jobs 2
 
-The final command rebuilds and independently replays the two kernel results and their pinned dependencies. The public manifest includes the digest and source of Anderson's file. [Pinned formal-conjectures checkout](https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53)
+The final command rebuilds and independently replays the kernel results and their pinned dependencies. The public manifest includes the digest and source of Anderson's file. [Pinned formal-conjectures checkout](https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53)

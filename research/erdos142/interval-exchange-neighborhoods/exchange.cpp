@@ -29,40 +29,71 @@ class Search {
     New witnessAdds = 0;
     std::uint64_t subsets = 0, coverNodes = 0, allowedPairs = 0;
 
-    bool cover(const std::vector<Old>& edges, Old removed, int left) {
+    bool cover(const std::vector<Old>& edges, Old removed, int left, Old banned=0) {
         ++coverNodes;
-        Old disjoint = 0, chosen = 0;
+        Old disjoint = 0, chosen = 0, touched = 0, forced = 0;
         int packing = 0, smallest = 129;
         std::array<int,128> freq{};
+        std::array<Old,128> common;
         int missed = 0, highest = 0;
-        for (Old edge : edges) {
-            if (edge & removed) continue;
+        for (Old original : edges) {
+            if (original & removed) continue;
+            Old edge=original & ~banned;
             if (!edge || !left) return false;
             ++missed;
+            touched |= edge;
+            if (!(edge & (edge-1))) forced |= edge;
             if (!(edge & disjoint)) {
                 if (++packing > left) return false;
                 disjoint |= edge;
             }
             int len = size(edge);
             if (len < smallest) { smallest = len; chosen = edge; }
-            for (Old m=edge;m;m &= m-1) highest = std::max(highest,++freq[first(m)]);
+            for (Old m=edge;m;m &= m-1) {
+                int x=first(m);
+                if (freq[x]) common[x]&=edge; else common[x]=edge;
+                highest=std::max(highest,++freq[x]);
+            }
         }
         if (!missed) { witnessDrops=removed; return true; }
         if (missed > left * highest) return false;
+        if (forced) {
+            int count=size(forced);
+            return count<=left && cover(edges,removed|forced,left-count,banned);
+        }
+        // Every remaining deletion must hit a different packed edge.
+        if (packing==left && (touched & ~disjoint))
+            return cover(edges,removed,left,banned|(touched & ~disjoint));
         // Pick a short unsatisfied edge, preferring one whose best site
         // occurs in few other unsatisfied constraints.
         int cost = INT32_MAX;
-        for (Old edge : edges) if (!(edge & removed) && size(edge)==smallest) {
+        for (Old original : edges) if (!(original & removed)) {
+            Old edge=original & ~banned;
+            if (size(edge)!=smallest) continue;
             int best=0;
             for (Old m=edge;m;m &= m-1) best=std::max(best,freq[first(m)]);
             if (best<cost) { chosen=edge; cost=best; }
         }
         std::array<int,128> branch{};
         int count=0;
-        for (Old m=chosen;m;m &= m-1) branch[count++]=first(m);
+        for (Old m=chosen;m;m &= m-1) {
+            int x=first(m);
+            bool dominated=false;
+            // Replacing x by y preserves coverage whenever every
+            // uncovered edge containing x also contains y. Break
+            // equal-incidence ties consistently.
+            for (Old options=(common[x]&chosen)&~(Old(1)<<x);options;options&=options-1) {
+                int y=first(options);
+                if (freq[y]>freq[x] || (freq[y]==freq[x] && y<x)) {dominated=true;break;}
+            }
+            if (!dominated) branch[count++]=x;
+        }
         std::sort(branch.begin(),branch.begin()+count,[&](int a,int b){return freq[a]>freq[b];});
-        for (int j=0;j<count;++j)
-            if (cover(edges,removed | (Old(1)<<branch[j]),left-1)) return true;
+        for (int j=0;j<count;++j) {
+            Old bit=Old(1)<<branch[j];
+            if (cover(edges,removed|bit,left-1,banned)) return true;
+            banned|=bit;
+        }
         return false;
     }
     std::vector<Old> extend(const std::vector<Old>& previous, New incoming, int x) const {
@@ -70,6 +101,15 @@ class Search {
         for (const Edge& e : incident[x]) if (!(e.extra & ~incoming)) out.push_back(e.old);
         // Small constraints give a strong disjoint-packing bound early.
         std::stable_sort(out.begin(),out.end(),[](Old a,Old b){return size(a)<size(b);});
+        std::size_t kept=0;
+        for (Old edge : out) {
+            bool redundant=false;
+            for (std::size_t j=0;j<kept;j++) {
+                if ((out[j]&edge)==out[j]) {redundant=true;break;}
+            }
+            if (!redundant) out[kept++]=edge;
+        }
+        out.resize(kept);
         return out;
     }
     int colors(New candidates, int stop) const {
