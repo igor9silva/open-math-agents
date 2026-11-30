@@ -60,7 +60,7 @@ def main():
     w=seeds[k,n]
     base={i for i in range(1,n+1) if w>>i&1}
     assert len(base)=={5:70,6:96}[k] and sum(e<=base for e in edges(k,n))==1
-    distances=args.distances or list(range(12 if k==5 else 11))
+    distances=args.distances or list(range(13 if k==5 else 12))
     for t in distances:
         print(f'checking k={k} n={n} exchange distance {t}',flush=True)
         try:
