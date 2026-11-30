@@ -1,0 +1,19 @@
+{
+  "formal_normalization": "Erdos142QuarterPeaks.normalize",
+  "centres_outside_after_four_discards": "Erdos142QuarterPeaks.triple_outside",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "known_placements": 9,
+  "exhaustive_search_at_packaging": {
+    "finished_parts": 10,
+    "total_parts": 61,
+    "checked_roots": 7643,
+    "total_roots": 46185,
+    "found_placements": 1,
+    "all_observed_match_known": true,
+    "status": "partial"
+  }
+}
