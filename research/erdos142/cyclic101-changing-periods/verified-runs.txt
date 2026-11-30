@@ -1,4 +1,4 @@
-Run record, 2026-11-30T21:01+00:00
+Run record, 2026-11-30T21:41+00:00
 Lean 4.33.1, formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53.
 
 Ordinary kernel replays completed on the indicated mathematical endpoints.
@@ -13,6 +13,7 @@ Ordinary kernel replays completed on the indicated mathematical endpoints.
   DoisIntervalosCurtos99 — Erdos142NarrowWindows99.twenty_eight, Erdos142NarrowWindows99.twenty_nine
   CortesComObstaculosIndicados — Erdos142AdvisedCuts.exact_of_accepts
   RestaurosDosQuatroCortes99 — Erdos142FourRepairs.six_at_every_cut, Erdos142FourRepairs.seven_in_sixty_seven
+  TransferenciaClasses — Erdos142ClassTransfer.transfer_76
 
 Two independent C++ implementations and the Python reconciliation were rebuilt and run.
 Reproduced tres.txt

@@ -1,5 +1,7 @@
 # Four-term progression-free digits shared by periods 101 and 99
 
+The standalone package published at commit `bad6761b` combined two versions of a dependency. A clean build stopped in `TransferenciaClasses.lean` when it referred to a private lemma. The corrected transfer proof applies the public two-copy equivalence `copies_test`. The ordinary Lean kernel replayed the corrected module, including the 31-digit interval bound of width 76. [Corrected transfer proof](lean/TransferenciaClasses.lean) · [Verification record](verified-runs.txt)
+
 Let r₄(n) denote the maximum size of a subset of an interval of n consecutive integers containing no four-term progression of positive step. A set of residues is cyclically free if it excludes the four terms of every progression with nonzero step, including steps of small order in a composite modulus. A cyclically free set of h digits in [0,w-1] modulo b gives r₄(b(t-1)+w) ≥ h r₄(t) for every t ≥ 1. Take all translates of the digits by b times a progression-free set of r₄(t) integers. A progression in the product either projects to a forbidden cyclic progression or has constant digit and projects to a progression in the original set. [Formal transfer](lean/RotacoesCiclicas.lean) · [Erdős #142](https://www.erdosproblems.com/142)
 
 ## What survives a change of period

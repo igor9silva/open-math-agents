@@ -32,8 +32,8 @@ theorem transfer {A : Finset G} (free : Free A) {w : ℕ} (small : w < 101)
       by simpa using recover (run 1 (by decide) (by decide)),
       by simpa using recover (run 2 (by decide) (by decide)),
       by simpa using recover (run 3 (by decide) (by decide))⟩
-  have tested := short_of_cyclic (by decide : (2 : ℤ) ≤ 4) (by decide : (0 : ℤ) < 101)
-    (by decide : (2 : ℤ) < 4) cyc
+  have tested := (copies_test (k:=4) (q:=101) (h:=2)
+    (by decide) (by decide) (by decide) (by decide) (Lift (D : Set ℕ))).2 cyc
   have claim := extremal_transfer (h:=2) (by decide : 2 ≤ 4) (by decide)
     (by decide) (by decide) small D room tested n
   simpa only [size,Nat.add_assoc] using claim
