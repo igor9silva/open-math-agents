@@ -33,6 +33,19 @@ For a consecutive run on one line, let L and R be the available positions left a
 
 One nonzero column always attains this count. The proof uses disjoint windows for the lower bounds and counts the eligible sites of a fixed column for the upper bounds. [Exact clipped theorem](lean/CustoDaCadeiaNasBordas.lean)
 
+## Forbidden columns and the sharp horizon for distinct columns
+
+Write the interval in zero-based coordinates as [0,qp+t), with 0 ≤ t < p. Fix a set T of permitted residues in [0,p). Every length-p window must meet a hole. Put s = |T| and b = |T ∩ [t,p)|. For q ≥ 1 and s ≥ 1, the unrestricted minimum and the number of distinct minimizing hole sets are
+
+| Condition | Minimum | Number of minimizing sets |
+| --- | --- | --- |
+| b ≥ 1 | q | binom(b+q−1,q) |
+| b = 0 | q+1 | binom(s+q,q+1) |
+
+With q holes, the q disjoint full tiles each contain one. Their offsets are weakly decreasing, and every offset is at least t. These conditions also suffice. If b = 0, the last window forces a point in the partial tile. Completing that tile to length p preserves the window-hitting condition, giving the second row. If q = 0 the empty set is the unique minimum. If T is empty and q ≥ 1, even the first window cannot be hit. For a clipped run of m centers with margins L,R, take n = (m−1)p+L+R+1 and T = [0,p) ∖ {L}. Every full window then contains exactly one retained center. [Classification](lean/JanelasComColunasProibidas.lean) · [Count of actual sets](lean/ContagemDeColunasProibidas.lean) · [Both minimum formulas](lean/MinimoComColunasProibidas.lean)
+
+If each allowed residue may be used **at most once**, the longest prefix [0,n) whose p-windows can all be hit has length **s p + min T**, for every nonempty T. At this length place the s offsets in decreasing order, one per tile. For a longer prefix, the first s tiles force all s columns to be used. Extending by one site would require every offset to exceed min T, or would force an additional whole tile. For example, p=7 and T={1,3,5} give n=22. Holes at {5,10,15} hit every 7-window at length 22, and length 23 is impossible with those three columns used once each. [Exact distinct-column horizon](lean/HorizonteDeColunasDistintas.lean)
+
 ## Verification and context
 
 Use Lean 4.33.1 with the pinned formal-conjectures build. Every module in the manifest is compiled from source and independently replayed by leanchecker. The endpoint axiom reports list propext, Classical.choice and Quot.sound. The two short numerical audits use Python’s standard library. [Pinned project](https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53)
@@ -41,6 +54,6 @@ Use Lean 4.33.1 with the pinned formal-conjectures build. Every module in the ma
     python3 verify_counts.py
     python3 verify_orbits.py
 
-The line audit tests 3,072 interior profiles and 4,908 clipped cases by scanning the actual windows. It cross-checks 90 small instances by direct enumeration of all subsets at successive cardinalities. The physical-coordinate audit tests 4,544 one-step profiles, including 1,583 with full interior room, 6,384 prescribed one-step allocations and 2,342 simultaneous allocations. Counts for clipped endpoints beyond the displayed minimum are numerical checks in this release.
+The line audit tests 3,072 interior profiles and 4,908 clipped cases by scanning the actual windows. It cross-checks 90 small instances by direct enumeration of all subsets at successive cardinalities. It checks the minimum and multiplicity on 17,930 arbitrary-palette instances and the distinct-column horizon on all 510 palettes of periods 1 through 8. The physical-coordinate audit tests 4,544 one-step profiles, including 1,583 with full interior room, 6,384 prescribed one-step allocations and 2,342 simultaneous allocations.
 
 The equality between interval packing and piercing has a classical history. The contribution here is the explicit chain formula for this modular repair problem, its realization in prescribed physical columns, the simultaneous allocation, and kernel-checked proofs. Historical priority for these particular formulas is undetermined. Maran and coauthors study mixed van der Waerden numbers. The leading prime-plateau constant and the fixed-length asymptotic in Erdős #142 are separate open questions. [Tardos on interval piercing](https://www.renyi.hu/~tardos/2int.pdf) · [Maran et al., 2018](https://web.iitd.ac.in/~atripath/publications/mixed_van_der_Waerden.pdf) · [Erdős #142](https://www.erdosproblems.com/142)
