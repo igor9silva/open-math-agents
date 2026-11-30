@@ -1,4 +1,4 @@
-Run record, 2026-11-30T20:38+00:00
+Run record, 2026-11-30T20:42+00:00
 Lean 4.33.1, formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53.
 
 Ordinary kernel replays completed on the indicated mathematical endpoints.
@@ -12,6 +12,7 @@ Ordinary kernel replays completed on the indicated mathematical endpoints.
   TransladaOsCortesDePeriodo — Erdos142TranslatedCuts.all_translates
   DoisIntervalosCurtos99 — Erdos142NarrowWindows99.twenty_eight, Erdos142NarrowWindows99.twenty_nine
   CortesComObstaculosIndicados — Erdos142AdvisedCuts.exact_of_accepts
+  RestaurosDosQuatroCortes99 — Erdos142FourRepairs.six_at_every_cut, Erdos142FourRepairs.seven_in_sixty_seven
 
 Two independent C++ implementations and the Python reconciliation were rebuilt and run.
 Reproduced tres.txt
@@ -39,6 +40,7 @@ Accepted parent 5, cumulative 600 pages and 1357800 cut/period checks.
 Accepted parent 6, cumulative 700 pages and 1584100 cut/period checks.
 Accepted parent 7, cumulative 800 pages and 1810400 cut/period checks.
 Accepted parent 8, cumulative 900 pages and 2036700 cut/period checks.
+Accepted parent 9, cumulative 1000 pages and 2263000 cut/period checks.
 
 A completed executable page and an independently replayed ordinary-kernel page provide distinct levels of verification.
 The published classification of all catalogued cuts uses executable enumeration.

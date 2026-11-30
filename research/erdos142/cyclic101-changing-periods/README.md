@@ -25,7 +25,7 @@ The same programs also examine the 47 and 2 quartic-dilation classes of 30-point
 
 Fix the 28 digits in the first row. Among all cyclically free sets modulo 99 missing exactly s=0,1,2,3,4,5,6 of those digits, the maximum sizes are respectively **29, 28, 28, 29, 29, 29, 30**. Hence six deletions and eight additions suffice to reach 30, and fewer deletions cannot reach 30. Two exhaustive implementations agree on the maximum, the number of attaining sets and their minimum affine width through six deletions. The C++ search also gives 18 attaining sets at seven deletions and 47 at eight, with maximum 30 and minimum width 67 in both cases. The Python audit separately checks the displayed witnesses at every distance. [Independent implementations](repair99.cpp) · [Python search](repair99.py) · [Complete numerical profile](audit.json)
 
-At seven deletions one affine placement of a 30-point example has digits
+Lean also checks all four six-deletion examples, including the eight added digits in each case. For seven deletions the original 30-point support loses seven and gains nine. Its image under the invertible map x ↦ 41x+6 modulo 99 has the following digits. [Exchange witnesses](lean/RestaurosDosQuatroCortes99.lean)
 
 ```text
 0 2 6 7 8 10 15 17 18 21 22 25 27 30 31 35 36 38 41 43 47 48 52 55 57 59 60 64 65 66

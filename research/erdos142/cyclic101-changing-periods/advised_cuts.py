@@ -60,7 +60,8 @@ def module(parent):
             lines.append('  ['+entries+('],' if m<100 else ']'))
         lines.extend([']⟩',f'private theorem check{i} : accepts {w} advice{i}=true := by decide +kernel',''])
     lines.extend(['def supportWord (i : Fin 4) : ℕ := (#['+','.join(map(str,words))+'] : Array ℕ)[i.val]!',
-        'def advice (i : Fin 4) : Advice := (#[advice0,advice1,advice2,advice3] : Array Advice)[i.val]!',
+        'def advice (i : Fin 4) : Advice := match i.val with',
+        '  | 0 => advice0 | 1 => advice1 | 2 => advice2 | _ => advice3',
         'private theorem computed (i : Fin 4) : accepts (supportWord i) (advice i)=true := by',
         '  fin_cases i <;> first | exact check0 | exact check1 | exact check2 | exact check3',
         'private theorem sizes : ∀ i : Fin 4,(digits 101 (supportWord i)).card≤31 := by decide +kernel',
