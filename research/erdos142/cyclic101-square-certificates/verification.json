@@ -42,7 +42,12 @@
       "certificate_leaves": 9212,
       "independent_native_audit": "accepted",
       "proof_backed_Lean_executable": "complete",
-      "concrete_forest_ordinary_Lean_kernel": "in progress"
+      "concrete_forest_ordinary_Lean_kernel": "complete",
+      "theorem": "CotaQ25.maximum",
+      "kernel_extremal_size": 29,
+      "forest_groups": 30,
+      "nonempty_coverage_pages": 22,
+      "endpoint": "MaximoCom25Quadrados"
     }
   },
   "ordinary_kernel_recognition": {
@@ -64,5 +69,11 @@
     "compatible-pair-same-color",
     "unjustified-deletion",
     "unforced-solution"
-  ]
+  ],
+  "peak_at_most_18_for_31_points": {
+    "ordinary_kernel_theorem": "Erdos142Centers.many_at_eighteen",
+    "endpoint": "CentrosDePicoDezoito101",
+    "peak_centres_at_least": 58,
+    "peak_centres_outside_set_at_least": 27
+  }
 }
