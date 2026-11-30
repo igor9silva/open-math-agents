@@ -5,6 +5,8 @@
 #include <cstdint>
 #include <cstdlib>
 #include <iostream>
+#include <set>
+#include <string>
 #include <vector>
 
 using Bits=std::uint64_t;
@@ -12,6 +14,8 @@ struct Boundary { int other; int id; Bits options; };
 
 class BandSearch {
     int p, n, R, A;
+    bool enumerate;
+    std::set<std::vector<Bits>> solutions;
     std::vector<std::vector<Boundary>> ending, starting;
     std::vector<std::vector<int>> through;
     std::vector<int> hits;
@@ -29,7 +33,11 @@ class BandSearch {
     }
     bool extend(int lo, int hi, int extra) {
         ++nodes;
-        if (lo==0 && hi==R) return true;
+        if (lo==0 && hi==R) {
+            if (!enumerate) return true;
+            solutions.insert(rows);
+            return false;
+        }
         // Keep both advancing ends close to the initial block.
         bool right=hi<R && (lo==0 || R-hi>=lo);
         int r=right ? hi+1 : lo-1;
@@ -103,7 +111,7 @@ class BandSearch {
         return false;
     }
 public:
-    BandSearch(int length,int offset) : p(length), n(p*(p-3)+offset), R(p-3), A(R/3),
+    BandSearch(int length,int offset,bool enumerateAll) : p(length), n(p*(p-3)+offset), R(p-3), A(R/3), enumerate(enumerateAll),
       ending(R+1),starting(R+1),through(n+1),rows(R+1) {
         for(int d=1;(p-1)*d<n;++d) for(int a=1;a+(p-1)*d<=n;++a) {
             int first=(a-1)/p,last=(a+(p-1)*d-1)/p,id=hits.size();
@@ -127,6 +135,16 @@ public:
         return false;
     }
     void result(bool found) const {
+        if (enumerate) {
+            for (const auto& rowMasks:solutions) {
+                std::cout << "witness";
+                for (int i=0;i<=R;++i) for (int j=0;j<p;++j) {
+                    if (rowMasks[i]&one(j)) std::cout << " " << i*p+j+1;
+                }
+                std::cout << "\n";
+            }
+            return;
+        }
         std::cout << (found?"found ":"exhausted ") << p << " seeds " << seedCount << " states " << nodes << "\n";
         if(found) for(int i=0;i<=R;++i) for(int j=0;j<p;++j) if(rows[i]&one(j))
             std::cout << i*p+j+1 << " ";
@@ -135,10 +153,12 @@ public:
 // The progression length is prime+2. Offsets four and five in the
 // final partial row give the two sides of the proposed threshold.
 int main(int argc,char** argv) {
-    if(argc!=3) return 2;
+    if(argc!=3 && argc!=4) return 2;
+    bool enumerate=argc==4;
+    if(enumerate && std::string(argv[3])!="all") return 2;
     int prime=std::atoi(argv[1]), tail=std::atoi(argv[2]);
     if(prime<7 || prime>59 || (tail!=4 && tail!=5)) return 2;
     for(int d=2;d*d<=prime;++d) if(prime%d==0) return 2;
-    BandSearch solver(prime+2,tail);
+    BandSearch solver(prime+2,tail,enumerate);
     bool found=solver.solve();solver.result(found);
 }

@@ -2,9 +2,13 @@
 
 Maran, Reddy, Sharma and Tripathi asked whether w₂(p+2;p+2)=p(p+1)+3 whenever p is an odd prime and p+2 is composite. We submit a computer-assisted proof of this identity, their Conjecture 4.1. Here w₂(k;k) is the first length for which k−1 singleton color classes cannot hit all k-term arithmetic progressions of positive step. In the extremal-set formulation, the fewest sites needed to hit those progressions in [1,n] equal n−rₖ(n). The original fixed-k asymptotic in Erdős #142 remains open. [Original paper, p. 900](https://web.iitd.ac.in/~atripath/publications/mixed_van_der_Waerden.pdf#page=16) · [Erdős #142](https://www.erdosproblems.com/142)
 
+## The last colorable interval
+
+At n=p(p+1)+2, Lean classifies every largest progression-free subset for all admissible p≥41. Each has p²+1 points. There are exactly 2(p+2) of them, parametrized by a boundary column and a single hole in the opposite column. Finite enumeration gives eleven additional patterns at p=7 and one at p=13. [Classification, proof and small cases](extremizers.md) · [Complete family in Lean](lean/ContagemDasDuasColunas.lean)
+
 ## What was checked
 
-Lean and leanchecker prove the formula for every admissible prime p≥41, including the separate p=43 case, and the lower bound for every prime p≥3. The six remaining primes are 7, 13, 19, 23, 31 and 37. Two independent exhaustive programs rule out a coloring at the target length for each of them. This is a proposed proof for independent review. Its six finite upper bounds currently rely on executable searches. [Theorem for p≥41](lean/DiagonalCompostaDesdeQuarentaUm.lean) · [Uniform proof from 47](lean/DiagonalCompostaDesdeQuarentaSete.lean) · [Lower bound and hitting-set equivalence](lean/ColoracaoDaDiagonalComposta.lean)
+Lean and leanchecker prove the formula for every admissible prime p≥41, including p=43, and for p=7 and 13. The lower bound is formalized for every prime p≥3. At 7 the kernel exhausts 1,451 arithmetic-progression nodes across 28 placements. At 13 it checks 2,547 nodes across 86 placements, and an excessively long clean trace excludes the other five placements. For p=19, 23, 31 and 37, two independent exhaustive programs rule out a coloring at the target length. These four upper bounds currently rely on the executable searches. The proposed proof is open for independent mathematical review. [Kernel proof at 7](lean/DiagonalFinita7.lean) · [Kernel proof at 13](lean/DiagonalFinita13.lean) [Theorem for p≥41](lean/DiagonalCompostaDesdeQuarentaUm.lean) · [Uniform proof from 47](lean/DiagonalCompostaDesdeQuarentaSete.lean) · [Lower bound and hitting-set equivalence](lean/ColoracaoDaDiagonalComposta.lean)
 
 | p | Progression length | w₂(p+2;p+2) | States in the row search |
 |---:|---:|---:|---:|

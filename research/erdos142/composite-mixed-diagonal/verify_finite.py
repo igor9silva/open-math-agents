@@ -11,10 +11,12 @@ def verify_witness(k, n, budget, values):
     holes = set(values)
     if len(holes) != len(values) or len(holes) > budget or not all(1 <= x <= n for x in holes):
         raise ValueError(f"Invalid witness at length {k}")
+    selected = sum(1 << (x-1) for x in holes)
     for d in range(1, (n-1)//(k-1)+1):
-        for a in range(1, n-(k-1)*d+1):
-            if not any(a+i*d in holes for i in range(k)):
-                raise ValueError(f"Uncovered progression at length {k}, start {a}, step {d}")
+        first = sum(1 << (i*d) for i in range(k))
+        for a in range(n-(k-1)*d):
+            if not selected & (first << a):
+                raise ValueError(f"Uncovered progression at length {k}, start {a+1}, step {d}")
 
 def execute(path, *args):
     return subprocess.check_output([str(path), *map(str,args)], text=True).splitlines()

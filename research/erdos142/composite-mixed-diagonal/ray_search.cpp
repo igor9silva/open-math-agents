@@ -7,6 +7,7 @@
 #include <cstdint>
 #include <cstdlib>
 #include <iostream>
+#include <string>
 #include <vector>
 
 class Search {
@@ -16,10 +17,11 @@ class Search {
     std::vector<int> chosen;
     std::vector<uint64_t> nodes;
     bool verbose;
+    bool enumerate;
 public:
-    Search(int length, int endpoint, int budget, bool trace)
+    Search(int length, int endpoint, int budget, bool trace, bool enumerateAll)
         : k(length), n(endpoint), maxStep((n-1)/(k-1)), last(maxStep+1),
-          needed(maxStep+1), nodes(budget+1), verbose(trace) {
+          needed(maxStep+1), nodes(budget+1), verbose(trace), enumerate(enumerateAll) {
         for (int d=1; d<=maxStep; ++d) {
             last[d].resize(d);
             for (int r=0; r<d; ++r) {
@@ -42,7 +44,11 @@ public:
                 for (int x:chosen) std::cout<<" "<<x;
                 std::cout<<"\n";
             }
-            return true;
+            if (enumerate && left!=0) {
+                std::cerr << "Found a hitting set below the proposed minimum.\n";
+                std::exit(3);
+            }
+            return !enumerate;
         }
         if (left==0 || deadline<=previous) return false;
         std::vector<int> before(maxStep+1), delta(maxStep+1);
@@ -76,10 +82,12 @@ public:
     }
 };
 int main(int argc,char**argv) {
-    if(argc!=4) return 2;
+    if(argc!=4 && argc!=5) return 2;
+    bool enumerate=argc==5;
+    if(enumerate && std::string(argv[4])!="all") return 2;
     int k=std::atoi(argv[1]), n=std::atoi(argv[2]), t=std::atoi(argv[3]);
     if(k<2 || n<1 || n>1000000 || k>n || t<0 || t>n) return 2;
-    Search search(k,n,t,true);
+    Search search(k,n,t,true,enumerate);
     bool found=search.solve(t);
     std::cout<<(found?"found":"exhausted")<<" k="<<k<<" n="<<n<<" budget="<<t;
     search.stats();
