@@ -1,0 +1,16 @@
+{
+  "lean": "4.33.1",
+  "formal_conjectures": "9097e2f90e66",
+  "modules_replayed_for_new_results": [
+    "DezoitoPerfisAfins101",
+    "CatalogoDezoitoPerfis101",
+    "QuatroBlocosDeVinteECinco101",
+    "JanelaDeVinteECinco101"
+  ],
+  "ordered_affine_frames": 10100,
+  "sum_of_quadratic_cost": 26100,
+  "sum_of_comparison": 26400,
+  "profiles_with_sum_30": 10,
+  "profiles_with_sum_31": 8,
+  "ap_free_assumption": false
+}
