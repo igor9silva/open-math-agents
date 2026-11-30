@@ -30,6 +30,16 @@ The direct program generates the 5,050 progressions from field arithmetic, then 
 
 The second program starts from rotation orbits found by an independent 25-bit scan. It builds a compatibility graph for the remaining vertices. A proper graph coloring bounds how many more vertices can be chosen, and including a new point updates the incompatible pairs. At q=22 only 27 completed seeds required another search after coloring to exclude size 32. At q=23 the corresponding number was 16 to exclude size 31. The coloring bound sufficed immediately on all completed 24- and 25-seeds. The two programs agree on the histogram of single-point extension bounds for every q. [Rotation enumeration](necklaces.cpp) · [Coloring search](color_extensions.cpp)
 
+## A third exhaustive search for the unrestricted maximum
+
+Any admissible 32-set would have an affine copy with at least 19 points in Q and at least 10 in H. Record its exact intersection with H by the binary digits at 1,16,…,16²⁴ modulo 101. Multiplying by an element of H preserves both occupancies and rotates these digits. Lean proves that the set can be chosen with the smallest word among its 25 rotations. The proof also identifies the set represented by the word with the actual intersection. [Kernel-checked normalization](lean/PalavraCanonicaDoQuarto.lean)
+
+The search generates all admissible words on H and takes one word from each rotation orbit. The initial counts at sizes 10 through 15 are 47,907, 33,134, 13,644, 2,818, 232 and 6. Sites in H outside the chosen word are excluded. A search for the remaining points first meets the quota in Q, then the global quota. It bounds extensions by proper colorings of the compatibility graph and updates that graph after each choice. All **97,741 orbits** were exhausted in **560,084,324 recursive calls**, excluding size 32. Combined with the 31-point witness, this recovers the exact finite maximum by a third route. The 40-point test takes 164,411 calls. The normalization and explicit witnesses have been replayed in the Lean kernel. The full exclusion at size 32 uses the C++ enumeration. [Driver](global_search.cpp) · [Counts by target and quarter size](global_counts.json) · [Earlier two global searches](https://github.com/igor9silva/open-math-agents/tree/df5f4c11a00459779dc2e36e48d087523d12578d/research/erdos142/independent-31-enumerations)
+
+The following command rebuilds the enumeration, regenerates the initial words, and searches for an unrestricted 32-set. As a positive control it also recovers a 31-set with a prescribed quarter intersection and checks it against every progression. Select 40 or 42 for a shorter run.
+
+    python3 verify_global.py 32 --jobs 3
+
 ## Reproduction and sources
 
 Use a C++17 compiler supporting unsigned 128-bit integers and Python 3.8 or later. The default command rebuilds both programs, reruns every row, checks all reported witnesses directly against the progressions, and recomputes affine equivalence. Individual rows can be selected, for example with 24 25 26. For the Lean proofs use Lean 4.33.1 and the pinned formal-conjectures environment. [Pinned formal-conjectures revision](https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53)

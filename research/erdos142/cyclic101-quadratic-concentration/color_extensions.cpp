@@ -44,6 +44,7 @@ struct Joint {
     int k,m;
     using Graph=std::array<Mask,P>;
     uint64_t nodes=0, localStop=0,globalStop=0,round=0;
+    Mask witness=0;
     struct Coloring {std::array<int,P> vertices,bins;int length=0,count=0;};
     Coloring color(Mask avail,const Graph&G){
         Coloring a;
@@ -85,7 +86,7 @@ struct Joint {
     bool search(Mask S,Mask all,const Graph&G){
         nodes++;
         int need=m-pop(S),localNeed=k-pop(S&local);
-        if(need<=0&&localNeed<=0)return true;
+        if(need<=0&&localNeed<=0){witness=S;return true;}
         if(pop(all)<need){globalStop++;return false;}
         if(pop(all&local)<localNeed){localStop++;return false;}
         Coloring A=color(all,G);
@@ -157,6 +158,7 @@ struct ExactHalf {
         }
     }
 };
+#ifndef ERDOS142_COLOR_LIBRARY
 int main(int argc,char**argv){
     if(argc<4)return 2;
     static Geometry geom(4);
@@ -189,3 +191,4 @@ int main(int argc,char**argv){
         std::cout<<i<<" all "<<solver.singles[i]<<" outside "<<solver.outside[i]<<" colored "<<solver.colored[i]<<"\n";
     if(argc>=5)std::cout<<"verified upper "<<solver.upper<<" additional searches "<<solver.additional<<"\n";
 }
+#endif
