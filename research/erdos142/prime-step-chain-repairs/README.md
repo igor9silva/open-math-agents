@@ -67,6 +67,12 @@ For an independent finite audit, enumerate all mark sets in intervals up to leng
 
     python3 verify_fringes.py
 
+## Incidence across several steps
+
+For an affordable transversal, the two end intervals of width (S−1)p+j must supply at least (S−j)(S−j+1)/2 incidences for the steps p−s, j<s≤S. Each prime-supported pair can account for at most two distinct primes exceeding p/2. Central residue collisions increase the necessary number of matching residues even at offsets s<j. The companion note gives the precise range, the ambient comparison, finite examples and the limitation from 555tery’s one-exception construction. [Statements and proofs](fringe-incidence.md)
+
+    python3 verify_incidence.py
+
 ## Verification and context
 
 Use Lean 4.33.1 with the pinned formal-conjectures build. Every module in the manifest is compiled from source and independently replayed by leanchecker. The endpoint axiom reports list propext, Classical.choice and Quot.sound. The two short numerical audits use Python’s standard library. [Pinned project](https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53)
