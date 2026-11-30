@@ -1,0 +1,1 @@
+Verified modulus 99, width 4, target 4, 7 explained clauses, 3 LRAT actions, 0 split assumptions and 0 excluded sets.

@@ -1,0 +1,2 @@
+143926 roots including 46185 of weight nine; SHA-256 3f65a9e8eda76754def9c3323ddacda60ebd4a421e229467abe8426a4555df5e
+All 128 pages agree exactly with Erdos142QuarterAtlas.required9.

@@ -1,0 +1,1338 @@
+{
+  "modulus": 99,
+  "verified_through": 65,
+  "profile": [
+    {
+      "width": 1,
+      "cardinality": 1,
+      "witness": "1",
+      "refutations": []
+    },
+    {
+      "width": 2,
+      "cardinality": 2,
+      "witness": "3",
+      "refutations": []
+    },
+    {
+      "width": 3,
+      "cardinality": 3,
+      "witness": "7",
+      "refutations": []
+    },
+    {
+      "width": 4,
+      "cardinality": 3,
+      "witness": "7",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 7,
+          "actions": 3,
+          "cnf_sha256": "a05cc75b8f6291613a4f3c2bf25ec017d700b26bbb8130c90f303167e82b9db1",
+          "lrat_sha256": "24f82fe02b9fc29143b015650997924f0d30aed099bb1299b36262332e08279d",
+          "explanations_sha256": "b9878560c42e469dbe106035aa3df5c5fd1e2406626d1348c6482b4c62a6476c"
+        }
+      ]
+    },
+    {
+      "width": 5,
+      "cardinality": 4,
+      "witness": "23",
+      "refutations": []
+    },
+    {
+      "width": 6,
+      "cardinality": 5,
+      "witness": "55",
+      "refutations": []
+    },
+    {
+      "width": 7,
+      "cardinality": 5,
+      "witness": "55",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 14,
+          "actions": 5,
+          "cnf_sha256": "c5f121e1e0d650d404635a95055f69bb83db74c5d71047d288be4cece8774bb1",
+          "lrat_sha256": "9960d6a52285a04ff989eeddd01c544a5f73795bf2ea8490627fb698b966c20c",
+          "explanations_sha256": "2a18288c682bb1b8cc1dcd89d5ef57d3b3281521fb3b7eac933c20e052066dec"
+        }
+      ]
+    },
+    {
+      "width": 8,
+      "cardinality": 6,
+      "witness": "183",
+      "refutations": []
+    },
+    {
+      "width": 9,
+      "cardinality": 7,
+      "witness": "439",
+      "refutations": []
+    },
+    {
+      "width": 10,
+      "cardinality": 8,
+      "witness": "951",
+      "refutations": []
+    },
+    {
+      "width": 11,
+      "cardinality": 8,
+      "witness": "951",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 18,
+          "actions": 1,
+          "cnf_sha256": "c8c68bb30942ddf45b39eae5041795fd05dec8a754bb056d47e98a3507a696a7",
+          "lrat_sha256": "982e97693669e873858316814ef46109f15c52b4dc274d76583724e903778ce5",
+          "explanations_sha256": "7c31878dc204509716c5ece807d731b3aaebd2c1ee0aaea9d5d0d26e008f62f0"
+        }
+      ]
+    },
+    {
+      "width": 12,
+      "cardinality": 8,
+      "witness": "951",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 51,
+          "actions": 13,
+          "cnf_sha256": "5f780ee27c941a257aac0ed7af8f1e6e6880dcd6fa2c8436bdfe969f1afbe9de",
+          "lrat_sha256": "33c034c8d281e42f895b780be88a222e1539d8955093c8832694eca85f48d3ab",
+          "explanations_sha256": "d51cd6781b4ad33cb001e607ec7b58f0859ad89ac5f6acfed2ce8f7bd2480de5"
+        }
+      ]
+    },
+    {
+      "width": 13,
+      "cardinality": 9,
+      "witness": "5863",
+      "refutations": []
+    },
+    {
+      "width": 14,
+      "cardinality": 9,
+      "witness": "5863",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 78,
+          "actions": 17,
+          "cnf_sha256": "3db1005aa04a3af25e73770cbc81f94d8d3e8fe3665a52d4e969f4ef13464e4e",
+          "lrat_sha256": "478a603ee5acfb10766881c982fdf263cf72f20b3daf949276f0f8bcaef4ae56",
+          "explanations_sha256": "4ceb8dd06045afb7b4d33ab216b43e79039087f852ae93567ee7faa8972cd567"
+        }
+      ]
+    },
+    {
+      "width": 15,
+      "cardinality": 10,
+      "witness": "27099",
+      "refutations": []
+    },
+    {
+      "width": 16,
+      "cardinality": 10,
+      "witness": "27099",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 106,
+          "actions": 34,
+          "cnf_sha256": "89420e2497ed8892de0d5b719b1326dd7cf875bc6b7a4c4d78604507401c68a5",
+          "lrat_sha256": "ef9a6f1012e6bd7a403e98c698de8e566aa5494ca90b885fc92e5714f45fec61",
+          "explanations_sha256": "366d12e923a16f8720e2d6d5d919595a229a2fb2188aacda288b1768837d1592"
+        }
+      ]
+    },
+    {
+      "width": 17,
+      "cardinality": 11,
+      "witness": "115639",
+      "refutations": []
+    },
+    {
+      "width": 18,
+      "cardinality": 11,
+      "witness": "115639",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 133,
+          "actions": 37,
+          "cnf_sha256": "b8d8763a30d65038329af5657b1c649bef863102c086fa7408beb896d4462d40",
+          "lrat_sha256": "bfe461dbd185b63ee3ce0037a54e882aa1b137556d3e77d95b51f228a95dbd1d",
+          "explanations_sha256": "eec60470056d9939fe53a3a6da9ed5ae0df17e1f3db4c61fc909f5d3b3e9d5b7"
+        }
+      ]
+    },
+    {
+      "width": 19,
+      "cardinality": 12,
+      "witness": "377783",
+      "refutations": []
+    },
+    {
+      "width": 20,
+      "cardinality": 12,
+      "witness": "377783",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 162,
+          "actions": 54,
+          "cnf_sha256": "f9a6de0cd033a6c8b0dbe71eca3c8d32eb5dc0bebd8b8d2a906ae29ce5924499",
+          "lrat_sha256": "1f354f037c797226283c0cd58332bca32e528aadecefd61325a0b7484847b595",
+          "explanations_sha256": "9e981909986a691c003d497823d796dded6e674337c6ceaf981089aa4d9afaa3"
+        }
+      ]
+    },
+    {
+      "width": 21,
+      "cardinality": 13,
+      "witness": "1803191",
+      "refutations": []
+    },
+    {
+      "width": 22,
+      "cardinality": 13,
+      "witness": "1803191",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 192,
+          "actions": 61,
+          "cnf_sha256": "a52c3a7597098155c2ff7b8adb82a661be30309223a773ec4f5cb03d72c1dfcf",
+          "lrat_sha256": "7045f8b0c91d0d88013b8a37f4a67b0c724bc043f042a2346ca06ff0d43559a5",
+          "explanations_sha256": "32fb51bc7e6acb0a489c95d06af5d43e2f91f87ad85c827aed675d6401b44b13"
+        }
+      ]
+    },
+    {
+      "width": 23,
+      "cardinality": 14,
+      "witness": "7452855",
+      "refutations": []
+    },
+    {
+      "width": 24,
+      "cardinality": 14,
+      "witness": "7452855",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 223,
+          "actions": 88,
+          "cnf_sha256": "378a38499c9e29bfeb9c07974afc88381ab3c43119b4562984c6e9dbb65a29b2",
+          "lrat_sha256": "04eedf0a561e039cd3f564be5d764d92d7d8aed00073023ff7060d210936e3fb",
+          "explanations_sha256": "ba8401f498910d3c4353b1f4fd0e2d9029c74c550e89a36ec2ede5667888ee50"
+        }
+      ]
+    },
+    {
+      "width": 25,
+      "cardinality": 15,
+      "witness": "29735095",
+      "refutations": []
+    },
+    {
+      "width": 26,
+      "cardinality": 15,
+      "witness": "29735095",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 256,
+          "actions": 93,
+          "cnf_sha256": "8e9ae5fb5369605c277f89836c6407f1ca0f87cb007387f49101dc7877b5e0c1",
+          "lrat_sha256": "3549f08038cf554f453e5afe1fe484a82888728cf26d1db4d9de3096a253c568",
+          "explanations_sha256": "b644eee9a6ab74d04a84e17740ababfa9e34f67e6eb78f7f64fff10b1fd8df19"
+        }
+      ]
+    },
+    {
+      "width": 27,
+      "cardinality": 16,
+      "witness": "96843959",
+      "refutations": []
+    },
+    {
+      "width": 28,
+      "cardinality": 17,
+      "witness": "231061687",
+      "refutations": []
+    },
+    {
+      "width": 29,
+      "cardinality": 17,
+      "witness": "231061687",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 225,
+          "actions": 41,
+          "cnf_sha256": "60d39a9ed71f33ac2b2085e802c5e0e099d056f9750460bee5941ee35b685437",
+          "lrat_sha256": "2ff8470a8753bd39011fab0ce029c0fd38cf8ab233d957ed2fb34c5f5d7c9af8",
+          "explanations_sha256": "18bec45b6f058b447fd44e17fb50d6b6e0c7c3d58797d6d803866c4f6fdf253a"
+        }
+      ]
+    },
+    {
+      "width": 30,
+      "cardinality": 18,
+      "witness": "767932599",
+      "refutations": []
+    },
+    {
+      "width": 31,
+      "cardinality": 18,
+      "witness": "767932599",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 259,
+          "actions": 42,
+          "cnf_sha256": "2b835697df179892d8d4efed43d04c481be9f561cc1b8f2eacee9ce532c4638d",
+          "lrat_sha256": "dbda0ac38a37b45e9a7e07d564cb7429df4864d260aa0ec6a66330d7a8112b2f",
+          "explanations_sha256": "3f2b6d0c8b5e13438a730f86888e8b563eba7b836eceaa7775bb1b6cc6f0007e"
+        }
+      ]
+    },
+    {
+      "width": 32,
+      "cardinality": 18,
+      "witness": "767932599",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 399,
+          "actions": 325,
+          "cnf_sha256": "2edb3e262699deaee0819f1a02427def22548ea5278bbd3ee59720c2c6465017",
+          "lrat_sha256": "74a3f696f71a07407939471ab2d45393ab0fd8ee94c2f5174d20305da01d2063",
+          "explanations_sha256": "3883ecc8d3ca3f4e5ce50dcb37c683359958f23ec6ddded09444f8c35071b909"
+        }
+      ]
+    },
+    {
+      "width": 33,
+      "cardinality": 19,
+      "witness": "7350354871",
+      "refutations": []
+    },
+    {
+      "width": 34,
+      "cardinality": 20,
+      "witness": "15940289463",
+      "refutations": []
+    },
+    {
+      "width": 35,
+      "cardinality": 20,
+      "witness": "15940289463",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 341,
+          "actions": 49,
+          "cnf_sha256": "3a7fd80e30a99e407cd1f95968ffb660bd5efaca904fccbd7de60ecfdc225980",
+          "lrat_sha256": "336f56e6a82fb7ad0fc1900ecde61acf4d99a10fa942b792c83faf1c9410e5a9",
+          "explanations_sha256": "ae79c7009606cefb7d68053d3e59cb52e78506f0ad779eba701514b40e981694"
+        }
+      ]
+    },
+    {
+      "width": 36,
+      "cardinality": 20,
+      "witness": "15940289463",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 504,
+          "actions": 645,
+          "cnf_sha256": "adc0c84fec6528f1d6c6b76c445ceb945e14b581a67568db0fb35982eacbdffd",
+          "lrat_sha256": "bc83a8eafff030863c7f4ce32e6edf850d7fee1ea5e4309b59ac35558dbfd932",
+          "explanations_sha256": "c320f855dda7a5912d8268fc0e0d609873c748422d46be639e90fafd44fdf26d"
+        }
+      ]
+    },
+    {
+      "width": 37,
+      "cardinality": 21,
+      "witness": "127642862519",
+      "refutations": []
+    },
+    {
+      "width": 38,
+      "cardinality": 21,
+      "witness": "127642862519",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 552,
+          "actions": 341,
+          "cnf_sha256": "4ec0bf3727e6f9dec8a6db24f8c5e1ec51f424cc99f16f9ab84b802a3ada205b",
+          "lrat_sha256": "8946d9fdb082dffd8a31acb90122d4477c0a6ef56a51506dffd76bb292486c95",
+          "explanations_sha256": "0b73c3bc33fc5bd57cb3569b04d1a57d31235b6723f6332b09425c183812115e"
+        }
+      ]
+    },
+    {
+      "width": 39,
+      "cardinality": 21,
+      "witness": "127642862519",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 820,
+          "actions": 3371,
+          "cnf_sha256": "fbf6719a70d218908e7c15c52eec12d2c14c76940d594c156810f9afbbde7556",
+          "lrat_sha256": "64ee4ab614922f738eccc494966c8ebd6317a0b36262f3aaee170961a6a095c0",
+          "explanations_sha256": "6c975d01ed877290de8e5f3ddc67c6b49567bfbbe8dceee4349c29b8557ca30e"
+        }
+      ]
+    },
+    {
+      "width": 40,
+      "cardinality": 22,
+      "witness": "993760019383",
+      "refutations": []
+    },
+    {
+      "width": 41,
+      "cardinality": 22,
+      "witness": "993760019383",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 856,
+          "actions": 2656,
+          "cnf_sha256": "76a932e982cbdd918cf340b51480f3cf1e51d05ac9a7f420ff8621ab9b001831",
+          "lrat_sha256": "b58cfe4a81348ae2d5a2c7bdbf6b7099b0d20c460429cc2e577bed163330e807",
+          "explanations_sha256": "23f29dbb79bcee9ff980df531eaac05110827965e569592e0d8fb72ae93bee8a"
+        }
+      ]
+    },
+    {
+      "width": 42,
+      "cardinality": 22,
+      "witness": "993760019383",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 1212,
+          "actions": 12971,
+          "cnf_sha256": "f12c29f03b4a7ed15fb37bd72848f9286a61cc57c01dc929493eebb956bf0c49",
+          "lrat_sha256": "8ec25cb6abc3a61574c4e4f35de45043041288d4522fc0b2e242244981295c8b",
+          "explanations_sha256": "3e964eb96eeb0ade3262e22b500d12ff2eebf8bf9fc3b38900e7c21cb5407ad5"
+        }
+      ]
+    },
+    {
+      "width": 43,
+      "cardinality": 23,
+      "witness": "7951070167991",
+      "refutations": []
+    },
+    {
+      "width": 44,
+      "cardinality": 23,
+      "witness": "7951070167991",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 1222,
+          "actions": 9858,
+          "cnf_sha256": "68c74f4c27b278dc2e0cf532d1539f6dad89256c729a3ca6bc27e66ad3a67f93",
+          "lrat_sha256": "deb3653f9e0c71b56cd98c3174853cab07cd2fd51629286047c0ababbf4912a5",
+          "explanations_sha256": "50c908343e6cbbfbf4f47dd364a99059b3628f72eb7915c641ef63a0163c4536"
+        }
+      ]
+    },
+    {
+      "width": 45,
+      "cardinality": 24,
+      "witness": "31804531573431",
+      "refutations": []
+    },
+    {
+      "width": 46,
+      "cardinality": 24,
+      "witness": "31804531573431",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 1229,
+          "actions": 12200,
+          "cnf_sha256": "57070d0a64d802c367a9f3fa8aec6013074301c75f28027cc812a3ea0a352c95",
+          "lrat_sha256": "436b4b73337261cd5f89695b974f42e600e3d4748a4a6389b419a51a0aa5b54b",
+          "explanations_sha256": "b3768faa226e90ab022048ac738010a3068d0fa3ada1e355d4988735ce6b9a39"
+        }
+      ]
+    },
+    {
+      "width": 47,
+      "cardinality": 24,
+      "witness": "31804531573431",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 1629,
+          "actions": 34546,
+          "cnf_sha256": "a61a4f38c22ec12135372a7acee3588a97fcdb56ea45e797f1ff8b9555de753a",
+          "lrat_sha256": "75922fb5df2d2a2b1a2105edd33e05c9536aacec47e8c77fff3143f8d66bf81c",
+          "explanations_sha256": "ba6f31b31d574eb3e119251c68bb84f8348fa864192c0e2e65376f43493d5a9a"
+        }
+      ]
+    },
+    {
+      "width": 48,
+      "cardinality": 25,
+      "witness": "232605787789883",
+      "refutations": []
+    },
+    {
+      "width": 49,
+      "cardinality": 25,
+      "witness": "232605787789883",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 1612,
+          "actions": 18384,
+          "cnf_sha256": "c0240e7cdea934e5a6f91cba364bca6137a906f9a5aebf4e5eed5eb6006ab0ec",
+          "lrat_sha256": "36cac8966277a8e204e03522101d3c7c8a549e0e2b56089925937d73425b6c20",
+          "explanations_sha256": "9217c29339123c79c60231206d304fbcd11ca80213a204eaa9cf508c70d9c566"
+        }
+      ]
+    },
+    {
+      "width": 50,
+      "cardinality": 26,
+      "witness": "1017736229623527",
+      "refutations": []
+    },
+    {
+      "width": 51,
+      "cardinality": 26,
+      "witness": "1017736229623527",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 1592,
+          "actions": 3,
+          "cnf_sha256": "2fe9e75d87abee835c428b57ab4ca613e22ca8f6e5adc29984481c2016a57d78",
+          "lrat_sha256": "1f41b261c4cd66968d852f62df1c7a749a1110cda49903f7909dfbb6a9abb817",
+          "explanations_sha256": "9b8a378bbd55f7b5640f0ce243d43b3b91b2cbc80fb86a1d881a60b02bdced2f"
+        }
+      ]
+    },
+    {
+      "width": 52,
+      "cardinality": 26,
+      "witness": "1017736229623527",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 2046,
+          "actions": 67746,
+          "cnf_sha256": "5a39e2ac753fcbb2810f16c131e8701995c983ab57be5297bf54cc641246a5ef",
+          "lrat_sha256": "89f366f7dc96234f1f9342cba1840d860f20064108e143da4bb1f9c40013dcd7",
+          "explanations_sha256": "12219b23dffe140254a48b7a7b91551e3864f4d68324b68c199f6197956ef40a"
+        }
+      ]
+    },
+    {
+      "width": 53,
+      "cardinality": 27,
+      "witness": "6251426211699949",
+      "refutations": []
+    },
+    {
+      "width": 54,
+      "cardinality": 27,
+      "witness": "6251426211699949",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 2011,
+          "actions": 27580,
+          "cnf_sha256": "a8b5571fbcccbf0601db40d771671da27472a71a3fe80e38e25f94e0d03943ba",
+          "lrat_sha256": "f17cfdd261a9b32094ece1f0c00aa0dd330fb4da3594f2265f9f06822b46095d",
+          "explanations_sha256": "3c2c6ff94d7458c0d58ab794df3113917ef44b34d0df3ad4047e8383d0ab240a"
+        }
+      ]
+    },
+    {
+      "width": 55,
+      "cardinality": 27,
+      "witness": "6251426211699949",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 2541,
+          "actions": 126653,
+          "cnf_sha256": "919802880c568aff1e2ad7fa9d15536cf2f6e7aab7663a2c6434277d0a886edb",
+          "lrat_sha256": "1ac1e9dbdd30c2ed3b17c80576ed8201a076bdd3a704b781281934645f11bd3c",
+          "explanations_sha256": "758b3f4cd96dfb6ffed80903fb87b23620c0107ed0561c4435e5fc1bbca2adee"
+        }
+      ]
+    },
+    {
+      "width": 56,
+      "cardinality": 27,
+      "witness": "6251426211699949",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 3161,
+          "actions": 378311,
+          "cnf_sha256": "49db8cc63fb5ce3da498fc105e68625c118217a418c6c3a4d64d11351dfb1182",
+          "lrat_sha256": "eceae717fa518f2155461c91286332a61fa5501b8ce61ed4ce8eb836dca5d330",
+          "explanations_sha256": "266be17245e53495995f9216d9017b92a8644a92b0b3a7a2d45f323864eed58b"
+        }
+      ]
+    },
+    {
+      "width": 57,
+      "cardinality": 27,
+      "witness": "6251426211699949",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 3843,
+          "actions": 696853,
+          "cnf_sha256": "c65ae91a02791dccad21f077637afd49374e0307911e7bb135f142d5da9570ae",
+          "lrat_sha256": "4b2409bc0a25525f1e2f437a537ab8bdd44ef132476c6057639c597fa929e9dd",
+          "explanations_sha256": "ea85a77ce86fd9a1bf90ce48b69c41ec1c5ec10e99cc507d1a114d319e06b77e"
+        }
+      ]
+    },
+    {
+      "width": 58,
+      "cardinality": 28,
+      "witness": "248057669542348567",
+      "refutations": []
+    },
+    {
+      "width": 59,
+      "cardinality": 28,
+      "witness": "248057669542348567",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 3674,
+          "actions": 227155,
+          "cnf_sha256": "82a2c67fac6f6e2c3e2a989ff835865d02389fde26f6ffd3ca974714973a431c",
+          "lrat_sha256": "d6a6795e9ff428a93b5552c34c1675ad585edd427f8f8d3294c347b863375a99",
+          "explanations_sha256": "aa560cf6ba9597501dd2fdafc4af3b72307253270a2cd31467abc09c24b328df"
+        }
+      ]
+    },
+    {
+      "width": 60,
+      "cardinality": 28,
+      "witness": "248057669542348567",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 4348,
+          "actions": 1027001,
+          "cnf_sha256": "02b2f4e509fd4117bf29287f06b9a596457de022f7f23ae9a8272da52421913c",
+          "lrat_sha256": "c55609a33d29e193919c0e80658a4719d96a15436051d547348f2da17565f73d",
+          "explanations_sha256": "8f5818ee9e29c067929973160175a485c24c8f7e3ee1846ffda27c1396fa9028"
+        }
+      ]
+    },
+    {
+      "width": 61,
+      "cardinality": 28,
+      "witness": "248057669542348567",
+      "refutations": [
+        {
+          "units": [],
+          "clauses": 5075,
+          "actions": 2652531,
+          "cnf_sha256": "6bed6b26e5c6fc2d423c1dc758a6320f0f82770d3d36dfd3dbfecf067726bd67",
+          "lrat_sha256": "7967b59999b1043b2c8a17e2453d47fafb77895be2f251dd57563d89e7faafb4",
+          "explanations_sha256": "5669be11b66ba44ce85b75b8f91d00e712dd888621d1d5e742253d8c4cb048dc"
+        }
+      ]
+    },
+    {
+      "width": 62,
+      "cardinality": 29,
+      "witness": "2686180583480578413",
+      "refutations": []
+    },
+    {
+      "width": 63,
+      "cardinality": 29,
+      "witness": "2686180583480578413",
+      "refutations": [
+        {
+          "units": [
+            -3,
+            -6,
+            -9,
+            -13
+          ],
+          "clauses": 4824,
+          "actions": 201204,
+          "cnf_sha256": "b06ef23304f81e00f10cef11ffc8556c557c5110cb4ee9370c1e2ebb4fccc7e5",
+          "lrat_sha256": "f5291047bcae5a0792eeaa3a082f5f3b9cb807c1f170a4672c165f4ae44113c0",
+          "explanations_sha256": "bd40a3077fbc3f471357d6496ef065a9642a670cd3cfbb193cece59e0f947494"
+        },
+        {
+          "units": [
+            3,
+            -6,
+            -9,
+            -13
+          ],
+          "clauses": 4824,
+          "actions": 115058,
+          "cnf_sha256": "e2a3a69131ea4d8655e4bd2037cd3ecf0b55fd821962709a9cc5c63c4e6b11c6",
+          "lrat_sha256": "9acfd0e6ed29cfaec2ee40f16fa66f9fe67e73d2704b2dbe21d671eb03a6f86f",
+          "explanations_sha256": "5b8d1e52187cfd9b935aed5da3d6e976563f82eca7a153e039a7355cd12b982a"
+        },
+        {
+          "units": [
+            -3,
+            6,
+            -9,
+            -13
+          ],
+          "clauses": 4824,
+          "actions": 174133,
+          "cnf_sha256": "83e5956bdcf4227c7734c45eaa1a7512a51b7df498a46c434fef47195a302aa9",
+          "lrat_sha256": "498f24ee211e878db45d2ee26159b8be3b35e8a88400adddf7c1f5892d91b1f5",
+          "explanations_sha256": "8cd40887360ad5872e71ce9382ccde8b6ce2b99fd4f97543b90c498910f9ae81"
+        },
+        {
+          "units": [
+            3,
+            6,
+            -9,
+            -13
+          ],
+          "clauses": 4824,
+          "actions": 158238,
+          "cnf_sha256": "2a3b6239ae1831630da3c2bd7b986cade0d37dc71493153ab3d9ad6ee9f03ca3",
+          "lrat_sha256": "7bd7644e219a35487f87a74967d5981948db5b7138ec23099bde0d81bc155298",
+          "explanations_sha256": "0e221279b918dfcb427ee7c3b197df01ce5fc83c17063e4af253f05040856b7b"
+        },
+        {
+          "units": [
+            -3,
+            -6,
+            9,
+            -13
+          ],
+          "clauses": 4824,
+          "actions": 153887,
+          "cnf_sha256": "d6369029c2c3ad12934a733c794ab9f2175acc5253eb90f6ad860db8a3d3792b",
+          "lrat_sha256": "f2e4ed00c860f60b8edf4016230663cbd82ef280d41f35d357461cb5947fdaa9",
+          "explanations_sha256": "67be846ea795924c295eabfadb7979b3774d3ccc9d0666160958f601d9e5df82"
+        },
+        {
+          "units": [
+            3,
+            -6,
+            9,
+            -13
+          ],
+          "clauses": 4824,
+          "actions": 82499,
+          "cnf_sha256": "90ccf768a13d6fae466328a8b1487e274dbe67f96100f84241ddd9b5e5ae786b",
+          "lrat_sha256": "b07ba7735551fc7a110a24c87df9362f95b8a1311e6a5d75fdb12afff9342e88",
+          "explanations_sha256": "0a662ad88cd0737f87122c3ac7309dcb2d4a7b1c14733857a68e760b5415c33e"
+        },
+        {
+          "units": [
+            -3,
+            6,
+            9,
+            -13
+          ],
+          "clauses": 4824,
+          "actions": 82785,
+          "cnf_sha256": "348ed6418488c4885856e2bbad421a3686e01195c2109058f5cce429871c4410",
+          "lrat_sha256": "24d75e52c9e2360514f561a4a1d43b86f39c76ba869fb75a9983f780bd973cff",
+          "explanations_sha256": "b7828bbf4744ab8bafa64c85293e13bc446cc3610002b75dea844ffce2e5d4c0"
+        },
+        {
+          "units": [
+            3,
+            6,
+            9,
+            -13
+          ],
+          "clauses": 4824,
+          "actions": 52275,
+          "cnf_sha256": "0272e5420787cd920a8b2c1c106f3ec2057cbe92af651b43045d9e69cb3cae89",
+          "lrat_sha256": "ed2b92415c2a523afbfe0c97bba41a82991e4b816f02d9676c8c4b894ea5311d",
+          "explanations_sha256": "993a9a30d06c5507c47435f46d6c5674c5cf413cc4378a2afbf76806d65754a7"
+        },
+        {
+          "units": [
+            -3,
+            -6,
+            -9,
+            13
+          ],
+          "clauses": 4824,
+          "actions": 113097,
+          "cnf_sha256": "aef6742208352cad202c52ae656f7e6ae85999b8bf4394f40895688d96cd8c5b",
+          "lrat_sha256": "a5c1290f1d4d5e63cfdbd19cb1e7bf843b0e9c58eb6cdab58beb9a2b3cfbe0c0",
+          "explanations_sha256": "73ccb259149a3a66dffad93ac29adef15ffff8ba37dd44777d12a700efadafc0"
+        },
+        {
+          "units": [
+            3,
+            -6,
+            -9,
+            13
+          ],
+          "clauses": 4824,
+          "actions": 49621,
+          "cnf_sha256": "06dd60f00ffb7870b94888d529188c6859c1719c0c484cf1320e2fa879ecafcc",
+          "lrat_sha256": "51ebe803e357a69170ee1c0168179c6569e98efb87ee201a49b5668f4f4b191c",
+          "explanations_sha256": "f51d3c6a31f69a121b8528a0ff4d81ee1f9d9b2997167863446418e83012ffb8"
+        },
+        {
+          "units": [
+            -3,
+            6,
+            -9,
+            13
+          ],
+          "clauses": 4824,
+          "actions": 51030,
+          "cnf_sha256": "4cedbcddc22209aa753dd971ca8050a81b3e649d16420574517857afe79b5a4e",
+          "lrat_sha256": "fc192fecb10792b66c43459d0a344d9654ccb22ee6481a5e54a565959e74f7a6",
+          "explanations_sha256": "62d02edd50bf2e3a233c53dd76489477dac211cae6048d614d02bff7db284436"
+        },
+        {
+          "units": [
+            3,
+            6,
+            -9,
+            13
+          ],
+          "clauses": 4824,
+          "actions": 56803,
+          "cnf_sha256": "5dd3cf447116f33e152faa58f157b36cd72dda0ad88173dc1158ffe800628013",
+          "lrat_sha256": "a4090b41d1a0dc73ef53778a901bc20e968c267b059e3d3d9ef3d8c55b2849a7",
+          "explanations_sha256": "69afdc55f1e0aad3b906804bb9ea6563d132ad955df9787438e1b366a74c95cf"
+        },
+        {
+          "units": [
+            -3,
+            -6,
+            9,
+            13
+          ],
+          "clauses": 4824,
+          "actions": 22492,
+          "cnf_sha256": "b0b65af152552b5bf5df5a6b95c782145b0105ae773d2f7b0fc6f0839327b970",
+          "lrat_sha256": "a1ba44f25e3ec8f8ca2306143b82f168ab604b91b3bfacd775144115ce1270ac",
+          "explanations_sha256": "8c614cd36f80df0a04c75bd8f4a6bada0278ba95803d71219f9ac7814da33e27"
+        },
+        {
+          "units": [
+            3,
+            -6,
+            9,
+            13
+          ],
+          "clauses": 4824,
+          "actions": 19371,
+          "cnf_sha256": "445cf7a1265473986af920ce6b80758ea19b28050535881ee1a3027cfbaab66e",
+          "lrat_sha256": "e94dd433ab572360cc12008513864251876ff9c63a30053618ada917f432f3fd",
+          "explanations_sha256": "e5d468f953871320f6e23924e4c1ff774b0ec8a8843cf588c0f5971e2b8fe86c"
+        },
+        {
+          "units": [
+            -3,
+            6,
+            9,
+            13
+          ],
+          "clauses": 4824,
+          "actions": 35195,
+          "cnf_sha256": "253c33bf5d360e17edf9c7d644290db4e154090db2da28da4e3d84d3e6901368",
+          "lrat_sha256": "8f67d46d35b8d7a998544bfd5eea9ed6c5750e13df7165564982b74e971104b4",
+          "explanations_sha256": "1f40f58c239b5945a205e86d77b5da88076fe9823f0d1fbf15497fae81b49f50"
+        },
+        {
+          "units": [
+            3,
+            6,
+            9,
+            13
+          ],
+          "clauses": 4824,
+          "actions": 21695,
+          "cnf_sha256": "6b33c474054fd1b71c15c89d116da8caf66b6e89aa07750de8aaaaa4164bc123",
+          "lrat_sha256": "65d01bb77848d758f2ff699715ecba2ee8f16b838c12debc7cef1154d7eae01e",
+          "explanations_sha256": "263c590d0b98e5621e16107189a3bc80ef925760c31be1ca847dc80d2f2231e6"
+        }
+      ],
+      "selectors": [
+        3,
+        6,
+        9,
+        13
+      ]
+    },
+    {
+      "width": 64,
+      "cardinality": 29,
+      "witness": "2686180583480578413",
+      "refutations": [
+        {
+          "units": [
+            -3,
+            -6,
+            -9,
+            -13
+          ],
+          "clauses": 5549,
+          "actions": 666263,
+          "cnf_sha256": "f52ba44c08c8a3b54695d55d53db3f15ad11ede27ed2f9af0a7805c5a10bfb80",
+          "lrat_sha256": "05bfdff4a05d1780b64b88c381b897f888528df84eccd1c17932105b07db4cd7",
+          "explanations_sha256": "8192e81595b3d47ae3fc296e04343d49211f1bb015c293659afcfc164651cbca"
+        },
+        {
+          "units": [
+            3,
+            -6,
+            -9,
+            -13
+          ],
+          "clauses": 5549,
+          "actions": 694126,
+          "cnf_sha256": "7d806196b4ab61ea3109e03c96c0d17d3a12b89ad87994f9aaf355086364012f",
+          "lrat_sha256": "c49c92b7f30ba3f47628e803e2532641e0a271e4292aa83aeec9233e523e7239",
+          "explanations_sha256": "d7acd049c916ef11825e9d2aafca754f2db56348ee7be888070c30c6c9eada5a"
+        },
+        {
+          "units": [
+            -3,
+            6,
+            -9,
+            -13
+          ],
+          "clauses": 5549,
+          "actions": 392951,
+          "cnf_sha256": "525b77a4f117b75ee843c4d0ae9854891e5ea9ea63d5f692531195cfea038a5e",
+          "lrat_sha256": "a71d6b0d77b2eb2a95a88e4777f5e8fbb8dcad465d69b5ee554793f17594976f",
+          "explanations_sha256": "99a2eed550098477d553a1b3124d309131187072f5061036b4e89abeb08574b3"
+        },
+        {
+          "units": [
+            3,
+            6,
+            -9,
+            -13
+          ],
+          "clauses": 5549,
+          "actions": 633897,
+          "cnf_sha256": "d524dd54c8eafa72eeaad607f7e6e10e7ee7f5c1ce65f40cbe048e9f10d85b3d",
+          "lrat_sha256": "82c1ca97ab1969b186198c6a34623ae7995f056fae83e5a74ceb028c0627d17b",
+          "explanations_sha256": "7ef063ed1814416747029297d38e056388e2300e87468ae5049be09bdcee456c"
+        },
+        {
+          "units": [
+            -3,
+            -6,
+            9,
+            -13
+          ],
+          "clauses": 5549,
+          "actions": 439551,
+          "cnf_sha256": "1095233786bd7f459a94cc16b4f2958d120c33f8630386de357c29cc328ff75a",
+          "lrat_sha256": "838a951a8655c24a8d6db0931829fccfa80e0cc16e14a1c80ab08c3a8a340f7d",
+          "explanations_sha256": "ac7205ff89879f9132089254c20c5c2a1bb5e66b64b90aed5ca9476e488ab498"
+        },
+        {
+          "units": [
+            3,
+            -6,
+            9,
+            -13
+          ],
+          "clauses": 5549,
+          "actions": 776871,
+          "cnf_sha256": "cffb6c12846792378021c1b5e49fd177853bc9eb3c90317a7b2d54170f0bff5f",
+          "lrat_sha256": "680a9a411d3c9a314003cbedc01af325b100e027adbefaa53276a87aa08e8e39",
+          "explanations_sha256": "852c2b5a2c2a6d531b32c8a5dddd1f8ed226e5f6add5ef51f63d01287c2e8baa"
+        },
+        {
+          "units": [
+            -3,
+            6,
+            9,
+            -13
+          ],
+          "clauses": 5549,
+          "actions": 248438,
+          "cnf_sha256": "594657663dd464369ba8525daf9ea19aae46da9e6ead35dd44b7176ea940ee08",
+          "lrat_sha256": "c895e231730cc41d394a24f573802d5f0c214ffb57fa471b226e3dada9fc345f",
+          "explanations_sha256": "dc49b80f626e0f6cf565928454f80baaeca6a779a09da0a9e8250f4b0d818544"
+        },
+        {
+          "units": [
+            3,
+            6,
+            9,
+            -13
+          ],
+          "clauses": 5549,
+          "actions": 421971,
+          "cnf_sha256": "97458c549c1d1bf111326561bfd6bbefcf24398dcdb4e4ce093ae7a3cccea118",
+          "lrat_sha256": "fe1030a3444b771f1c39b7f4c20f773353c23af6ed61f782b9f9b49802a15d7e",
+          "explanations_sha256": "378ae110f17d79f84e556886f902e52656005a488e1cb0a658f7b21394b3c710"
+        },
+        {
+          "units": [
+            -3,
+            -6,
+            -9,
+            13
+          ],
+          "clauses": 5549,
+          "actions": 270942,
+          "cnf_sha256": "c9fcfbd74aa134d68720462417a6d77061c4e1b6d867df3e6e19954377cf959f",
+          "lrat_sha256": "9a23e5ca581e24d1ef6d4ccce5ca7ef746f8e4a5604153398ae5ad5978f810a1",
+          "explanations_sha256": "e31b22fc2864bd9e4413b661093ce8a7c9a6a3ab74b3f1fa0bed94e70fdf3ac4"
+        },
+        {
+          "units": [
+            3,
+            -6,
+            -9,
+            13
+          ],
+          "clauses": 5549,
+          "actions": 356935,
+          "cnf_sha256": "0c4e3a506a719b8d61500edfe847c6f3fedc6009e12e0ea5f179fc9a3d224bc1",
+          "lrat_sha256": "e56501d0deda22968d17105cf669ead29f59c34cb3dd0f4c7a31b337550ad047",
+          "explanations_sha256": "db1990d525cda126bf19fc31e72594a8844347e662780b4d6190d57ca24a030f"
+        },
+        {
+          "units": [
+            -3,
+            6,
+            -9,
+            13
+          ],
+          "clauses": 5549,
+          "actions": 204590,
+          "cnf_sha256": "bd620604635aa3497e11fa6710f37f1b384fc0155fadb30389574e167cb867f8",
+          "lrat_sha256": "9bfc54e30e95cb960ffe458e56fb1a0893d78dc1524bf5a0ab61853aaad3dd48",
+          "explanations_sha256": "2e4af514ef11e30022e54644892125e14654231111cb0def93275683644f207f"
+        },
+        {
+          "units": [
+            3,
+            6,
+            -9,
+            13
+          ],
+          "clauses": 5549,
+          "actions": 281567,
+          "cnf_sha256": "98f8a190debfe8e6ebe08476094c645db51fa956cdf5e1aa1e1d62d76ae94ae9",
+          "lrat_sha256": "e14d1ee700abf0b7f314598ebd26bc25e596473e75be4336c5eb1829d02bc423",
+          "explanations_sha256": "395eb7142122fae3c07fe57af501aebfe6056224ad3c1c2ccf6fb1ecf329e369"
+        },
+        {
+          "units": [
+            -3,
+            -6,
+            9,
+            13
+          ],
+          "clauses": 5549,
+          "actions": 139384,
+          "cnf_sha256": "efb35d0b358a9af7074a3527b6b6a13ddc6f57615f150bbfa276abe238a225ee",
+          "lrat_sha256": "10d5474309bbe13aa78bd6d37a8311df1fa0fbac5ba0461f8e3f94d082217c17",
+          "explanations_sha256": "0a6cabb1fd08c4b260a66d2e54fe767c1befe535f69e184d6a039075be986fd5"
+        },
+        {
+          "units": [
+            3,
+            -6,
+            9,
+            13
+          ],
+          "clauses": 5549,
+          "actions": 241114,
+          "cnf_sha256": "e7418a2fc5931ca1817990a9938f2422dc06c30b8adc0d9ddc4e8e7119da666d",
+          "lrat_sha256": "adbf9c14fbecabf798650f61e2775fb71835a66dd0bf79bbb6f7cd136f9b4314",
+          "explanations_sha256": "2f5cfa7f1c6eb3de8f7f4295958ddcb4b921e3dbbdc2dd6b8ce326815362ce3a"
+        },
+        {
+          "units": [
+            -3,
+            6,
+            9,
+            13
+          ],
+          "clauses": 5549,
+          "actions": 89570,
+          "cnf_sha256": "afe21d8240eeb110c1407aaa3046ff29b473e65182721949f2c30bb8d262937a",
+          "lrat_sha256": "7c6eb357fdad0840034091884d1c87659b64e549a85c2d689a14936d4b8f2f07",
+          "explanations_sha256": "d28b20efcd5703178d79b20e18e40fbce7b1d7bee23ab2c703d5340af64e3437"
+        },
+        {
+          "units": [
+            3,
+            6,
+            9,
+            13
+          ],
+          "clauses": 5549,
+          "actions": 185608,
+          "cnf_sha256": "ae4638f297e5f1130f518d927f3e5c9f7c3b2660195b1896583a03213bf53d09",
+          "lrat_sha256": "39f55951492e3b379219f85896b333f89a9c85c9c3cb09471b9ff6e2852dfa90",
+          "explanations_sha256": "8a42d777498aae64287981670237e614640b29d56b9bcb930000a7cf75caef17"
+        }
+      ],
+      "selectors": [
+        3,
+        6,
+        9,
+        13
+      ]
+    },
+    {
+      "width": 65,
+      "cardinality": 29,
+      "witness": "2686180583480578413",
+      "refutations": [
+        {
+          "units": [
+            -3,
+            -6,
+            -9,
+            -13
+          ],
+          "clauses": 6327,
+          "actions": 1156616,
+          "cnf_sha256": "b67f3e2eb94c9fb311b9234156a5bf0a705f7f3e463aaaa13d85492cbddbdb25",
+          "lrat_sha256": "1810d9bc8d0dffad34e6405214c7130f09434a5adfa3600c3c1aed4dfc3d820e",
+          "explanations_sha256": "f177d2c72bdf460cd1608e6dcc538286cd493edc81425e4b71d2a1a08ac3dc2c"
+        },
+        {
+          "units": [
+            3,
+            -6,
+            -9,
+            -13
+          ],
+          "clauses": 6327,
+          "actions": 1430630,
+          "cnf_sha256": "61fea42ddee7694b1d4fc9d9a5db8bd68a50fd6a15073fdef5d89deeb3e61938",
+          "lrat_sha256": "b82f7ce155df531bd0ad5b3ff43f436cc06647e268861b6d8b77ca8891dd5117",
+          "explanations_sha256": "bceb695c369c0e24c2f533cb65f9bdceec8919f8ed4da471238e10d029032111"
+        },
+        {
+          "units": [
+            -3,
+            6,
+            -9,
+            -13
+          ],
+          "clauses": 6327,
+          "actions": 988452,
+          "cnf_sha256": "6fa5a1185bf5a847461b47da258c37bea21684a84b3abe90b305cbef801d4363",
+          "lrat_sha256": "f0e65e8c2fafc147d7f754caddebe309c8e208718bfc799071021038949ed9da",
+          "explanations_sha256": "37d417d53aa16b12aab56a566c1c5088a18d17c149a36cfff412f864a2cbd74a"
+        },
+        {
+          "units": [
+            3,
+            6,
+            -9,
+            -13
+          ],
+          "clauses": 6327,
+          "actions": 1219366,
+          "cnf_sha256": "27edb88873f4ba5908cfdf3fd0386ae137d9dbb55f653801fbdb2fa45db815f7",
+          "lrat_sha256": "c1dfd2afb6b3117cd4d19ea57a94d7ea8fea2eaabc119acbf0e8ee54353e793d",
+          "explanations_sha256": "0cb8f0980850634df445ac36024a70637c20770031536faf1a2c6c32458ee708"
+        },
+        {
+          "units": [
+            -3,
+            -6,
+            9,
+            -13
+          ],
+          "clauses": 6327,
+          "actions": 1217278,
+          "cnf_sha256": "b30cb9245c47f32c8fa21c15f0fae8f23240361c851852cb891e91f7ad227e86",
+          "lrat_sha256": "9ce1f85224ee49b79305908fb977048682ba004b131477b57f9a062c2435ed41",
+          "explanations_sha256": "189b2da7fb6a51b4c563e5d8af5763e9324df7af3f6bb1cb6127bc469ea613bd"
+        },
+        {
+          "units": [
+            3,
+            -6,
+            9,
+            -13
+          ],
+          "clauses": 6327,
+          "actions": 1813797,
+          "cnf_sha256": "a3f5a61748fb64335d469eead2ea60bb06530dfb8d1aab3c108435a3210af2ef",
+          "lrat_sha256": "70d5c93b65b5fce03fbc6ab3068550f870fa9d33c4fddcc87aa398a9e1c0be9b",
+          "explanations_sha256": "d5dadc1f7df3897672f4ba040d43235885f5a216c7340583f7aa5a361af2707e"
+        },
+        {
+          "units": [
+            -3,
+            6,
+            9,
+            -13
+          ],
+          "clauses": 6327,
+          "actions": 761725,
+          "cnf_sha256": "a353c6f300fca254a9b48cd056a2ff914c10aa11746165ad5438b81a69635b2e",
+          "lrat_sha256": "e096d647ef49ed22ea78a9b44ce3c824e9ec29231d586bdc93a2de64bda1d96f",
+          "explanations_sha256": "9b8fe5a48209a508492d4f013f33beff6d5b00b9572aa5545ce5c9aea9b31bae"
+        },
+        {
+          "units": [
+            3,
+            6,
+            9,
+            -13
+          ],
+          "clauses": 6327,
+          "actions": 820597,
+          "cnf_sha256": "905e131d393909daa5a93364b2d9e5076bb3bc99a2f2b363545d32872e69d25c",
+          "lrat_sha256": "469182720fbbdfdb0d6a748a31a7aa77107fe4a0700d3edee21d5c40a60e1d96",
+          "explanations_sha256": "b9e7041973de24c6e02273da4f8da441dd233e6eef09619d40ca508bcf08f00f"
+        },
+        {
+          "units": [
+            -3,
+            -6,
+            -9,
+            13
+          ],
+          "clauses": 6327,
+          "actions": 753705,
+          "cnf_sha256": "60b0f91a32709d3fdf20cb4fe7882aae4b6de2e23c7fa7706bc28da9da253fa7",
+          "lrat_sha256": "c15614863a3dc74093daa80d6a4127b82b062a7082d3bf12e45a36f16bb196e7",
+          "explanations_sha256": "e476313edb5f85c53cbcd7e4ced669708e22404b776d6b8f3ceb73e8f5acdf8c"
+        },
+        {
+          "units": [
+            3,
+            -6,
+            -9,
+            13
+          ],
+          "clauses": 6327,
+          "actions": 845779,
+          "cnf_sha256": "838e8ee7ef0d4466a2de9c38c58ca1db2f2114b91ef34460f315ca9c25f6712c",
+          "lrat_sha256": "0c2e985a0f143b305e53749d760ddc7697c3059e09895fdbf591511196d3320d",
+          "explanations_sha256": "f83faf59c8b8fb0af1f2d3858deb6e6bf35e4d9efb4a33c5dcc896abce78ab76"
+        },
+        {
+          "units": [
+            -3,
+            6,
+            -9,
+            13
+          ],
+          "clauses": 6327,
+          "actions": 695521,
+          "cnf_sha256": "58f8e5144b645e7a9b7197b8ca11802765e79d7e9c0cb05d1279cc972ed5db9f",
+          "lrat_sha256": "2683cfd2d370cd2d1b64a8ccd7d1146f8b722cd32a3528dbf8ff9726ad769e0e",
+          "explanations_sha256": "a8b5b481a30a3b780eb9f92db14a6f492962bbe3b29405188972ae0a22863ca8"
+        },
+        {
+          "units": [
+            3,
+            6,
+            -9,
+            13
+          ],
+          "clauses": 6327,
+          "actions": 633617,
+          "cnf_sha256": "3fb1ce30d32021af66be67f5d226abc311073d8d98e0d98a8982f48b38c721e4",
+          "lrat_sha256": "f6141e3ae79ec3d395126edcdd5403447619ba517b01c6bdfa74ca6ed972c94a",
+          "explanations_sha256": "a6e33d71545d9750f6f6b57a81be9f1bba06240708165b5dacf913f1b655aa3f"
+        },
+        {
+          "units": [
+            -3,
+            -6,
+            9,
+            13
+          ],
+          "clauses": 6327,
+          "actions": 287490,
+          "cnf_sha256": "716dddc6dc42116e3925812c9268e2f11b6b1fb940c253f81e1239f55f42d053",
+          "lrat_sha256": "9b692b041c39b4d584fda28e730eab09f9c71508dd3b960b46d93f82c1aa6241",
+          "explanations_sha256": "141ca0c1d80ed17eabbb41875e98f2b049d1735a777dd3fec95551f599decc8d"
+        },
+        {
+          "units": [
+            3,
+            -6,
+            9,
+            13
+          ],
+          "clauses": 6327,
+          "actions": 672775,
+          "cnf_sha256": "09a58ee864b829c35503d8f2aa78327ebd6246f16b0d6a16b61d72108153c418",
+          "lrat_sha256": "8161ba85e0e919fa53c23b4ab5f471e61be1ebd4186133730d3aec53dece674c",
+          "explanations_sha256": "1b65850213f4a8a12f1ad0e6975958adf853a1a966b42f038e81fa69c18579f3"
+        },
+        {
+          "units": [
+            -3,
+            6,
+            9,
+            13
+          ],
+          "clauses": 6327,
+          "actions": 397657,
+          "cnf_sha256": "1e89a166004b731c4e00aaa5c43c55e5f76599afca513d51b8cf6962a0ad8c0e",
+          "lrat_sha256": "05bfe370e14b0d7297c1fc5a787a9062cbdb4a0395d995d97da91013033c95b7",
+          "explanations_sha256": "b2d4618c5cf48c588b145278924e229156b5ebd1160e4aa95d8de57ae6745f94"
+        },
+        {
+          "units": [
+            3,
+            6,
+            9,
+            13
+          ],
+          "clauses": 6327,
+          "actions": 414668,
+          "cnf_sha256": "dad97b7bc9afea587bb42aca3c0c50651bc4ad25fc9d2e9c27408cff1833ec17",
+          "lrat_sha256": "5092d230396c663e142423ae65527bf028b9dec57ecbc363e36ef944864a27ea",
+          "explanations_sha256": "1ffb41b22bc6961da6f539ed9342b0da8d3855e46b4fff4aa7d81480db423601"
+        }
+      ],
+      "selectors": [
+        3,
+        6,
+        9,
+        13
+      ]
+    }
+  ]
+}

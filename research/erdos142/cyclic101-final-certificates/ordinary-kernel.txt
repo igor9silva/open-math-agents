@@ -1,0 +1,57 @@
+'Erdos142SixPatterns.six_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SeisPalavrasAfins101
+
+'Erdos142CompleteWindows.thirty_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142CompleteWindows.member_needs_76' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142CompleteWindows.upper_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PerfilFinalDasJanelas101
+
+'Erdos142SaturatedWindows.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142SaturatedWindows.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TresJanelasSaturadas101
+
+'Erdos142NarrowThirty101.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142NarrowThirty101.twice101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142NarrowThirty101.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TrintaEmSessentaESeis101
+
+'Erdos142PositiveSlices.class_of_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142PositiveSlices.class_of_placement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142PositiveSlices.excluded_from_every_placement' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FechoDasFatiasAfins101
+
+'Erdos142Root2845283.in_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CasoQuartico2845283
+
+'Erdos142SixPatterns.eight_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142SixPatterns.six_if_one_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OitoPalavrasAfins101
+
+'Erdos142WindowClauses.formula_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142WindowClauses.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142WindowClauses.bound_of_lrat' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CapacidadePorCNFDeJanela
+
+'Erdos142WindowClauses.base_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142WindowClauses.progression_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142WindowClauses.excluded_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ContagensDeJanelaParaCNF
+
+'Erdos142DifferenceClauses.cycle_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CiclosDeDiferencasCNF
+
+'Erdos142ExactWindowDistances.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142ExactWindowDistances.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142ExactWindowDistances.exact_edits' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DistanciasExatasDasJanelas101
+
+'Erdos142OverlapCounter.read_pack' depends on axioms: [propext, Quot.sound]
+'Erdos142OverlapCounter.within' depends on axioms: [propext, Quot.sound]
+replaying ContadorBinarioDeIntersecoes
+
+'Erdos142CompleteWindowWitnesses.witnesses99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142CompleteWindowWitnesses.witnesses101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142CompleteWindowWitnesses.interval99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142CompleteWindowWitnesses.interval101' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TestemunhasDosDoisPerfis
+

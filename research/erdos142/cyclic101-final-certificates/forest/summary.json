@@ -1,0 +1,15 @@
+{
+  "partitions": 1021,
+  "source_sha256": "a05e260be9623986aac0c2b82e5d3966e7b794723d1bdce2674cb5f25c29288c",
+  "canonical_bitmap_sha256": "3f65a9e8eda76754def9c3323ddacda60ebd4a421e229467abe8426a4555df5e",
+  "weight_nine_roots": 46185,
+  "positive_words": 564,
+  "affine_images": 161600,
+  "largest_tree_leaves": 168906,
+  "words": 143926,
+  "leaves": 2440289081,
+  "square": 707173826,
+  "whole": 1733114387,
+  "recognized": 868,
+  "bytes": 278195689828
+}

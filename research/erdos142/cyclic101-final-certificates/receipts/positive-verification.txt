@@ -1,0 +1,11 @@
+positive-trees.bin: checked 100 roots, 2296013 leaves, 141 explicit models
+positive-trees.bin: checked 200 roots, 4630508 leaves, 321 explicit models
+positive-trees.bin: checked 300 roots, 7059511 leaves, 463 explicit models
+positive-trees.bin: checked 400 roots, 9975264 leaves, 615 explicit models
+positive-trees.bin: checked 500 roots, 11981948 leaves, 755 explicit models
+positive-trees.bin: accepted 564 roots, 13069759 leaves, 868 explicit models in 3089109 ms
+All 564 required quartic words covered. The affine recognition theorem applies to each of their eligible placements.
+
+The incomplete root file was rejected.
+root-2845283.bin: accepted 1 roots, 19705 leaves, 10 explicit models in 3955 ms
+uncaught exception: missing a required positive starting word

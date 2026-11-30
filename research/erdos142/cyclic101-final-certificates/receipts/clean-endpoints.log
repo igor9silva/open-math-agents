@@ -1,0 +1,144 @@
+'Erdos142Centres.many_six_pair_centres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Centres.common_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Centres.six_opposite_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Centros101
+Verified 1/31 Centros101
+'Erdos142Centres31.five_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Centres31.sparse_or_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Centros31
+Verified 2/31 Centros31
+replaying CertificadoQuintas
+Verified 3/31 CertificadoQuintas
+'Erdos142DifferenceClauses.cycle_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CiclosDeDiferencasCNF
+Verified 4/31 CiclosDeDiferencasCNF
+'Erdos142Periodic.copies_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Periodic.insufficient_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Periodic.excessive_copies' depends on axioms: [propext, Quot.sound]
+'Erdos142Periodic.exact_test_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Periodic.four_term_two_copy_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Periodic.separated_bands_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Periodic.sharp_with_distinct_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Periodic.test_iff_all_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CopiasPeriodicas
+Verified 5/31 CopiasPeriodicas
+replaying CertificadoReflexao
+Verified 6/31 CertificadoReflexao
+'Erdos142Prime.prime_test_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Prime.exact_at_or_above_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Prime.exact_one_below_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Prime.interval_run_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Prime.prime_distinct_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Prime.exact_below_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PrimosPeriodicos
+Verified 7/31 PrimosPeriodicos
+'Erdos142Reduction.attained_31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Reduction.exact_if_normalized_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Reduction.normalized_six_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Reduction.upper_of_normalized_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Reducao101
+Verified 8/31 Reducao101
+'Erdos142Transfer.lift_free_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Transfer.product_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Transfer.extremal_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Transferencia
+Verified 9/31 Transferencia
+replaying Momentos101
+Verified 10/31 Momentos101
+'Erdos142Fifths.affine_upper_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Fifths.reflection_of_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Fifths.order_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Fifths.upper_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Fifths.attained_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Fifths.exact_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Quintas101
+Verified 11/31 Quintas101
+'Erdos142CyclicWords.cyclic_of_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142CyclicWords.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RotacoesCiclicas
+Verified 12/31 RotacoesCiclicas
+'Erdos142Classes.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Classes.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Classes.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Representantes101
+Verified 13/31 Representantes101
+'Erdos142CutCertificate.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142CutCertificate.good_of_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CertificaCortesDePeriodo
+Verified 14/31 CertificaCortesDePeriodo
+'Erdos142RadixOrdering.best_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142RadixOrdering.best_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrdemDosBlocosCiclicos
+Verified 15/31 OrdemDosBlocosCiclicos
+'Erdos142Classification.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Classification.classification_of_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Normaliza31
+Verified 16/31 Normaliza31
+'Erdos142SharedDigits.two_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142SharedDigits.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142SharedDigits.two_types_101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142SharedDigits.one_type_99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142SharedDigits.interval_99' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QuatroCortesDeDuploPeriodo
+Verified 17/31 QuatroCortesDeDuploPeriodo
+'Erdos142ClassTransfer.transfer_76' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TransferenciaClasses
+Verified 18/31 TransferenciaClasses
+'Erdos142ExactCyclicTest.exact_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TesteExatoDePassosCiclicos
+Verified 19/31 TesteExatoDePassosCiclicos
+'Erdos142CutPages.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142CutPages.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LivroDosPeriodosMenores101
+Verified 20/31 LivroDosPeriodosMenores101
+'Erdos142SharedRepairs.unique_addition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142SharedRepairs.six_losses_attain_thirty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142SharedRepairs.interval29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142SharedRepairs.interval30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142SharedRepairs.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142SharedRepairs.order_for_every_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying UmaAdicaoEmNoventaENove
+Verified 21/31 UmaAdicaoEmNoventaENove
+'Erdos142TranslatedCuts.all_translates' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TransladaOsCortesDePeriodo
+Verified 22/31 TransladaOsCortesDePeriodo
+'Erdos142NarrowThirty101.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142NarrowThirty101.twice101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142NarrowThirty101.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TrintaEmSessentaESeis101
+Verified 23/31 TrintaEmSessentaESeis101
+'Erdos142CyclicWindowCapacity.strict_increase_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142CyclicWindowCapacity.grows_by_at_most_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142CyclicWindowCapacity.prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PrefixosDasJanelasCiclicas
+Verified 24/31 PrefixosDasJanelasCiclicas
+'Erdos142WindowClauses.base_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142WindowClauses.progression_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142WindowClauses.excluded_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ContagensDeJanelaParaCNF
+Verified 25/31 ContagensDeJanelaParaCNF
+'Erdos142WindowClauses.formula_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142WindowClauses.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142WindowClauses.bound_of_lrat' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CapacidadePorCNFDeJanela
+Verified 26/31 CapacidadePorCNFDeJanela
+'Erdos142Mirror.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ConferenciaReflexao
+Verified 27/31 ConferenciaReflexao
+'Erdos142Mirror.family_10100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Mirror.no_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Mirror.trivial_affine_stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Reflexao101
+Verified 28/31 Reflexao101
+'Erdos142ClassOrbits.family_161600' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Orbitas101
+Verified 29/31 Orbitas101
+'Erdos142Widths.sharp_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Larguras101
+Verified 30/31 Larguras101
+'Erdos142SaturatedWindows.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142SaturatedWindows.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TresJanelasSaturadas101
+Verified 31/31 TresJanelasSaturadas101
+Verified modulus 99, width 4, target 4, 7 explained clauses, 3 LRAT actions, 0 split assumptions and 0 excluded sets.
+Compiled and independently replayed all 31 modules.

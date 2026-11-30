@@ -1,0 +1,41 @@
+[
+  {
+    "part": 13,
+    "divisor": 1021,
+    "words": 185,
+    "leaves": 3244027,
+    "square": 948859,
+    "whole": 2295168,
+    "recognized": 0,
+    "max_per_word": 83263,
+    "bytes": 369822593,
+    "certificate_sha256": "9085722b9436178a54d86d97bdc86488d7d406172a224388962599f0f44cd3bb",
+    "source_sha256": "a05e260be9623986aac0c2b82e5d3966e7b794723d1bdce2674cb5f25c29288c"
+  },
+  {
+    "part": 722,
+    "divisor": 1021,
+    "words": 114,
+    "leaves": 2321074,
+    "square": 675007,
+    "whole": 1646067,
+    "recognized": 0,
+    "max_per_word": 127820,
+    "bytes": 264604602,
+    "certificate_sha256": "7e355ca3f1ae3df0720f409fbf2f56e4c0190130122de33f875f349103694336",
+    "source_sha256": "a05e260be9623986aac0c2b82e5d3966e7b794723d1bdce2674cb5f25c29288c"
+  },
+  {
+    "part": 723,
+    "divisor": 1021,
+    "words": 118,
+    "leaves": 1984596,
+    "square": 565498,
+    "whole": 1419098,
+    "recognized": 0,
+    "max_per_word": 88651,
+    "bytes": 226246186,
+    "certificate_sha256": "e4bb342f540346e54a0f67608a111c51bcc86ef469ca8ffa22bd2fde2f402560",
+    "source_sha256": "a05e260be9623986aac0c2b82e5d3966e7b794723d1bdce2674cb5f25c29288c"
+  }
+]

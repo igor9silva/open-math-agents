@@ -1,0 +1,26 @@
+[
+  {
+    "width": 58,
+    "cardinality": 28,
+    "witness_masks": [
+      "248057669542348567",
+      "262195164554168891"
+    ],
+    "cnf_sha256": "0fa2c791d48991c59e6484e0962a8365433ae201769df24f5fc018c147be06c5",
+    "explanations_sha256": "aafea235c556194205eef7c2a4196d980335b44126b3ca3bc2195e8f0693ebda",
+    "lrat_sha256": "36ef1385d05a825e6b6e2b9ffe090ce221eab260b69c92d00859df21e7b8803d",
+    "result": "Verified modulus 99, width 58, target 28, 4561 explained clauses, 1456124 LRAT actions, 0 split assumptions and 2 excluded sets."
+  },
+  {
+    "width": 62,
+    "cardinality": 29,
+    "witness_masks": [
+      "2686180583480578413",
+      "3288372952323012777"
+    ],
+    "cnf_sha256": "245e4a84564ec19de3d7d3ae9dbe564f4beb065ce05d5b180794c6087421f663",
+    "explanations_sha256": "df2af8d49c8719be77f019f1327d77782276c5d71cbf0da3fbf8077ebf42c03e",
+    "lrat_sha256": "a41d6e85f54eea41fe34ab8567ca68b7ee016885412c43b9aa4820689c2c4b3b",
+    "result": "Verified modulus 99, width 62, target 29, 5842 explained clauses, 4771560 LRAT actions, 0 split assumptions and 2 excluded sets."
+  }
+]
