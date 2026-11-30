@@ -24,6 +24,32 @@ For example, {0,1,2,4,5,14,16,17,20,22,30,47,52,54,62,68,70,71,76,77,79,80,81,84
 
 ## How the upper bounds are checked
 
+### Extremal extensions of the fourth powers
+
+Fix the 25 nonzero fourth powers H. Among all admissible sets containing at least 15 points of H, the **maximum total size is 30**. There are **exactly 25 maximizers**, all dilates of
+
+    {1,3,16,20,24,25,27,34,36,37,55,59,60,61,64,65,66,68,71,75,78,79,84,88,89,92,95,97,99,100}
+
+by elements of H. Only one of the six local 15-point cores supports size 30. The other five each have maximum extension size 29. The Lean proof checks a proper coloring on every ordinary leaf of six branching certificates. A separate tree for the exceptional core isolates the unique 30-point extension in those coordinates. The 25 rotations are distinct and exhaustive. Consequently a four-progression-free set of size at least 31 meets each affine image of H in at most 14 points. [Exact capacities and uniform bound](lean/QuinzeQuartasPotencias.lean) · [Exceptional extension](lean/UnicaExtensaoDeTrinta.lean) · [Classification for fixed H](lean/TodasAsTrintaComQuinze.lean)
+
+Allow the distinguished template to vary over all affine images of H. Then **exactly 10,100 labelled admissible sets** have size at least 30 and meet one such template in at least 15 points. They form a single affine orbit. For each member the template with overlap at least 15 is unique, and every other affine fourth-power template has overlap at most 12. The proof uses the nonzero centered moments of orders two and three to distinguish the 10,100 affine images, and checks 101 translations in each of four slope classes for the overlap assertion. [Full affine classification and count](lean/TodasAsCopiasAfins.lean) · [Unique distinguished template](lean/ClassificacaoAfimDosTrinta.lean)
+
+Here is also the **exhaustive computation** for the preceding two thresholds. A core is a locally admissible subset of H, of exactly the indicated size, up to multiplication by H. Its capacity is the largest admissible superset anywhere in the field. Extra points of H are allowed.
+
+| Points in a core | Cores of capacity 29 | Cores of capacity 30 | Cores of capacity 31 |
+| ---: | ---: | ---: | ---: |
+| 13 | 861 | 1,944 | 13 |
+| 14 | 126 | 106 | 0 |
+| 15 | 5 | 1 | 0 |
+
+Thus the sharp maximum overlap of a 31-point admissible set with an affine copy of H is **13**. Lean checks an example attaining 13. The exclusion at 14 in this sharper statement uses exhaustive computation. The 13 normalized cores in the first row give 14 full 31-point extensions. One core, word 3758931, admits two. Each root has 25 distinct rotations because 13 is coprime to 25. This gives 350 labelled 31-sets with 13 points in the specified H. A separate check through all affine copies of the sixteen known 31-point representatives reproduced those fourteen normalized sets exactly. Nine of the sixteen full affine classes attain overlap 13. [Explicit Lean example](lean/ExemploDoQuartoTreze.lean) · [Numerical data and representative masks](quarter_profile.json) · [Direct search and affine cross-check](verify_quarters.py)
+
+To reproduce the three rows, run the command below. Passing `--atlas-only` checks the overlap spectrum of the sixteen representatives. The table of starting words for the global search has a separate kernel proof of completeness at thresholds 10 and 12. It checks the full space of 25-bit assignments in 128 pages. [Catalogue inclusion theorems](lean/TodasAsPalavrasMinimas.lean)
+
+    python3 verify_quarters.py 15 14 13
+
+### Extensions of the squares
+
 For a fixed q, choose any q-point subset S of A∩Q. Split Q as H and −H. Exchanging the two halves ensures that at least half of S is in H. Multiplication by 16 rotates its 25 coordinates. Enumerating all locally admissible masks and choosing a minimum among their rotations covers every possibility for S∩H. For even q, both choices of the larger side can represent balanced seeds. The direct enumeration performs the extra orbit comparison before counting classes.
 
 The direct program generates the 5,050 progressions from field arithmetic, then intersects their constraints with the two halves of Q. It enumerates the second half by an increasing subset search. For each completed seed, a progression with three points already in the seed excludes its fourth point. A second exact subset search on the remaining sites finds the largest extension, including possible extra points in Q. A final search collects every extremal extension up to the square multipliers. [Direct enumeration](audit_half.cpp)

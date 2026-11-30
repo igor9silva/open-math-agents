@@ -6,6 +6,7 @@
 #include <array>
 #include <cstdint>
 #include <cstdlib>
+#include <fstream>
 #include <iostream>
 #include <set>
 #include <vector>
@@ -229,6 +230,46 @@ struct Audit {
     }
 };
 int main(int argc,char** argv) {
+    if (argc==5 && std::string(argv[1])=="--quarter-optima") {
+        int q=std::stoi(argv[2]), wanted=std::stoi(argv[4]);
+        if(q<1 || q>25 || wanted<q || wanted>101)return 2;
+        std::ifstream input(argv[3]);
+        if(!input)return 2;
+        FiniteField field;
+        int size_; Word w;
+        while(input>>size_>>w) {
+            if(size_!=q)continue;
+            if(size(w)!=q || w>full25)return 2;
+            Wide seed=field.expand(w,0);
+            Extension extension(field,seed);
+            std::vector<Wide> found;
+            extension.collect(0,extension.possible,wanted-q,found);
+            for(Wide extra:found) {
+                std::cout<<w<<" extension";
+                for(int x=0;x<prime;++x)if((seed|extra)&element(x))std::cout<<" "<<x;
+                std::cout<<"\n";
+            }
+        }
+        return input.eof()?0:2;
+    }
+    if (argc==4 && std::string(argv[1])=="--quarter") {
+        const int q=std::stoi(argv[2]);
+        if(q<1 || q>25)return 2;
+        std::ifstream input(argv[3]);
+        if(!input)return 2;
+        const FiniteField field;
+        int size_; Word w; unsigned long long roots=0;
+        while(input>>size_>>w) {
+            if(size_!=q)continue;
+            Wide seed=field.expand(w,0);
+            Extension ext(field,seed);
+            ext.maximize(0,ext.possible);
+            std::cout<<w<<" capacity "<<q+size(ext.optimum)<<" witness";
+            for(int x=0;x<prime;++x)if((seed|ext.optimum)&element(x))std::cout<<" "<<x;
+            std::cout<<"\n";++roots;
+        }
+        return roots&&input.eof()?0:2;
+    }
     if (argc!=2 && argc!=3) return 2;
     if (std::string(argv[1])=="--quarter15") {
         const FiniteField field;
