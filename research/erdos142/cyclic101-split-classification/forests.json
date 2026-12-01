@@ -1,0 +1,31 @@
+{
+  "15": {
+    "sha256": "fc7715fce2fe2623a9062f613c47959d54eb89426ef5422363177281417edc3f",
+    "stats": {
+      "negative_leaves": 487524,
+      "positive_leaves": 1,
+      "roots": 77
+    }
+  },
+  "19": {
+    "sha256": "c50f565a786c71091da2cac9dbc107c2a1114547ab50bc10a6497ab921f4d834",
+    "stats": {
+      "negative_leaves": 477131,
+      "roots": 93
+    }
+  },
+  "20": {
+    "sha256": "03a7603ed4c870b2ea996dc001a9051503b67fcc8232100e330e7fefc4d7f94f",
+    "stats": {
+      "negative_leaves": 634238,
+      "roots": 114
+    }
+  },
+  "21": {
+    "sha256": "614cfb926c0206d75c90eb7631db709b70ce52fd05f35dd7b01c30a9842e98a9",
+    "stats": {
+      "negative_leaves": 373511,
+      "roots": 97
+    }
+  }
+}

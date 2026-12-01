@@ -1,0 +1,15 @@
+Lean 4.33.1. Independent source reconstruction and kernel replay checked on 1 December 2026.
+
+roots 16 leaves 23177 square 3568 global 19609 maximum per root 4038
+roots 77 leaves 487525 square 86373 global 401151 maximum per root 21497
+exception markers 1
+roots 93 leaves 477131 square 95659 global 381472 maximum per root 20947
+roots 114 leaves 634238 square 127503 global 506735 maximum per root 83531
+roots 97 leaves 373511 square 62884 global 310627 maximum per root 20469
+Matched four regenerated forests and 716 source digests.
+
+Every one of 716 source hashes matches the separate reconstruction. All 208 base modules and 508 further modules have successful ordinary kernel replay logs.
+
+'Erdos142FourPages.four_pages_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142FourPages.remaining_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixteenRemaining101
