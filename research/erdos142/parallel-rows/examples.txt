@@ -1,0 +1,9 @@
+26862 direct placement tests at lengths 3 to 24.
+190806 unequal-row threshold tests at lengths 3 to 13.
+m, lengths, least period, primitive shapes, failures at the period
+1 (3, 3) 4 4 8
+2 (4, 5) 24 46 168
+3 (6, 7) 120 442 2660
+4 (8, 9) 1680 3832 79176
+5 (10, 11) 5040 31714 711872
+6 (12, 13) 55440 257992 17075344

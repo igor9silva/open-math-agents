@@ -1,0 +1,19 @@
+Lean 4.33.1. Fresh ordinary kernel replay, 1 December 2026.
+
+5 modules. SHA-256 of every source follows.
+TwoRowsNormalized	19a40b23816d52416ca471608ef37271d7c8f1c4b58c7eca4927f6bd315001c2
+TwoRowsScaling	89836ee57a33befffd8846daabaf183348bfe1a9af316475b5b2c9903f108fde
+TwoRowsAllLengths	0f2bb9fcbe4fc0a5f19e9c56c93c46fac27767e445a908f72fe6a64a4033663c
+UnequalRows	2756ca3a8f21e3e5628419937cf7e5c08a4013e72ac282b21b463e4ba061e1e9
+UnequalClassification	e5726ed98bc02cab13c2323abb7d0a493b6323778f7c386818e232625445c39a
+
+Axiom reports
+ParallelRows.unit_iff [propext, Classical.choice, Quot.sound]
+ParallelRows.odd_iff [propext, Classical.choice, Quot.sound]
+ParallelRows.scale_run [propext, Quot.sound]
+ParallelRows.divides_twice [propext, Classical.choice, Quot.sound]
+ParallelRows.run_iff [propext, Classical.choice, Quot.sound]
+ParallelRows.even_odd_coincidence [propext, Classical.choice, Quot.sound]
+ParallelRows.integral_threshold [propext, Classical.choice, Quot.sound]
+ParallelRows.half_threshold [propext, Classical.choice, Quot.sound]
+ParallelRows.long_iff [propext, Classical.choice, Quot.sound]

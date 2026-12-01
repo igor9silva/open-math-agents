@@ -1,0 +1,133 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=22mm,bottom=22mm,left=27mm,right=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor}
+\usepackage[labelsep=period]{caption}
+\usepackage{hyperref}
+\definecolor{inkblue}{RGB}{22,63,82}
+\hypersetup{colorlinks=true,linkcolor=inkblue,citecolor=inkblue,urlcolor=inkblue,
+ pdftitle={Arithmetic progressions in the union of two parallel rows},pdfauthor={Igor Silva}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Arithmetic progressions in the union\\[2pt] of two parallel rows\par}
+\vspace{7pt}{\large Igor Silva\par}\vspace{2pt}
+{\small Working manuscript, 1 December 2026\par}
+\end{center}
+\begin{abstract}
+Two finite arithmetic progressions have the same positive step but may have different lengths and starting points. We give an exact formula for the longest progression in their union. A progression longer than either input row can occur only when their starting displacement, in units of the row step, is an integer or a half-integer. For two rows of length $k-1$, the complete list of shifts forcing a $k$-term progression depends only on $\lfloor k/2\rfloor$. We apply the list to count the finite sets of allowed steps that have a common forbidden shift and determine the least period of the counting increments. Lean verifies the two-row criterion at all lengths.
+\end{abstract}
+
+\section{Two rows of unequal lengths}
+Let $u,v,s,d$ be positive integers. Consider the set
+\[
+ P=\{0,s,\ldots,(u-1)s\}\ \cup\ \{d,d+s,\ldots,d+(v-1)s\}.
+\]
+A progression always has distinct terms and positive step. We ask when the union contains a progression longer than either row. The individual rows give all smaller lengths up to $\max(u,v)$. Even and odd rows also arise in the description of finite sets maximizing the number of copies of a pattern \cite{abrego}. Chu studied the sumsets and difference sets of unions with this same two-row form \cite{chu}.
+
+\begin{theorem}\label{threshold}
+Suppose $k\ge3$ and $u,v<k$. The union $P$ contains a $k$-term progression exactly in the following cases.
+\begin{enumerate}
+\item $d/s=h$ is an integer and one of two conditions holds. Either $h\le u$ and $k\le h+v$, or $k$ is even and $u=v=k-1$, $h=k$.
+\item $2d/s=j$ is an odd integer and $j+k\le2u+1$, $k\le2v+1$.
+\end{enumerate}
+\end{theorem}
+\begin{figure}[h!]
+\centering\includegraphics[width=.98\linewidth]{two-rows.pdf}
+\caption{Steps $s=2$ and displacement $d=5$. The two colors distinguish the rows. Each bracket marks a longest progression, with consecutive integer terms.}
+\end{figure}
+
+\newpage
+\section{Proof of the threshold}
+Dilation of every position by a positive integer preserves the existence of a $k$-term progression in both directions. For the reverse implication the first two occupied sites of a progression are multiples of the dilation factor, so its starting point and step are also multiples of it.
+
+Reduce a putative progression modulo $s$. If $s$ does not divide $d$, the rows occupy two different residues. A progression longer than both rows must visit both. Its step has nonzero residue, so consecutive sites have different residues and the first three must alternate. The difference between the two residues is congruent to both the step and its negative. Hence $s\mid 2d$. If $s\mid d$, scale down to row step one and displacement $h=d/s$. Otherwise double all sites and scale down by $s$. The new row step is two and the displacement $j=2d/s$ is odd.
+
+\paragraph{Unit row step.} The intervals are $[0,u-1]$ and $[h,h+v-1]$. If $h\le u$ they join, giving a $k$-term progression exactly when $h+v\ge k$. Now suppose $h>u$. Any progression longer than both rows must cross the gap, so its integer step $t$ is at least two. Each interval contains consecutive members of the progression. If $k=2m+1$, one interval contains at least $m+1$ terms. Its span is at least $2m$, but each interval has diameter at most $k-2=2m-1$.
+
+If $k=2m$, each interval has diameter at most $2m-2$, so both must contain exactly $m$ terms. Each has to attain the full span $2m-2$ with step two. Both rows therefore have length $k-1$, the progression starts at zero, and its $(m+1)$st site starts the second interval at $2m=k$. Conversely, in this configuration the even integers from $0$ to $2k-2$ form a $k$-term progression.
+
+\paragraph{Row step two and odd displacement.} The rows have opposite parity. A progression visiting both has odd step $t$. Its first site and the site $e=2\lfloor(k-1)/2\rfloor$ steps later belong to the same row. Since $e\ge k-2>0$, their separation gives $et\le2(k-2)$ and hence $t=1$. The first two terms include an odd site at least $j$. The last two include both an even site at most $2u-2$ and an odd site at most $j+2v-2$. If the progression starts at $x$, these observations give
+\[
+ j-1\le x,\qquad x+k-2\le2u-2,\qquad x+k-2\le j+2v-2 .
+\]
+They imply both inequalities in Theorem~\ref{threshold}. Conversely begin at the even site $j-1$ and take $k$ consecutive integers. The largest even and odd sites used fit their respective rows by the same two inequalities and parity. This completes the proof.
+
+\newpage
+\section{The maximum length and the paired lengths}
+\begin{corollary}\label{longest}
+Put $M=\max(2,u,v)$ and $\rho=d/s$. The longest progression in $P$ has length
+\[
+\begin{cases}
+ \max(M,h+v), &\rho=h\in\mathbb Z,\ h\le u,\\
+ u+1, &\rho=u+1,\ u=v\;\mathrm{odd},\\
+ \max\!\big(M,\min(2u+1-j,\,2v+1)\big), &2\rho=j\;\mathrm{odd},\\
+ M, &\mathrm{otherwise}.
+\end{cases}
+\]
+\end{corollary}
+\begin{proof}
+The sites $0,d$ and the two given rows yield the baseline $M$. For lengths above $M$, take the largest integer satisfying the applicable part of Theorem~\ref{threshold}.
+\end{proof}
+
+\begin{corollary}\label{parity}
+For two rows of length $k-1$, $k\ge3$, put $m=\lfloor k/2\rfloor$. Their union contains a $k$-term progression precisely when
+\[
+ \frac ds\ \in\ \{1,2,\ldots,2m\}\ \cup\
+                  \left\{\tfrac12,\tfrac32,\ldots,\tfrac{2m-1}2\right\}.
+\]
+In particular, for every $m\ge2$ the forbidden displacements at lengths $2m$ and $2m+1$ coincide.
+\end{corollary}
+\begin{proof}
+At unit row step the joined intervals allow $h=1,\ldots,k-1$. The exceptional gap adds $h=k$ just when $k$ is even. At doubled row step the first inequality becomes $j\le k-1$ and the second always holds. The largest allowed odd $j$ is $2m-1$ in both parities.
+\end{proof}
+At $k=4$ the six ratios are exactly the local obstructions in the Left to Solve reduction of Erd\H{o}s problem 142 \cite{reduction,covers}. At $k=6$ and $7$ the ratios are the integers from one to six together with $1/2,3/2,5/2$. For the example in Figure~1, a fifth site in each row is enough to create a six-term progression.
+
+\section{Counting sets of steps}
+For a fixed $k$, call a finite nonempty set $S$ of positive steps \emph{insufficient} if some positive integer $d$ forces a $k$-term progression for every $s\in S$, using rows of length $k-1$. Let $F_k(H)$ count the insufficient $S\subseteq\{1,\ldots,H\}$. Define
+\[
+ T=\{1,\ldots,2m\}\cup\{2j:1\le j\le2m\},\qquad
+ L=\operatorname{lcm}(T)=2\operatorname{lcm}(1,\ldots,2m).
+\]
+A menu $S$ is insufficient precisely when the sets $sT$, $s\in S$, have a common positive integer $y$. Indeed $y=2d$ works for every forbidden $d$ by Corollary~\ref{parity}. For an even common mark take $d=y/2$. For an odd common mark all $y/s$ are odd and at most $2m-1$; the integral branch of the corollary then gives $d=y$.
+
+\newpage
+Write $U=\{L/t:t\in T\}$. For a nonempty finite set $P$ divide all elements by their gcd to obtain $\widehat P$. Let $\mathcal C$ be the set of distinct $\widehat P$ obtained from the nonempty subsets of $U$.
+\begin{theorem}\label{period}
+For each nonnegative integer $H$ one has
+\[
+ F_k(H)=\sum_{P\in\mathcal C}\left\lfloor\frac{H}{\max P}\right\rfloor .
+\]
+The increment $F_k(H)-F_k(H-1)$ for $H\ge1$ has least positive period $L$. In particular $F_k(H+L)=F_k(H)+F_k(L)$ for all $H$.
+\end{theorem}
+\begin{proof}
+If $y$ is a common mark, the set $S$ is a rational dilation of a subset of $U$, since each $s$ equals $y/t$ for some $t\in T$. Conversely $L$ is a common mark of $U$. A common mark survives dividing all steps by their gcd, since it is a multiple of each step, and multiplying the steps by an integer multiplies the mark. Thus the insufficient sets are exactly the positive integer dilations of the shapes in $\mathcal C$. Their gcd recovers the dilation, so distinct shapes give disjoint families. Counting dilations proves the formula.
+
+Every shape maximum divides $L$. The increment counts precisely the shapes whose maximum divides $H$. Its maximum value $|\mathcal C|$ occurs only at multiples of $L$, because $U$ itself has maximum $L$ and gcd one. The latter follows from $\operatorname{lcm}(T)=L$ (a common divisor of all $L/t$ divides $L$ and leaves a common multiple of $T$ upon division). Thus $L$ is a period and every positive period is a multiple of $L$.
+\end{proof}
+\begin{center}\small
+\begin{tabular}{rrrr}
+\toprule Target length $k$ & Least period $L$ & Primitive shapes & $F_k(L)$\\
+\midrule
+3 &4&4&8\\
+4, 5 &24&46&168\\
+6, 7 &120&442&2,660\\
+8, 9 &1,680&3,832&79,176\\
+10, 11 &5,040&31,714&711,872\\
+12, 13 &55,440&257,992&17,075,344\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Verification and attribution.} The ordinary Lean kernel checks Theorem~\ref{threshold} and Corollary~\ref{parity} for all parameters. Corollary~\ref{longest} and Theorem~\ref{period} have the deductions above. Python independently checks 26,862 equal-row and 190,806 unequal-row instances by searching all starts and steps. It generates the table and independently counts insufficient menus by their common marks for the first four rows through $\min(2L,240)$. The $k=4$ obstruction grew from RGerhardt-Pressmind's reduction and rgoldman73-dev's sufficiency proof. OpenAI Codex assisted with the mathematical search, formalization and writing. The asymptotic Erd\H{o}s problem remains open \cite{erdos}.
+
+\small
+\begin{thebibliography}{5}
+\bibitem{abrego} B. M. \'Abrego, S. Fern\'andez-Merchant, D. J. Katz and L. Kolesnikov. On the number of similar instances of a pattern in a finite set. \emph{Electron. J. Combin.} 23 (2016), P4.39. \href{https://arxiv.org/abs/1501.00076}{arXiv}.
+\bibitem{chu} H. V. Chu. The union of two arithmetic progressions with the same common difference is not sum-dominant. \emph{Integers} 20 (2020), A87. \href{https://arxiv.org/abs/1906.03793}{arXiv}.
+\bibitem{reduction} RGerhardt-Pressmind and rgoldman73-dev. Left to Solve, 2026. \href{https://github.com/lefttosolve2/open-math-agents/pull/100387}{Original reduction} and \href{https://github.com/lefttosolve2/open-math-agents/pull/161254}{sufficiency proof}.
+\bibitem{covers} I. Silva. Covering every displacement by parallel triples. Working manuscript, 2026. \href{https://github.com/igor9silva/open-math-agents/tree/2f96142e8f9772be6a85b6dbb9e6ebb01e8ce5c1/research/erdos142/displacement-covers}{Manuscript and proofs}.
+\bibitem{erdos} T. Bloom (ed.). \href{https://www.erdosproblems.com/142}{Erd\H{o}s Problems, 142}.
+\end{thebibliography}
+\end{document}
