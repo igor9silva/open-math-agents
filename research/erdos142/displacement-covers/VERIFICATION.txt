@@ -1,0 +1,53 @@
+Lean 4.33.1. Clean ordinary kernel replay, 1 December 2026.
+
+16 modules. SHA-256 of every replayed source follows.
+TwoRows	cc2f393b60d1bf41859432194b1eb85c826cb67c3489409a43b2f260a046aac7
+UnitTripleComparison	6cab0ce8fbce7c968fbdf281453b415966385b9b26422c90c955eec6bcc7e9f3
+VariableBlocks	3c7f8eed16d7113ff1c2b39878bde0a7d42fe651c20d76e0f5779816b472f054
+FrequentPatterns	04b3a87b65169addfcc2e2fe097a07c7547dbb6eed0168dcf0dc2bbbb36bf1a9
+FixedDisplacements	0851e624635dddf14a8ae01776c98777600f3c2ebef204ed680dcc67966fb426
+DifferenceBasis	ef1e8336f43af3b28c8fedfb2bb1b15a0eb396fa56f302558ca8aedaedd78da5
+ResidueTiles	deb2834994141fefffd6844d9c11b5ebcab12ce9efe7576bcc003c183734fd40
+LinearHost	af03c1fd5b3f99fa675cf8369b75bda7b13857b6d2e72765c11f029aecf5c41d
+DisplacementFrequency	6916985a1a5228b379031b3cb7db020fca0bb62e5475517f036e090e125c053c
+SparseHost	da5e1efe4c81bfc2835afd0302ef17a8c127f0659c685bb5a4058a5dda6622d4
+PerfectLift	59e68c3769b193a29fc2c4e1d2a78db075dc09fb73e8451cb6cb2ae91fcc471a
+SparseConsequences	6d8f0bd29d2e02c449086cb2c09700bdb57e99090f2a9cc3220d59a3a89e29bf
+SmallCover	4f06bd8d7c28876845a69c74bc3e8af76b9dc365e5cfb17691920dbb3fa4b1b6
+SmallWidthSearch	7283199c5706e59d4728a26cf4179ead1cc23c5dda8b437c6e2b7c4eba098ee5
+SmallWidthSharp	8f131304d63579e7c520f2bc0fd5663596b42276325f07f4e265dc607ae740aa
+StepMenus	7719e991d9dee514e04e71832a43fdb75db10410c9387b45f2766bb3ebc72b2a
+
+Axiom reports
+ParallelTriples.TwoRows.four_iff [propext, Classical.choice, Quot.sound]
+ParallelTriples.Comparison.same_order [propext, Classical.choice, Quot.sound]
+ParallelTriples.Comparison.interval_comparison [propext, Classical.choice, Quot.sound]
+ParallelTriples.Comparison.thick_free [propext, Classical.choice, Quot.sound]
+ParallelTriples.Comparison.starts_thicken [propext, Classical.choice, Quot.sound]
+ParallelTriples.Comparison.compare_lower [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.free_blocks [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.one_template [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.frequent_template [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.simultaneous [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.admissible [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.fixed_displacements [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.bounded_basis [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.digit_safe [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.tile_free [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.realize [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.pack [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.linear_host [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.frequency [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.three_obstruction [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.sparse_host [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.lift_properties [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.from_perfect [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.sample_650 [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.area_lower [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.example42_free [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.example42_covers [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.SmallWidth.exhausted [propext]
+ParallelTriples.Patterns.SmallWidth.no_width_41 [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.local_criterion [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.necessary_steps [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.two_steps [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,148 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=23mm,bottom=22mm,left=27mm,right=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor,graphicx}
+\usepackage[labelsep=period]{caption}
+\usepackage{hyperref}
+\definecolor{inkblue}{RGB}{22,63,82}
+\hypersetup{colorlinks=true,linkcolor=inkblue,citecolor=inkblue,urlcolor=inkblue,
+ pdftitle={Covering every displacement by parallel triples},pdfauthor={Igor Silva}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\rows}[2]{T_{#1}(#2)}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Covering every displacement by parallel triples\par}
+\vspace{9pt}{\large Igor Silva\par}\vspace{3pt}
+{\small Working manuscript, 1 December 2026\par}
+\end{center}
+\begin{abstract}
+A common step and a displacement between starting points specify a pair of three-term arithmetic progressions up to translation. Fix a finite menu of allowed steps. We characterize when a single set of integers avoiding four-term progressions can realize every displacement from 1 to $Q$. Whenever each displacement is individually possible, all of them fit simultaneously in a set of $O(\sqrt Q)$ points and diameter $O(Q)$. Both orders are best possible. The smallest sufficient upper bound on the step is four. The steps $1,3,4$ suffice, and each is necessary under that bound. The proof combines Singer's cyclic difference sets with finite patterns for two parallel triples. An independent ternary construction gives an explicit linear diameter and a fully checked Lean proof for the three steps.
+\end{abstract}
+
+\section{The covering problem}
+Call a set of integers \emph{free} if it contains no four-term arithmetic progression of positive step. For $s\ge1$ put
+\[
+ \rows{s}{A}=\{x:x,x+s,x+2s\in A\},\qquad
+ D_S(A)=\bigcup_{s\in S}\big(\rows{s}{A}-\rows{s}{A}\big).
+\]
+Thus $d\in D_S(A)$ means that two triples of the \emph{same} allowed step begin $d$ apart. The step may depend on $d$. For a single step $s$ write
+\[
+ R_s=\{s/2,s,3s/2,2s,3s,4s\}\cap\N_{>0}.
+\]
+\begin{theorem}\label{main}
+For a finite nonempty $S\subset\N_{>0}$ the following are equivalent.
+\begin{enumerate}
+\item $\bigcap_{s\in S}R_s$ is empty.
+\item There is a constant $K_S$ such that, for every integer $Q\ge1$, some free $A\subset[0,K_S Q]\cap\Z$ satisfies $|A|\le K_S\sqrt Q$ and $[1,Q]\cap\Z\subset D_S(A)$.
+\end{enumerate}
+\end{theorem}
+If an $A$ witnesses all these displacements, it has diameter at least $Q+2$. Its pairs of distinct points give at most $\binom{|A|}{2}$ positive differences, so $\binom{|A|}{2}\ge Q$. These lower bounds apply to every choice of $S$.
+
+
+Figure~\ref{fig:four} shows the first four displacements in one set. Its diameter 42 is the smallest possible when steps are at most four. The finite proof is described in Section~5.
+
+\begin{figure}[h!]
+\centering\includegraphics[width=.94\linewidth]{four-displacements.pdf}
+\caption{One set realizing separations 1 through 4. All four rows show the same 20 sites in $[0,42]$. Colored marks pick out the two triples.}
+\label{fig:four}\end{figure}
+
+\section{A difference basis that avoids progressions}
+An integer set $C$ is a difference basis for $[0,H]$ if every $h$ in that interval equals $v-u$ for some $u,v\in C$. We use the following consequence of Singer's theorem \cite{singer,bg}.
+\begin{lemma}\label{sparsebasis}
+For every integer $H\ge1$ there is a three-term-progression-free difference basis for $[0,H]$ with $O(\sqrt H)$ elements in an interval $[0,O(H)]$.
+\end{lemma}
+\begin{proof}
+Choose the smallest power of two $q\ge\max(2,\sqrt H)$ and set $m=q^2+q+1$. Singer gives a set $P\subset\Z/m\Z$ of size $q+1$ in which each nonzero residue has a unique representation as an ordered difference. Let $P_0\subset[0,m-1]$ be the standard representatives and put $C=P_0\cup(m+P_0)$.
+
+For $0<h<m$, take the residue of the lower endpoint in its unique representation of $h$. Its standard representative $u$ lies in $C$, and $u+h$ lies in $C$ because it has the required residue and is less than $2m$. Differences 0 and $m$ are immediate. If $x,x+t,x+2t\in C$ with $t>0$, then $t<m$. Reducing modulo $m$ gives two distinct representations of $t$, from the consecutive pairs. Thus $C$ is three-term-free. We have $H\le m=O(H)$ and $|C|=2(q+1)=O(\sqrt H)$.
+\end{proof}
+The uniqueness of Singer differences supplies the progression restriction. General bounds for difference bases alone only constrain the number of points. Banakh and Gavrylkiv discuss the cyclic and interval problems \cite{bg}.
+
+\begin{lemma}\label{blocks}
+Let $C$ be free. For each $c\in C$ let $E_c\subset[0,W]$ be free, and let $b>2W$. Then $\bigcup_{c\in C}(bc+E_c)$ is free.
+\end{lemma}
+\begin{proof}
+Write the four sites of a putative progression as $bc_i+u_i$. Consecutive second differences of the $u_i$ are divisible by $b$ and have absolute value at most $2W$, so both vanish. The $u_i$ and $c_i$ therefore each form an arithmetic progression, with possibly negative or zero step. Four distinct $c_i$ contradict freeness of $C$. If they are equal, the four sites come from the same free $E_c$.
+\end{proof}
+In particular, two free sets of diameter at most $W$ can be translated into $[0,3W+1]$ with free union. Translate both to $[0,W]$, then place the second at $2W+1$ and apply Lemma~\ref{blocks} with $C=\{0,1\}$. A fixed finite number of such sets can be joined in pairs. The resulting diameter is $O(W+1)$ for a fixed number of sets. The union uses at most the sum of their sizes.
+
+
+\section{From individual displacements to simultaneous coverage}
+For $s>0$ and $c\ge0$, let $P_{s,c}=\{0,s,2s,c,c+s,c+2s\}$. Its exact integer obstruction is
+\begin{equation}\label{local}
+ P_{s,c}\text{ contains a four-term progression}\quad\Longleftrightarrow\quad c\in R_s.
+\end{equation}
+The six sufficient relations were recorded in the Left to Solve reduction \cite{reduction}. Our previous note proves necessity as well \cite{triples}. One direct check chooses four entries of the six, makes both consecutive second differences zero, and excludes zero step. For $c=0$ the set has only three sites. Equation~\eqref{local} proves the necessity in Theorem~\ref{main} because any pair of triples at displacement $d$ contains a translate of $P_{s,d}$.
+
+\begin{proof}[Proof of sufficiency in Theorem~\ref{main}]
+Let $M=\max S$ and $m=4(M+1)$. For each $0\le c\le3m$ choose $s(c)\in S$ with $P_{s(c),c}$ free. Use the two lists of pairs
+\[
+ (b,c)=(4m,c),\quad 0\le c\le m;\qquad
+ (b,c)=(8m,c),\quad 0\le c\le3m.
+\]
+For every pair on these lists, $c+2s(c)<b/2$. Apply Lemma~\ref{sparsebasis} with $H=Q+1$. Set $A_{b,c}=bC+P_{s(c),c}$. Lemma~\ref{blocks} gives freeness, and each set has at most $6|C|$ sites and diameter $O_S(Q)$. Join the finitely many sets as above.
+
+To see why they cover all $d\le Q$, take $r=d\bmod 8m$. For $r\le3m$ use $b=8m$, $c=r$. For $r\ge5m$ use $b=8m$, $c=8m-r$. Otherwise use $b=4m$, $c=|r-4m|\le m$. In each case $d=bh+c$ or $d=bh-c$ with $0\le h\le Q+1$. Take $u,u+h\in C$. In the first case start the triples at $bu$ and $b(u+h)+c$. In the second, start at $bu+c$ and $b(u+h)$. Both triples have step $s(c)$ and their starts differ by $d$. The enclosing union preserves every witness.
+\end{proof}
+
+\begin{corollary}\label{menus}
+Among step menus contained in $\{1,2,3,4\}$, exactly those containing $1,3,4$ work for all $Q$. The two steps $\{1,5\}$ achieve the smallest possible menu size.
+\end{corollary}
+\begin{proof}
+For separations $2,3,6$, the only available steps up to four are respectively $3,4,1$, by~\eqref{local}. For the converse, the only common obstruction of steps 1 and 3 is 3, which permits step 4. The integral parts of $R_1$ and $R_5$ are disjoint. A single step $s$ fails at $d=s$.
+\end{proof}
+
+
+\section{An explicit construction for steps 1, 3 and 4}
+Modulo 31 the following digits work. For a residue at circular distance $c$ from zero, use the displayed step $s_c$.
+\begin{center}\small
+\begin{tabular}{c|rrrrrrrrrrrrrrrr}
+$c$&0&1&2&3&4&5&6&7&8&9&10&11&12&13&14&15\\
+\midrule $s_c$&1&3&3&4&3&1&1&1&1&1&1&1&1&1&4&3\\
+\end{tabular}
+\end{center}
+For each column the residues of $P_{s_c,c}$ avoid every cyclic four-term progression of nonzero step. The kernel checks all 31 starts and all 30 nonzero differences. All six digits are in $[0,30]$. For any free $C$, the set $31C+P_{s_c,c}$ is free because reduction modulo 31 forces the progression step to be divisible by 31, whereupon the four quotient indices form a progression in $C$.
+
+If $C\subset[0,W]$ covers all differences through $H$, the 16 sets together realize every $0\le d<31H$. Write $d=31h\pm c$ with $0\le c\le15$, $h\le H$, and use the same pairs of starts as in the proof of Theorem~\ref{main}. Four rounds of pairwise joining yield diameter at most $81(31W+30)+40$ and at most $96|C|$ sites.
+
+There is an elementary alternative to Lemma~\ref{sparsebasis} when an explicit diameter is the aim. Start with $C=\{0\}$ and $H=0$. From a free difference basis in $[0,H]$ for the whole interval, form
+\[
+ C'=C\cup(2H+1+C),\qquad H'=3H+1.
+\]
+The cross differences cover $[H+1,3H+1]$. Freeness follows from Lemma~\ref{blocks}. This is the familiar ternary alphabet $\{0,1\}$ \cite{salem}. Stop as soon as $H\ge\lfloor Q/31\rfloor+1$. Then $H\le3(\lfloor Q/31\rfloor+1)$. Substitution gives the unconditional kernel-checked diameter
+\[
+                         L(Q)=243Q+10003.
+\]
+With Singer digits the verified transfer instead gives at most $192(q+1)$ sites and diameter at most $5022(q^2+q+1)+2470$. For $q=4$ the perfect digit set $\{0,1,4,14,16\}$ modulo 21 gives a kernel-checked example covering all distances up to 650.
+
+
+
+
+For example, the independent construction at $q=16$ uses 3162 sites and covers each of the 8462 positive displacements through $31(16^2+16+1)-1$. It checks the resulting set itself for four-term progressions and for all requested pairs.
+
+\newpage
+\section{Many simultaneous pairs in an interval}
+Let $r_4(N)$ be the largest size of a free subset of $[1,N]$, and put $p_{s,d}(B)=|\rows{s}{B}\cap(\rows{s}{B}-d)|$. For $L=L(Q)$ there exists a single free $B\subset[1,N]$ such that, for each $1\le d\le Q$, some $s\in\{1,3,4\}$ satisfies
+\[
+                  r_4(N)\le (2L+1)p_{s,d}(B)+L.
+\]
+Indeed, discard the last $L$ positions of an extremal set, retain its most populous residue class modulo $2L+1$ and translate a copy of the preceding template to each retained point. Lemma~\ref{blocks} applies after subtracting the common residue from the retained points and dividing by $2L+1$. For any prescribed $d$, the copies supply distinct first starts. This gives a uniform obstruction to suppressing all pairs using only a fixed finite menu of displacements. The Left to Solve proposal also imposes density hypotheses and lets its displacement range grow with $N$ \cite{reduction}. In particular, its condition $N^2\le4|B|^3$ excludes witnesses of size $O(\sqrt N)$ for large $N$. The asymptotic Erd\H{o}s problem remains open \cite{erdos}.
+
+\paragraph{Verification.} Ordinary Lean kernel replay covers the modulo-31 table and transfer, the explicit linear diameter, the frequency inequality, the two-period lift from a perfect difference set, the 650-distance corollary, the 20-site example in Figure~1 and the sharp lower bound of 42 for its diameter. The proof of Theorem~\ref{main} for arbitrary menus uses Singer's published existence theorem and the two-scale argument in Section~3. For the finite lower bound, a witness in $[0,41]$ would contain one translated six-site pattern for each $d=1,2,3,4$. A bitmask search branches over every admissible placement and discards a branch only when its occupied sites contain a four-term progression. The kernel checks the search and its implication for arbitrary sets. The independent Python audit also constructs binary-field examples through $q=16$ and checks every requested distance directly. The Lean supplement uses only the standard axioms of Lean and Mathlib.
+
+\paragraph{Acknowledgments.} RGerhardt-Pressmind recorded the six local obstructions in the original reduction, and rgoldman73-dev contributed a sufficiency proof to its \href{https://github.com/lefttosolve2/open-math-agents/pull/161254}{successor}. This project grew out of the Left to Solve marathon. OpenAI Codex assisted with the mathematical search, manuscript and formalization.
+
+\small
+\begin{thebibliography}{7}
+\bibitem{singer} J. Singer. A theorem in finite projective geometry and some applications to number theory. \emph{Trans. Amer. Math. Soc.} 43 (1938), 377--385. \href{https://doi.org/10.1090/S0002-9947-1938-1501951-4}{DOI}.
+\bibitem{bg} T. Banakh and V. Gavrylkiv. Difference bases in cyclic groups. \emph{J. Algebra Appl.} 18 (2019), 1950081. \href{https://arxiv.org/abs/1702.02631}{arXiv:1702.02631}, Theorem 3.1.
+\bibitem{salem} R. Salem and D. C. Spencer. On sets of integers which contain no three terms in arithmetical progression. \emph{Proc. Nat. Acad. Sci. USA} 28 (1942), 561--563. \href{https://doi.org/10.1073/pnas.28.12.561}{DOI}.
+\bibitem{reduction} RGerhardt-Pressmind. Parallel-triple displacement reduction for Erd\H{o}s \#142. Left to Solve, 2026. \href{https://github.com/lefttosolve2/open-math-agents/pull/100387}{Original contribution 100387}.
+\bibitem{triples} I. Silva. Parallel triples in four-term-progression-free sets modulo 101. Working manuscript, 2026. \href{https://github.com/igor9silva/open-math-agents/tree/87a0cdac917d143b98cd61567fe1c049e9b24833/research/erdos142/parallel-triples-101}{Manuscript and proofs}.
+\bibitem{erdos} T. Bloom (ed.). Erd\H{o}s Problems, \#142. \href{https://www.erdosproblems.com/142}{Problem statement and references}.
+\end{thebibliography}
+\end{document}
