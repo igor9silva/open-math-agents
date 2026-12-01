@@ -1,0 +1,24 @@
+Only constant normalized singleton traces at [41, 43, 47, 53, 59, 61]
+Both divisor-cover searches exclude [41, 43, 47, 53, 59, 61, 67]
+Exact least common multiples exclude the other 35 primes below 256.
+The power-of-two comparison begins at 256.
+All affordable transversals exhausted at p = 5 and n = 23
+All affordable transversals exhausted at p = 7 and n = 45
+All affordable transversals exhausted at p = 11 and n = 113
+All affordable transversals exhausted at p = 13 and n = 159
+All affordable transversals exhausted at p = 17 and n = 275
+All affordable transversals exhausted at p = 19 and n = 345
+All affordable transversals exhausted at p = 23 and n = 509
+All affordable transversals exhausted at p = 29 and n = 815
+All affordable transversals exhausted at p = 31 and n = 933
+All affordable transversals exhausted at p = 37 and n = 1335
+Independent band search: exhausted 5 seeds 15 states 2762
+Independent band search: exhausted 7 seeds 48 states 15325
+Independent band search: exhausted 11 seeds 72 states 226354
+Independent band search: exhausted 13 seeds 69 states 285648
+Independent band search: exhausted 17 seeds 54 states 370722
+Independent band search: exhausted 19 seeds 84 states 605834
+Independent band search: exhausted 23 seeds 69 states 509971
+Independent band search: exhausted 29 seeds 87 states 485190
+Independent band search: exhausted 31 seeds 132 states 998975
+Independent band search: exhausted 37 seeds 111 states 111

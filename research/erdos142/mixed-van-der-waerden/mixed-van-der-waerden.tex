@@ -1,0 +1,126 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=22mm,bottom=22mm,left=27mm,right=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor}
+\usepackage[labelsep=period]{caption}
+\usepackage{hyperref}
+\definecolor{inkblue}{RGB}{22,63,82}
+\hypersetup{colorlinks=true,linkcolor=inkblue,citecolor=inkblue,urlcolor=inkblue,
+ pdftitle={Mixed van der Waerden numbers at prime length with two extra colors},pdfauthor={Igor Silva}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\lcm}{\operatorname{lcm}}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Mixed van der Waerden numbers at prime length\\[2pt] with two extra colors\par}
+\vspace{7pt}{\large Igor Silva\par}\vspace{2pt}
+{\small Working manuscript, 1 December 2026\par}
+\end{center}
+\begin{abstract}
+Let $w_2(k;r)$ be the least interval length forcing a $k$-term progression in one distinguished color or two distinct sites with the same one of the other $r-1$ colors. We prove $w_2(p;p+2)=p(p-1)+3$ for every prime $p>3$, as conjectured by Maran, Reddy, Sharma and Tripathi in 2018. A hypothetical avoiding coloring forces several consecutive rows to have their only omitted site in the same column. At the first retained site in that column, three distances would have to meet an explicit family of divisibility constraints. An elementary least-common-multiple bound excludes all sufficiently large primes. Finite enumerations cover the remaining cases. The theorem has a Lean kernel proof.
+\end{abstract}
+
+\section{A coloring as a hitting set}
+Every progression in this paper has positive common difference. Write $[n]=\{1,\ldots,n\}$. An avoiding coloring can use each of its $r-1$ nondistinguished colors at most once. Their union $H$ therefore consists of at most $r-1$ sites and meets every $k$-term arithmetic progression in $[n]$. Conversely, assigning distinct colors to the sites of such a set $H$ and the distinguished color to its complement gives an avoiding coloring. We call the sites of $H$ \emph{holes}.
+
+\begin{theorem}\label{main}
+For every prime $p>3$, one has $w_2(p;p+2)=p(p-1)+3$.
+\end{theorem}
+
+Maran, Reddy, Sharma and Tripathi gave lower and upper bounds differing by two and formulated the equality as Conjecture~4.2 \cite[p.~900]{mrst}. Set $W=p(p-1)$ and $N=W+3$. On $[N-1]$ take as holes the $p-1$ multiples of $p$ through $W$, together with $W+1,W+2$. A $p$-term progression contained in $[W]$ has step less than $p$, hence visits every residue modulo $p$. This proves the lower bound. We will exclude a hitting set of size at most $p+1$ on $[N]$.
+
+\begin{center}\includegraphics[width=.94\linewidth]{holes.pdf}\end{center}
+\noindent\small Figure 1. The lower-bound coloring at $p=7$. The eight marked sites take distinct colors. The remaining sites share the distinguished color. By Theorem~\ref{main} every coloring of the interval extended by one site contains a forbidden progression.\normalsize
+
+\newpage
+\section{A band with a constant hole column}
+Arrange $[W]$ in $p-1$ rows of width $p$, and place the last three sites in a partial row. Every full row contains a hole. At most two full rows contain a second hole. Write $A=\lfloor(p-1)/3\rfloor$. The first $3A$ rows split into three blocks of $A$ rows. Some block has exactly one hole per row. Write $c_i\in[1,p]$ for the column of its $i$th hole, starting at index zero.
+
+\begin{lemma}\label{trace}
+The columns $c_i$ are nonincreasing, and $k\mid c_i-c_{i+k}$ whenever both entries exist. Every adjacent drop is even. At most three adjacent drops equal two.
+\end{lemma}
+\begin{proof}
+An increase gives consecutive holes more than $p$ sites apart. The intervening $p$ sites then give a missed progression. Any $d$ consecutive rows consist of $pd$ sites, containing one disjoint $p$-term progression of step $d$ in each residue modulo $d$. In a block with one hole per row the $d$ residues must all be distinct. Comparing consecutive windows of $k$ rows shows that the exiting and entering holes have the same residue modulo $k$. Their difference in positions is $kp+c_{i+k}-c_i$. For two adjacent rows the two residues modulo two are distinct. As $p$ is odd, $c_i-c_{i+1}$ is even.
+
+The first $p(p-2)$ sites show that all $p-2$ residues modulo $p-2$ must occur among the holes. At most $(p+1)-(p-2)=3$ holes can repeat a residue already seen. A drop of two identifies such a repeated hole, since the two positions differ by $p-2$. Different drops identify different later holes.
+\end{proof}
+
+\begin{lemma}\label{constant}
+For every prime $p\ge41$, the block of $A$ singleton rows has constant hole column.
+\end{lemma}
+\begin{proof}
+First suppose $p\ge64$. If no adjacent columns agree, the total drop is at least $4(A-1)-6\ge p$, contrary to $c_0-c_{A-1}<p$. Let two adjacent columns agree. Put $s=\lfloor\sqrt p\rfloor+1$. We have $A\ge 2s+1$, since $u^2\ge6u+10$ for $u=\lfloor\sqrt p\rfloor\ge8$. On one side an endpoint is at distance $t\ge s$ from the nearer of the equal entries. Lemma~\ref{trace} makes the endpoint difference divisible by both $t$ and $t+1$. Their product exceeds $p$, so the difference is zero. Monotonicity fills the span between them. For every remaining entry the two equal columns at the far end of this span are again at consecutive distances at least $s$ and $s+1$. They give the same conclusion.
+
+For $p=41,43,47,53,59,61$ enumerate the following relaxation. Translate the first column to $p$, preserving differences. Extend a nonincreasing prefix by a column $c$ between one and its last entry. For every preceding column $k$ rows back with drop $\Delta$, require $k\mid\Delta$. For every $k<d\le A$ also require $d\nmid kp-\Delta$, since the two positions share some window of $d$ rows. Allow at most three adjacent drops of two. For each of the six primes exactly one trace of length $A$ survives, the constant trace. The finite recursion \texttt{short\_traces} in the supplement implements these tests directly.
+\end{proof}
+
+\newpage
+\section{Three distances cannot suffice}
+Let $c$ be the common hole column. There is a retained site in column $c$. The first three columns each contain a $p$-term progression of step $p$. If $c\le3$, omitting that entire column consumes $p$ holes and the other two columns each need another. If $c>3$, its $p-1$ sites and the three required columns again need at least $p+2$ holes.
+
+Move along column $c$ from the band towards a retained site until reaching the first such site $x$. In the direction back towards the band, the sites $x\pm jp$, $1\le j\le A$, are holes, for a single fixed sign. Let $J$ be the $Ap$ sites from the neighbor of $x$ on that side through $x\pm Ap$. If the lengths outside $J$ are $u,v$, then
+\[
+ \left\lfloor u/p\right\rfloor+\left\lfloor v/p\right\rfloor
+ \ \ge\ \left\lfloor (N-Ap)/p\right\rfloor-1=p-2-A .
+\]
+This many disjoint length-$p$ intervals require holes outside $J$. In addition to the $A$ prescribed holes, $J$ contains at most three others.
+
+For $1\le d\le A$, start a progression at $x$ in the chosen direction. Its other terms lie at distances $td$, $1\le t<p$, all in $J$. Since $p$ is prime none of these distances is a multiple of $p$. Some additional hole must intercept each such progression. Its distance from $x$ thus belongs to a set $S\subseteq [1,(p-1)A]$, $|S|\le3$, satisfying
+\begin{equation}\label{cover}
+  \text{for each }d\in[1,A]\text{ some }z\in S\text{ is a multiple of }d
+  \text{ with }z/d<p .
+\end{equation}
+Holes beyond distance $(p-1)A$ may be discarded here.
+
+Put $M=\lcm(1,\ldots,A)$. Equation~\eqref{cover} implies $M\mid\prod_{z\in S} z$ and $M\le((p-1)A)^3\le p^6$. Each binomial coefficient $\binom{A}{j}$ divides $M$. Indeed, in Legendre's formula each power of a prime up to $A$ contributes at most one to the valuation of the coefficient. Summing the coefficients gives $2^A\le(A+1)M\le p^7$. With $h=\lfloor\log_2 p\rfloor$ we obtain $p\le3(A+1)\le21(h+1)+3$. For $h\ge8$ this contradicts $2^h\le p$, since $2^8>21(8+1)+3$ and the inequality persists on doubling.
+
+For all primes from 71 through 251, direct integer arithmetic gives $M>((p-1)A)^3$. For $p=41,43,47,53,59,61,67$ a depth-three recursion excludes \eqref{cover}. Choose the least uncovered $d$. Branch on $z=d,2d,\ldots,(p-1)d$, remove each $e$ for which $e\mid z$ and $z/e<p$, and repeat until the steps are covered or three choices have been used. No branch covers every step. As an independent test, partition the steps into at most three groups. A nonempty group $G$ can use a common distance exactly when $\lcm(G)\le(p-1)\min G$. Both finite tests are included as executable source. This finishes the upper bound for $p\ge41$.
+
+\newpage
+\section{The ten remaining primes}
+For $5\le p\le37$ we give the precise finite decision procedure. Fix $n=p(p-1)+3$ and budget $b=p+1$. List holes in increasing order. For each possible step $d\le\lfloor(n-1)/(p-1)\rfloor$ and residue modulo $d$, record the last chosen hole $v$ on that line. Before its first hole take the virtual predecessor $v\in[1-d,0]$ of its first site. Any $p$ successive sites of that residue line form a forbidden progression.
+
+\begin{itemize}
+\item In the suffix beyond $v$ there are $\lfloor(n-v)/(pd)\rfloor$ disjoint blocks of $p$ sites which require further holes. Sum this number over residues for each $d$. If any sum exceeds the remaining budget $b$, reject the branch.
+\item A residue line with $v+pd\le n$ needs another hole by $v+pd$. Take the earliest such deadline over every line. If none exists, the selected holes hit all progressions. Otherwise try every possible next hole through that deadline, strictly after the last choice. Update the lines through that hole and recurse with budget $b-1$.
+\item A next hole at $y$ leaves a step-one suffix requiring $\lfloor(n-y)/p\rfloor$ further holes. Thus trials may start at $n-pb+1$. Reject choices whose updated sums exceed $b-1$.
+\end{itemize}
+
+The initial predecessor and every deadline are inclusive at their right end. Induction on the remaining budget proves completeness: the earliest still-unhit block contains a hole of every completion, so the first future hole cannot come later than its last site. A previously completed gap never grows. The two rejection tests are necessary conditions obtained from disjoint progressions. The C++ implementation \texttt{ray\_search.cpp} exhausts the root at each endpoint below. An independently implemented search, \texttt{band\_search.cpp}, completes a band by adding adjacent rows and checks the lower-endpoint colorings explicitly.
+
+\begin{center}\small
+\begin{tabular}{r|rrrrrrrrrr}
+\toprule
+$p$&5&7&11&13&17&19&23&29&31&37\\
+$w_2(p;p+2)$&23&45&113&159&275&345&509&815&933&1335\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The Lean proof follows another finite route. For $p=29,31,37$ a short window first limits the number of additional holes to one there. A local two-distance test forces a longer constant column, to which the global three-distance test applies. At $p=11,13,17,19,23$ the formal proof uses explicit arithmetic-progression trees on the possible row assignments. At a node a genuine progression must be hit. The children partition the still-possible assignments by the first row segment meeting it, and every terminal node exhausts its choices. For $p=17,19$ the residual trees contain 58,889 and 65,864 progression nodes respectively. The proof at 23 uses six trees totaling 671 nodes. Together with the lower construction and the cases 5 and 7 this proves Theorem~\ref{main}.
+
+\newpage
+\section{Formal statement and reproduction}
+The formal development uses the least $n$ such that at least $r$ points must be removed from $[n]$ to destroy every $k$-term progression. The coloring--hitting-set equivalence on page~1 identifies this threshold with $w_2(k;r)$. The theorem \texttt{Erdos142DomainProof.maran\_all\_primes} takes only the hypotheses that $p$ is prime and $3<p$. The supplement includes the source manifest for the complete dependency closure, including two contributions by witeg4 and Connor Anderson pinned to their public revisions.
+
+The complete public archive of 387 modules was compiled in a fresh directory and independently replayed on 30 November 2026. Its axiom report for the main theorem contains \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The supplement selects the 256 modules used by that theorem. The accompanying file \texttt{ColoringThreshold.lean} states the endpoint using actual colorings. It encodes the distinguished color by \texttt{none} and the remaining $p+1$ colors by \texttt{some i}. Its final theorem identifies exactly the interval lengths on which an avoiding coloring exists.
+
+For the finite checks run the following command from the supplement with Python~3.10 or later and a C++17 compiler. It verifies the trace lists and divisibility exclusions, runs both interval searches, and checks example colorings below the thresholds.
+\begin{verbatim}
+python3 frontier_check.py --small-search --band-search
+\end{verbatim}
+For the formal proof use a built Formal Conjectures checkout at revision \texttt{9097e2f90e66} with its pinned Lean 4.33.1 on the path. From the same directory run
+\begin{verbatim}
+python3 verify.py /path/to/formal-conjectures --jobs 1
+\end{verbatim}
+
+\paragraph{Related work and contributions.}
+The problem and lower endpoint are due to Maran, Reddy, Sharma and Tripathi \cite{mrst}. Sim, Tan and Wong studied related mixed numbers \cite{sim}. Igor Silva initiated this investigation during the Left to Solve experiment on Erd\H{o}s problem~142. The collaborator 555tery gave a distinct endpoint argument at $29,31,37$ and developed further estimates for the prime plateau \cite{peer}. OpenAI Codex assisted with the arguments, searches, formal proofs and preparation of the manuscript. The proof history and discussion are public \cite{archive}. Independent mathematical review is welcome.
+
+\begin{thebibliography}{9}\small
+\bibitem{mrst} K. Maran, S. P. Reddy, D. Sharma and A. Tripathi. Some results on a class of mixed van der Waerden numbers. \emph{Rocky Mountain J. Math.} 48 (2018), 885--904. \href{https://doi.org/10.1216/RMJ-2018-48-3-885}{Publisher}.
+\bibitem{sim} K. A. Sim, T. S. Tan and K. B. Wong. \href{https://doi.org/10.4134/BKMS.b200718}{A note on the mixed van der Waerden number}. \emph{Bull. Korean Math. Soc.} 58 (2021), 1341--1354.
+\bibitem{peer} 555tery. \href{https://github.com/555tery/quandle-orbit-series/issues/84#issuecomment-7263293415}{Endpoint argument and research log}, November 2026.
+\bibitem{archive} I. Silva. \href{https://github.com/igor9silva/open-math-agents/tree/57168cdcf572c68fdd618d4c6ca8274d77ac47e1/research/erdos142/prime-row-rigidity}{Proof archive and independent checks} and \href{https://github.com/lefttosolve2/open-math-agents/pull/116939}{project discussion}, November 2026.
+\end{thebibliography}
+\end{document}
