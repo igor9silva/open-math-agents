@@ -1,0 +1,20 @@
+The compact source kit was rebuilt without loading any other part of the research archive.
+Each run below used a fresh directory, a locally compiled producer and a separately compiled reader.
+
+Bound 36
+Matched all 22 forests and 855 Lean source digests.
+Part 0/1, all 49834 roots and 3602656 leaves checked (1398914 square, 2203742 whole, 0 explicit).
+Independent root census, every tree path, every omitted site, every equal-color pair and all final bounds passed.
+
+Bound 35
+Matched all 22 forests and 1174 Lean source digests.
+Part 0/1, all 49834 roots and 5302770 leaves checked (2264511 square, 3038259 whole, 0 explicit).
+Independent root census, every tree path, every omitted site, every equal-color pair and all final bounds passed.
+
+Classification pages 14 and 18
+Matched the forest and all 210 Lean source digests.
+Matched four regenerated forests and 716 source digests.
+Page 14: 398 roots, 2618559 leaves, 12 distinct normalized placements.
+Page 18: 471 roots, 3158470 leaves, 2 distinct normalized placements.
+Part 0/1, all 869 roots and 5777029 leaves checked (1255995 square, 4521020 whole, 14 explicit).
+Independent root census, every tree path, every omitted site, every equal-color pair and all final bounds passed.

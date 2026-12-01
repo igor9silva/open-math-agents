@@ -1,0 +1,17 @@
+The five new modules were recompiled and replayed from the regenerated sources, with the verified earlier base.
+
+'Erdos142PackedEleven.inTab11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142PackedEleven.reduce_thirty_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiltroOnze101
+
+'Erdos142UpperThirtyFive.reduce_thirty_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Reduce36
+
+'Erdos142UpperThirtyFive.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CompactForests
+
+'Cap35P22G000.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Cap35P22G000
+
+'Erdos142UpperThirtyFive.covers35P22' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Cover35P022

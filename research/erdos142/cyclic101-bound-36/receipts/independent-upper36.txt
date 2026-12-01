@@ -1,0 +1,24 @@
+page-0.bin checked, 4498 roots
+page-1.bin checked, 5209 roots
+page-2.bin checked, 5550 roots
+page-3.bin checked, 3787 roots
+page-4.bin checked, 7169 roots
+page-5.bin checked, 5178 roots
+page-6.bin checked, 4677 roots
+page-7.bin checked, 1745 roots
+page-8.bin checked, 2881 roots
+page-9.bin checked, 2666 roots
+page-10.bin checked, 2334 roots
+page-11.bin checked, 718 roots
+page-12.bin checked, 1609 roots
+page-13.bin checked, 612 roots
+page-14.bin checked, 392 roots
+page-15.bin checked, 77 roots
+page-18.bin checked, 413 roots
+page-19.bin checked, 93 roots
+page-20.bin checked, 113 roots
+page-21.bin checked, 97 roots
+page-22.bin checked, 4 roots
+page-25.bin checked, 12 roots
+Part 0/1, all 49834 roots and 3602656 leaves checked (1398914 square, 2203742 whole, 0 explicit).
+Independent root census, every tree path, every omitted site, every equal-color pair and all final bounds passed.

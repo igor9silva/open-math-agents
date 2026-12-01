@@ -1,0 +1,83 @@
+import FiltroOnze101
+import Cap36P06G000
+import Cap36P06G001
+import Cap36P06G002
+import Cap36P06G003
+import Cap36P06G004
+import Cap36P06G005
+import Cap36P06G006
+import Cap36P06G007
+import Cap36P06G008
+import Cap36P06G009
+import Cap36P06G010
+import Cap36P06G011
+import Cap36P06G012
+import Cap36P06G013
+import Cap36P06G014
+import Cap36P06G015
+import Cap36P06G016
+import Cap36P06G017
+import Cap36P06G018
+import Cap36P06G019
+import Cap36P06G020
+import Cap36P06G021
+import Cap36P06G022
+import Cap36P06G023
+import Cap36P06G024
+import Cap36P06G025
+import Cap36P06G026
+import Cap36P06G027
+import Cap36P06G028
+import Cap36P06G029
+import Cap36P06G030
+import Cap36P06G031
+import Cap36P06G032
+import Cap36P06G033
+import Cap36P06G034
+import Cap36P06G035
+import Cap36P06G036
+import Cap36P06G037
+import Cap36P06G038
+import Cap36P06G039
+import Cap36P06G040
+import Cap36P06G041
+import Cap36P06G042
+import Cap36P06G043
+import Cap36P06G044
+import Cap36P06G045
+import Cap36P06G046
+import Cap36P06G047
+import Cap36P06G048
+import Cap36P06G049
+import Cap36P06G050
+import Cap36P06G051
+import Cap36P06G052
+import Cap36P06G053
+import Cap36P06G054
+import Cap36P06G055
+import Cap36P06G056
+import Cap36P06G057
+import Cap36P06G058
+import Cap36P06G059
+import Cap36P06G060
+import Cap36P06G061
+import Cap36P06G062
+import Cap36P06G063
+import Cap36P06G064
+import Cap36P06G065
+import Cap36P06G066
+import Cap36P06G067
+import Cap36P06G068
+import Cap36P06G069
+import Cap36P06G070
+import Cap36P06G071
+import Cap36P06G072
+namespace Erdos142UpperThirtySix
+open Erdos142QuarterForest Erdos142PackedEleven
+set_option maxHeartbeats 0
+set_option maxRecDepth 200000
+set_option exponentiation.threshold 3500000
+def guard36P6 : Exclusion 36 20 18 6 := (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge Cap36P06G000.guard Cap36P06G001.guard) (Exclusion.merge Cap36P06G002.guard Cap36P06G003.guard)) (Exclusion.merge (Exclusion.merge Cap36P06G004.guard Cap36P06G005.guard) (Exclusion.merge Cap36P06G006.guard (Exclusion.merge Cap36P06G007.guard Cap36P06G008.guard)))) (Exclusion.merge (Exclusion.merge (Exclusion.merge Cap36P06G009.guard Cap36P06G010.guard) (Exclusion.merge Cap36P06G011.guard Cap36P06G012.guard)) (Exclusion.merge (Exclusion.merge Cap36P06G013.guard Cap36P06G014.guard) (Exclusion.merge Cap36P06G015.guard (Exclusion.merge Cap36P06G016.guard Cap36P06G017.guard))))) (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge Cap36P06G018.guard Cap36P06G019.guard) (Exclusion.merge Cap36P06G020.guard Cap36P06G021.guard)) (Exclusion.merge (Exclusion.merge Cap36P06G022.guard Cap36P06G023.guard) (Exclusion.merge Cap36P06G024.guard (Exclusion.merge Cap36P06G025.guard Cap36P06G026.guard)))) (Exclusion.merge (Exclusion.merge (Exclusion.merge Cap36P06G027.guard Cap36P06G028.guard) (Exclusion.merge Cap36P06G029.guard Cap36P06G030.guard)) (Exclusion.merge (Exclusion.merge Cap36P06G031.guard Cap36P06G032.guard) (Exclusion.merge Cap36P06G033.guard (Exclusion.merge Cap36P06G034.guard Cap36P06G035.guard)))))) (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge Cap36P06G036.guard Cap36P06G037.guard) (Exclusion.merge Cap36P06G038.guard Cap36P06G039.guard)) (Exclusion.merge (Exclusion.merge Cap36P06G040.guard Cap36P06G041.guard) (Exclusion.merge Cap36P06G042.guard (Exclusion.merge Cap36P06G043.guard Cap36P06G044.guard)))) (Exclusion.merge (Exclusion.merge (Exclusion.merge Cap36P06G045.guard Cap36P06G046.guard) (Exclusion.merge Cap36P06G047.guard Cap36P06G048.guard)) (Exclusion.merge (Exclusion.merge Cap36P06G049.guard Cap36P06G050.guard) (Exclusion.merge Cap36P06G051.guard (Exclusion.merge Cap36P06G052.guard Cap36P06G053.guard))))) (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge Cap36P06G054.guard Cap36P06G055.guard) (Exclusion.merge Cap36P06G056.guard Cap36P06G057.guard)) (Exclusion.merge (Exclusion.merge Cap36P06G058.guard Cap36P06G059.guard) (Exclusion.merge Cap36P06G060.guard (Exclusion.merge Cap36P06G061.guard Cap36P06G062.guard)))) (Exclusion.merge (Exclusion.merge (Exclusion.merge Cap36P06G063.guard Cap36P06G064.guard) (Exclusion.merge Cap36P06G065.guard (Exclusion.merge Cap36P06G066.guard Cap36P06G067.guard))) (Exclusion.merge (Exclusion.merge Cap36P06G068.guard Cap36P06G069.guard) (Exclusion.merge Cap36P06G070.guard (Exclusion.merge Cap36P06G071.guard Cap36P06G072.guard)))))))
+theorem covers36P6 : bitmap11 6 &&& guard36P6.mask=bitmap11 6 := by decide +kernel
+#print axioms covers36P6
+end Erdos142UpperThirtySix

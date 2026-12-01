@@ -1,0 +1,4 @@
+The wide candidate mask in Cap36P22G000 was replaced with zero. Lean exited unsuccessfully.
+error: Tactic `decide` proved that the proposition
+  layoutChecksFast t mode wide narrow 36 20 = true
+is false

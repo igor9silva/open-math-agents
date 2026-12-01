@@ -1,0 +1,79 @@
+import FiltroOnze101
+import Cap35P08G000
+import Cap35P08G001
+import Cap35P08G002
+import Cap35P08G003
+import Cap35P08G004
+import Cap35P08G005
+import Cap35P08G006
+import Cap35P08G007
+import Cap35P08G008
+import Cap35P08G009
+import Cap35P08G010
+import Cap35P08G011
+import Cap35P08G012
+import Cap35P08G013
+import Cap35P08G014
+import Cap35P08G015
+import Cap35P08G016
+import Cap35P08G017
+import Cap35P08G018
+import Cap35P08G019
+import Cap35P08G020
+import Cap35P08G021
+import Cap35P08G022
+import Cap35P08G023
+import Cap35P08G024
+import Cap35P08G025
+import Cap35P08G026
+import Cap35P08G027
+import Cap35P08G028
+import Cap35P08G029
+import Cap35P08G030
+import Cap35P08G031
+import Cap35P08G032
+import Cap35P08G033
+import Cap35P08G034
+import Cap35P08G035
+import Cap35P08G036
+import Cap35P08G037
+import Cap35P08G038
+import Cap35P08G039
+import Cap35P08G040
+import Cap35P08G041
+import Cap35P08G042
+import Cap35P08G043
+import Cap35P08G044
+import Cap35P08G045
+import Cap35P08G046
+import Cap35P08G047
+import Cap35P08G048
+import Cap35P08G049
+import Cap35P08G050
+import Cap35P08G051
+import Cap35P08G052
+import Cap35P08G053
+import Cap35P08G054
+import Cap35P08G055
+import Cap35P08G056
+import Cap35P08G057
+import Cap35P08G058
+import Cap35P08G059
+import Cap35P08G060
+import Cap35P08G061
+import Cap35P08G062
+import Cap35P08G063
+import Cap35P08G064
+import Cap35P08G065
+import Cap35P08G066
+import Cap35P08G067
+import Cap35P08G068
+namespace Erdos142UpperThirtyFive
+open Erdos142QuarterForest Erdos142PackedEleven
+set_option maxHeartbeats 0
+set_option maxRecDepth 200000
+set_option exponentiation.threshold 3500000
+def guard35P8 : Exclusion 35 20 18 8 := (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge Cap35P08G000.guard Cap35P08G001.guard) (Exclusion.merge Cap35P08G002.guard Cap35P08G003.guard)) (Exclusion.merge (Exclusion.merge Cap35P08G004.guard Cap35P08G005.guard) (Exclusion.merge Cap35P08G006.guard Cap35P08G007.guard))) (Exclusion.merge (Exclusion.merge (Exclusion.merge Cap35P08G008.guard Cap35P08G009.guard) (Exclusion.merge Cap35P08G010.guard Cap35P08G011.guard)) (Exclusion.merge (Exclusion.merge Cap35P08G012.guard Cap35P08G013.guard) (Exclusion.merge Cap35P08G014.guard (Exclusion.merge Cap35P08G015.guard Cap35P08G016.guard))))) (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge Cap35P08G017.guard Cap35P08G018.guard) (Exclusion.merge Cap35P08G019.guard Cap35P08G020.guard)) (Exclusion.merge (Exclusion.merge Cap35P08G021.guard Cap35P08G022.guard) (Exclusion.merge Cap35P08G023.guard Cap35P08G024.guard))) (Exclusion.merge (Exclusion.merge (Exclusion.merge Cap35P08G025.guard Cap35P08G026.guard) (Exclusion.merge Cap35P08G027.guard Cap35P08G028.guard)) (Exclusion.merge (Exclusion.merge Cap35P08G029.guard Cap35P08G030.guard) (Exclusion.merge Cap35P08G031.guard (Exclusion.merge Cap35P08G032.guard Cap35P08G033.guard)))))) (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge Cap35P08G034.guard Cap35P08G035.guard) (Exclusion.merge Cap35P08G036.guard Cap35P08G037.guard)) (Exclusion.merge (Exclusion.merge Cap35P08G038.guard Cap35P08G039.guard) (Exclusion.merge Cap35P08G040.guard Cap35P08G041.guard))) (Exclusion.merge (Exclusion.merge (Exclusion.merge Cap35P08G042.guard Cap35P08G043.guard) (Exclusion.merge Cap35P08G044.guard Cap35P08G045.guard)) (Exclusion.merge (Exclusion.merge Cap35P08G046.guard Cap35P08G047.guard) (Exclusion.merge Cap35P08G048.guard (Exclusion.merge Cap35P08G049.guard Cap35P08G050.guard))))) (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge Cap35P08G051.guard Cap35P08G052.guard) (Exclusion.merge Cap35P08G053.guard Cap35P08G054.guard)) (Exclusion.merge (Exclusion.merge Cap35P08G055.guard Cap35P08G056.guard) (Exclusion.merge Cap35P08G057.guard (Exclusion.merge Cap35P08G058.guard Cap35P08G059.guard)))) (Exclusion.merge (Exclusion.merge (Exclusion.merge Cap35P08G060.guard Cap35P08G061.guard) (Exclusion.merge Cap35P08G062.guard Cap35P08G063.guard)) (Exclusion.merge (Exclusion.merge Cap35P08G064.guard Cap35P08G065.guard) (Exclusion.merge Cap35P08G066.guard (Exclusion.merge Cap35P08G067.guard Cap35P08G068.guard)))))))
+theorem covers35P8 : bitmap11 8 &&& guard35P8.mask=bitmap11 8 := by decide +kernel
+#print axioms covers35P8
+end Erdos142UpperThirtyFive

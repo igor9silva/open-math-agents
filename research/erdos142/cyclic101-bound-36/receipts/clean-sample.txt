@@ -1,0 +1,30 @@
+1/27 Centros101
+2/27 JanelasSegundoMomento
+3/27 PalavrasQuadraticas
+4/27 RotacoesDeBlocos101
+5/27 Reducao101
+6/27 TabelaQuadratica
+7/27 ColoracoesEmParalelo
+8/27 MetadeDensaModulo101
+9/27 ContagemParalelaDeConjuntos
+10/27 IndicesDasTabelas
+11/27 CaminhosDeColoracoesParalelas
+12/27 GeometriaParalela101
+13/27 AtlasDoQuarto
+14/27 LinhasDoCertificadoDeCores
+15/27 LiteraisDeCertificados101
+16/27 ColoracaoDeBlocos101
+17/27 CatalogoDoQuarto
+18/27 ArvoreDeBlocos101
+19/27 PalavraCanonicaDoQuarto
+20/27 FlorestaDosQuartos
+21/27 PartesDeBlocos101
+22/27 DoisTetosPorFloresta
+23/27 UniaoDeExclusoesDosQuartos
+24/27 FlorestaDeBlocos101
+25/27 RodadasDeLayout101
+26/27 CompactForests
+27/27 Cap36P22G000
+Compiled and replayed all 27 modules for Cap36P22G000.
+'Cap36P22G000.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Cap36P22G000

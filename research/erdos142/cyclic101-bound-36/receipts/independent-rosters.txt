@@ -1,0 +1,4 @@
+page-14.bin checked, 398 roots
+page-18.bin checked, 471 roots
+Part 0/1, all 869 roots and 5777029 leaves checked (1255995 square, 4521020 whole, 14 explicit).
+Independent root census, every tree path, every omitted site, every equal-color pair and all final bounds passed.

@@ -1,0 +1,6 @@
+Negative control for the 35-point bound. Only page 22 was supplied.
+
+./read-upper35 0 1 page-22.bin
+page-22.bin checked, 4 roots
+missing admissible quartic word
+Exit status 1.
