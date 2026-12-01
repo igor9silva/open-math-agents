@@ -1,0 +1,11 @@
+Independent reproduction, 1 December 2026
+
+The standalone reproduce.py command rebuilt the two cyclic catalogues and matched all 5,889 lines and their SHA-256 digest.
+Catalogue SHA-256: 9364613795f05b52b2e716447aa3221c27b48c0fec7da6a08d661087fe620990
+The independent completion calculations agreed in every row, including the 5,822,751 labelled sets with exactly eight starts. Both integer enumerations found exactly one (step, start set) at length 46 and two at length 55.
+
+Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+The ordinary Lean kernel compiled and independently replayed all 277 modules in staged builds. The interval and cyclic-witness batch of 210 ran in a fresh directory. The other 67 modules consist of the separate field and sliding-window proofs, the cyclic prefix and affine-orbit arguments, 59 batches of witnessed subtrees, and the final assemblies. The released generator independently regenerated each source with the same digest. data/verified-lean-sources.tsv lists them. data/replayed-theorems.tsv records the axiom reports.
+The lower bounds for widths 45 and 54 use 795 and 3,877 terminal coloring proofs. With endpoint starts required, the classifications at widths 46 and 55 have 123 and 589 terminal cases. Each surviving occupied set is saturated and is itself a witness.
+
+Cyclic nine-start classification: 4,479 witnessed prefix-color exclusions, three saturated terminal models. The reconstructed search tree has SHA-256 b45bdf1ec2ce38861e9bae20fc688c6f2bc225cd1d5be3610c19b19786c20d05. Lean verifies the fixed-step maximum of nine, the shape of every equality case, and the 202 unit-step shapes and 10,100 distinct affine images. The exhaustive counts of eight-start families and their extensions are checked by the independent enumerations.

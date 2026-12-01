@@ -1,0 +1,42 @@
+name = "parallelTriplesPaper"
+version = "0.1.0"
+defaultTargets = ["TwoRows", "TwoRowsField", "ParallelTriples101", "IntervalColoring", "IntervalWitnesses", "EndpointClasses"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "TwoRows"
+
+[[lean_lib]]
+name = "ParallelTriples101"
+
+[[lean_lib]]
+name = "IntervalTriples"
+
+[[lean_lib]]
+name = "IntervalColoring"
+
+[[lean_lib]]
+name = "IntervalWitnesses"
+
+[[lean_lib]]
+name = "EndpointClasses"
+
+[[lean_lib]]
+name = "TwoRowsField"
+
+[[lean_lib]]
+name = "BalancedCyclicWindows"
+
+[[lean_lib]]
+name = "CyclicNineCore"
+
+[[lean_lib]]
+name = "CyclicNineNormalization"
+
+[[lean_lib]]
+name = "OrbitCounts"

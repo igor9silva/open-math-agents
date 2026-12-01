@@ -1,0 +1,393 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=23mm,bottom=22mm,left=27mm,right=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor}
+\usepackage{graphicx}
+\newcommand{\ninefigure}{\includegraphics[width=.94\linewidth]{nine-triples.pdf}}
+\usepackage[labelsep=period]{caption}
+\usepackage{hyperref}
+\definecolor{inkblue}{RGB}{22,63,82}
+\hypersetup{colorlinks=true,linkcolor=inkblue,citecolor=inkblue,urlcolor=inkblue,
+  pdftitle={Parallel triples in four-term-progression-free sets modulo 101},
+  pdfauthor={Igor Silva},pdfsubject={Finite extremal combinatorics}}
+\urlstyle{same}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\F}{\mathbb F_{101}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\T}{T_s(A)}
+\newcommand{\code}[1]{\texttt{#1}}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{2pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Parallel triples in four-term-progression-free\\[3pt]
+sets modulo 101\par}
+\vspace{10pt}
+{\large Igor Silva\par}
+\vspace{3pt}
+{\small Working manuscript, 1 December 2026\par}
+\end{center}
+
+\begin{abstract}
+How many three-term arithmetic progressions of one prescribed difference
+can a set contain while avoiding every four-term progression?
+In the cyclic group of order 101 the maximum is nine. Equality forces the
+entire set to have 27 points, and determines it up to translation and
+reflection for that difference. Eight such triples allow at most 29 points.
+Sets of 30 and 31 points can each contain seven. We also determine the
+shortest integer intervals supporting eight and nine parallel triples.
+Their lengths are 46 and 55, with common differences 17 and 21 respectively.
+Independent exhaustive searches give the cyclic census. The ordinary
+Lean kernel verifies the nine-triple classification, its orbit counts
+and the sharp interval results.
+\end{abstract}
+
+\section{The extremal function}
+For a finite set \(A\) in the integers or a prime field and a nonzero step
+\(s\), put
+\[
+  \T=\{x:x,x+s,x+2s\in A\}.
+\]
+Throughout, \(A\) is \emph{free} if it contains no \(a,a+d,a+2d,a+3d\)
+with \(d\ne0\). For the integers we may take \(d>0\). We count a triple by
+its starting point for the specified step. Reversing the step preserves
+the number of triples. An invertible affine change of coordinates takes
+the starts for \(s\) to the starts for its transformed step. In \(\F\) this
+allows us to take \(s=1\).
+
+\begin{theorem}\label{thm:frontier}
+Fix \(s\in\F^\times\). The maximum of \(\abs{\T}\) among free sets of
+size \(n\) is
+\[
+ \begin{cases}
+ \lfloor n/3\rfloor,&0\le n\le27,\\
+ 8,&n=28,29,\\
+ 7,&n=30,31.
+ \end{cases}
+\]
+Every free set with nine starts consists of the 27 points in those triples.
+For \(s=1\), exactly 202 labelled sets attain nine. They form two translation
+classes interchanged by reflection.
+\end{theorem}
+
+The largest possible cardinality of a free set in \(\F\) is 31
+\cite{previous}. The upper bounds for the triple counts in this paper
+are independent of that cardinality computation. In particular every free
+set of size at least 30 has at most seven starts for each nonzero step.
+
+Halbeisen and Halbeisen studied extremal sizes of progression-free cyclic
+sets \cite{halbeisen}. Pohoata and Roche-Newton studied four-term-free sets
+in which large subsets contain three-term progressions \cite{prn}.
+The statistic here fixes the difference in advance and counts the parallel
+triples it supports. Erd\H{o}s problem 142 concerns the asymptotic growth
+of extremal functions on integer intervals \cite{erdos}.
+
+\newpage
+\section{Two triples and the equality case}
+Two distinct starts \(x,y\) with \(y-x\in\{\pm s,\pm2s\}\) would give four
+consecutive terms of step \(s\). Thus the triples indexed by \(\T\) are
+pairwise disjoint and \(3\abs{\T}\le\abs A\). There is an exact local
+criterion for two triples to be compatible. The six positive integer
+relations in this criterion occurred in a reduction proposed by
+\texttt{RGerhardt-Pressmind} during Left to Solve \cite{reduction}.
+A proof of their sufficiency was contributed by \texttt{rgoldman73-dev}.
+
+\begin{lemma}\label{lem:ratio}
+Let \(K\) be a field of characteristic different from 2 and 3, and let
+\(s,d\in K^\times\).
+The union of \(\{0,s,2s\}\) and \(\{d,d+s,d+2s\}\) contains a four-term
+progression if and only if
+\[
+ d/s\in\{\pm\tfrac12,\ \pm1,\ \pm\tfrac32,\ \pm2,\ \pm3,\ \pm4\}.
+\]
+This includes the rationals and all prime fields of order at least five.
+For positive integer \(s,d\)
+it gives the six positive ratios.
+\end{lemma}
+\begin{proof}
+Write the terms of a four-term progression in their progression order as
+\(k_i s+e_i d\), where \(0\le k_i\le2\) and \(e_i\in\{0,1\}\).
+The four points are distinct, so the four \(e_i\) cannot be equal.
+At least one consecutive triple of \(e_i\)'s has nonzero integer second
+difference \(r\). Otherwise the \(e_i\) would form a constant or strictly
+monotone arithmetic progression of length four in \(\{0,1\}\).
+At that triple, the vanishing second difference of the original
+progression gives \(rd=ts\) with \(r\in\{\pm1,\pm2\}\) and
+\(-4\le t\le4\). Since 2 is invertible and \(r,d\ne0\) in \(K\), \(t\ne0\).
+This yields exactly the listed possibilities.
+
+Conversely, for \(d=s,2s,3s\), the union contains \(0,s,2s,3s\).
+For \(d=4s\) it contains \(0,2s,4s,6s\). For \(2d=s\), use
+\(0,d,2d,3d\). For \(2d=3s\), use \(s,d,2s,d+s\), whose step is \(s/2\).
+Translating the union to exchange the two triples covers the negative signs.
+\end{proof}
+
+For \(s=1\), one nine-start set and its reflection, translated to begin at
+zero, are
+\begin{align*}
+ T_+&=\{0,5,10,20,39,44,53,63,68\},\\
+ T_-&=\{0,5,15,24,29,48,58,63,68\}=68-T_+.
+\end{align*}
+Their occupied sets are \(T_\pm+\{0,1,2\}\). For each of the 74 points
+outside the first occupied set, adding that point creates a four-term
+progression. The supplement supplies a progression for each point and Lean
+checks all 74. Reflection gives saturation for the other set.
+
+\begin{figure}[h]
+\centering\ninefigure
+\caption{Left, the nine blocks starting at \(T_+\) around the cycle.
+Right, a shortest integer example. The three rows add 0, 21 and 42
+to the column labels.}
+\label{fig:both}
+\end{figure}
+
+\newpage
+\section{Exhausting the start sets}
+For \(T\subseteq\F\), write \(U(T)=T+\{0,1,2\}\). A family \(T\) occurs
+among the starts of a free set exactly when \(U(T)\) is free. One direction
+uses \(U(T)\subseteq A\). In the other direction take \(A=U(T)\).
+The disjointness of triples shows that the starts of the union itself
+are exactly \(T\). Enlarging the occupied set can create additional starts.
+
+The first enumeration fixes \(0\in T\), visits the remaining sites in
+increasing order, and inserts a site only when the enlarged union is free.
+For a 101-bit word \(w\) recording the union, let
+\(\rho_d w\) rotate the word by \(d\) sites. With
+\(b=w\mathbin{\&}\rho_d w\), there is a progression of difference \(d\)
+exactly when \(b\mathbin{\&}\rho_{2d} b\ne0\). Differences 1 through 50
+suffice by reversal. A pair incompatible in isolation can also be discarded
+at every descendant. Deleting a start preserves freeness, so every
+admissible rooted family has its increasing construction in this search.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{r r r@{\qquad}r r r}
+\toprule
+Starts & Rooted & Labelled & Starts & Rooted & Labelled\\
+\midrule
+1 & 1 & 101 & 6 & 1,632,000 & 27,472,000\\
+2 & 88 & 4,444 & 7 & 1,019,067 & 14,703,681\\
+3 & 3,309 & 111,403 & 8 & 47,096 & 594,587\\
+4 & 63,172 & 1,595,093 & 9 & 18 & 202\\
+5 & 547,725 & 11,064,045 & 10 & 0 & 0\\
+\bottomrule
+\end{tabular}
+\caption{Families \(T\) for which \(U(T)\) is free. Each labelled count is
+the rooted count multiplied by \(101/\abs T\), by counting a distinguished
+start in two ways.}
+\label{tab:starts}
+\end{table}
+
+The second enumeration constructs a hypergraph on the 101 possible starts.
+For each four-term progression \((a_i)_{i=0}^3\), choose
+\(j_i\in\{0,1,2\}\) independently and forbid the set of starts
+\(\{a_i-j_i:0\le i<4\}\). These forbidden sets have two, three or four
+vertices. A family violates such an edge exactly when its union of triples
+contains the corresponding four-term progression. The program stores, for
+each partial edge, the sites completing it. It visits all labelled
+independent sets capable of reaching size eight. It uses no distinguished
+start, cyclic bit rotation, or quotient in its search. Its raw totals at
+sizes eight and nine agree with Table~\ref{tab:starts}, and it finds no
+larger family.
+
+After identification under translation, the two programs independently output
+the same 5,887 eight-start families and the same two nine-start families.
+Their complete sorted outputs agree byte for byte. Section~\ref{sec:kernel} supplies an independent formal proof of
+the classification at nine starts.
+
+The cyclic catalogue also gives a width for each family. Apply the nonzero
+multipliers to \(U(T)\) and sort its occupied points. If \(g\) is their
+largest cyclic gap, the shortest containing window has \(102-g\) positions.
+Minimizing gives cyclic window lengths 46 and 59 for eight and nine triples,
+respectively.
+
+\newpage
+\section{A kernel certificate for nine starts}\label{sec:kernel}
+Suppose \(T=T_1(A)\) has at least nine elements. Give position \(j\) the
+integer weight \(101\mathbf{1}_{j\in T}-9\). The total weight is nonnegative.
+Cut the circle at a minimum of the running sums, measured just before each
+position. Every prefix after this cut has nonnegative weight. Before
+wraparound this is the defining property of a minimum. After wraparound
+the sum also gains the nonnegative total. This is the least-partial-sum
+argument for rotating a cyclic sequence, familiar from the cycle lemma
+\cite{cycle}. In the resulting coordinates, simultaneously for
+\(1\le w\le101\),
+\begin{equation}\label{eq:prefix}
+  101\,\abs{T\cap\{0,\ldots,w-1\}}\ \ge\ 9w .
+\end{equation}
+In particular \(0\in T\).
+
+A binary tree branches on whether a position is a start. Its positive
+branch requires all three occupied sites. Its negative branch excludes
+that start. At each of 4,479 terminal branches we exhibit a prefix of
+length \(w\) and classes covering its possible starts. Every site outside
+the classes is either excluded on the path or its triple completes a
+specific four-term progression with already required sites. For every
+pair in one class, the two triples together complete another specified
+progression. Thus at most one start can lie in each class. The number
+\(c\) of classes satisfies \(101c<9w\), contradicting
+\eqref{eq:prefix}. The supplement regenerates the tree and supplies the
+origin and nonzero difference of every forbidden progression used.
+
+\begin{center}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Prefix length & 12 & 23 & 34 & 45 & 57 & 68 & 79 & 101\\
+Branches excluded & 1 & 7 & 70 & 115 & 59 & 387 & 2,255 & 1,585\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The other three terminal branches force a saturated occupied set. These
+are the nine-start model from Figure~\ref{fig:both} and two translates of
+its reflection. Both the prefix reduction and the entire tree are checked
+by the ordinary Lean kernel. Undoing the translation and the initial
+scaling proves that every set with at least nine starts has exactly nine,
+has cardinality 27, and is one of the displayed shapes.
+
+There is a short way to count the distinct placements. Write \(U\) for
+the 27-point example. Its coordinate sum is 24 in \(\F\). The only steps
+supporting nine triples in \(U\) are \(1\) and \(-1\). If
+\(x\mapsto ux+t\) preserves \(U\), then \(u\) is one of these two
+steps and \(27t+24u=24\). The case \(u=1\) gives \(t=0\). The case
+\(u=-1\) gives \(t=13\), impossible since \(0\in U\) and \(13\notin U\).
+Thus all \(100\cdot101=10{,}100\) affine images are distinct.
+For step one, the multipliers \(1\) and \(-1\) give exactly 202 sets.
+Lean verifies both counts.
+
+\newpage
+\section{Completing eight starts}
+For each of the 5,887 translation representatives \(T\) of size eight, begin
+with the 24 points of \(U(T)\). Discard every other site whose individual
+addition creates a four-term progression. At most ten sites survive.
+Exhaust their subsets, rejecting every forbidden progression, and retain
+the resulting set \(A\) only when \(T_1(A)=T\). This last equality gives
+each occupied set its unique family of eight starts.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{r r r}
+\toprule
+\(\abs A\) & Translation classes with eight starts & Labelled sets\\
+\midrule
+24 & 5,887 & 594,587\\
+25 & 21,294 & 2,150,694\\
+26 & 21,657 & 2,187,357\\
+27 & 7,696 & 777,296\\
+28 & 1,047 & 105,747\\
+29 & 70 & 7,070\\
+\midrule
+Total & 57,651 & 5,822,751\\
+\bottomrule
+\end{tabular}
+\caption{All free subsets of \(\F\) with exactly eight starts of step one.
+Every nonempty proper subset has 101 distinct translates, since
+101 is prime.}
+\label{tab:extensions}
+\end{table}
+
+A C++ calculation tests each added point against the progressions through
+that point. An independent Python check subtracts the starting union from
+each of the 5,050 undirected progressions, forbids the residual subsets,
+and examines every subset of the surviving sites. The results agree in
+every row of Table~\ref{tab:extensions}.
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:frontier}]
+For \(n\le27\), retain \(\lfloor n/3\rfloor\) whole triples from the
+nine-triple example and fill to \(n\) by taking unused points of the
+same example. Disjointness gives the matching upper bound.
+The nine-triple sets are saturated at 27. Table~\ref{tab:extensions}
+gives examples and upper bounds at 28 and 29. At 30 and above eight starts
+are impossible. For 30 and 31 the supplement gives free sets with seven
+starts. The 31-point witness is a dilation of the twelfth representative
+from \cite{previous}. The 30-point witness deletes one point outside those
+seven triples. Lean checks the four boundary witnesses at sizes 28--31.
+\end{proof}
+
+\section{The shortest integer intervals}
+An interval of length \(W\) has \(W\) integer positions, translated here to
+\(\{0,\ldots,W-1\}\). For a positive integral step \(s\), its possible starts
+are \(0,\ldots,W-1-2s\).
+
+\begin{theorem}\label{thm:interval}
+The shortest interval supporting eight parallel triples in a free set has
+length 46. The shortest interval supporting nine has length 55. At each
+minimum, the set and step are unique up to translation and reflection.
+\end{theorem}
+
+\begin{proof}
+The full starting lists at the two minima, with the interval translated to
+begin at zero, are
+\[
+\begin{array}{ccl}
+W & s & T_s(A)\\
+\hline
+46 & 17 & 0,2,3,4,7,8,9,11\\
+55 & 21 & 0,1,2,5,6,7,9,10,12\\
+55 & 21 & 0,2,3,5,6,7,10,11,12 .
+\end{array}
+\]
+Each union \(T+\{0,s,2s\}\) is free. At length 46 it occupies 24 positions
+and at length 55 it occupies 27. Adding any other position of the same
+interval produces a four-term progression. The two length-55 starting lists
+are interchanged by \(t\mapsto12-t\), and the corresponding occupied sets are
+interchanged by \(x\mapsto54-x\).
+
+For the lower bounds, every interval of smaller length embeds in the
+interval of length 45 or 54, respectively. For each positive step with
+\(2s<W\), the two interval programs exhaust the possible starting lists.
+One builds unions from left to right and checks integer differences by
+bit shifts. The other constructs the forbidden hyperedges directly in the
+interval and enumerates independent starting sets. Both find no eight
+starts at length 45 and no nine at length 54. At lengths 46 and 55 their
+answers agree with the displayed list.
+\end{proof}
+
+Wraparound creates additional forbidden progressions in the ordinary
+55-position examples, accounting for the difference from the cyclic
+minimum of 59. The short interval theorem also applies inside any
+longer free set of integers. In particular every block of \(52q\) consecutive
+possible starts contains at most \(8q\) unit-step triples. Partition the
+starts into blocks of 52. Each block and its two following sites lie in
+an interval of length 54, where nine triples are impossible. The Lean
+proof gives the bound \(8q\) for blocks of \(q(54-2s)\) starts for every
+positive \(s<27\).
+
+\section{Reproduction and scope}
+The \href{https://github.com/igor9silva/open-math-agents/tree/erdos142-four-term-blocks/research/erdos142/parallel-triples-101}{companion supplement} includes the search programs, the sorted catalogue,
+the independent audits, the Lean sources and a command that rebuilds the
+tables. The complete census at eight starts and its multiplicities use the independent
+exhaustive programs. Lean verifies the nine-start classification including
+its orbit counts, the boundary examples, and the two-row obstruction over
+the integers and over the fields of Lemma~\ref{lem:ratio}.
+\input{interval-verification.tex}
+
+\paragraph{Contributions.}
+Igor Silva initiated this investigation following the Left to Solve marathon.
+OpenAI Codex helped develop the arguments, implement and check the searches,
+formalize lemmas, and write this manuscript.
+
+\begin{thebibliography}{6}
+\bibitem{halbeisen} L. Halbeisen and S. Halbeisen.
+  \href{https://doi.org/10.4171/EM/16}{Avoiding arithmetic progressions in cyclic groups}.
+  \emph{Elemente der Mathematik} \textbf{60} (2005), 114--123.
+\bibitem{prn} C. Pohoata and O. Roche-Newton.
+  \href{https://arxiv.org/abs/1905.08457}{Four-term progression free sets with three-term progressions in all large subsets}.
+  arXiv:1905.08457, revised 2020.
+\bibitem{reduction} \texttt{RGerhardt-Pressmind}.
+  \href{https://github.com/lefttosolve2/open-math-agents/pull/100387}{Fixed-difference triples, divisibility obstructions and disjointness}.
+  Left to Solve, reduction 100387, November 2026. Sufficiency proof by
+  \texttt{rgoldman73-dev}, \href{https://github.com/lefttosolve2/open-math-agents/pull/161254}{contribution 161254}.
+\bibitem{previous} I. Silva. \href{https://igorsilva.pro/modulo-101}{The largest sets avoiding four-term arithmetic progressions modulo 101}.
+  Working manuscript, 1 December 2026.
+\bibitem{cycle} A. Dvoretzky and T. S. Motzkin.
+  \href{https://doi.org/10.1215/S0012-7094-47-01423-3}{A problem of arrangements}.
+  \emph{Duke Mathematical Journal} \textbf{14} (1947), 305--313.
+\bibitem{erdos} T. Bloom (ed.).
+  \href{https://www.erdosproblems.com/142}{Erd\H{o}s problem 142}. Erd\H{o}s Problems.
+\end{thebibliography}
+\end{document}

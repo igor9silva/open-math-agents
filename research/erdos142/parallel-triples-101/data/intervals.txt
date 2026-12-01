@@ -1,0 +1,2 @@
+8 46 step 17 count 1 point-mask 51076140764061
+9 55 step 21 count 2 point-mask 32567549944143085

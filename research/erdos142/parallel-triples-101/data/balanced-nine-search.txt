@@ -1,0 +1,4 @@
+nodes 8963 negative leaves 4479 color memberships 56502 same-color pairs 171239 exceptions 3
+model 108020108000100421
+model 108401000021008021
+model 1000000008420080001080401

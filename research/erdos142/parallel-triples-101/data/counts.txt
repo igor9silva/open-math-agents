@@ -1,0 +1,9 @@
+1 rooted=1 labelled=101 starts 0
+2 rooted=88 labelled=4444 starts 0 96
+3 rooted=3309 labelled=111403 starts 0 91 96
+4 rooted=63172 labelled=1595093 starts 0 82 91 96
+5 rooted=547725 labelled=11064045 starts 0 76 81 91 96
+6 rooted=1632000 labelled=27472000 starts 0 67 76 81 91 96
+7 rooted=1019067 labelled=14703681 starts 0 61 66 76 81 91 96
+8 rooted=47096 labelled=594587 starts 0 56 61 66 76 81 91 96
+9 rooted=18 labelled=202 starts 0 33 38 48 57 62 81 91 96
