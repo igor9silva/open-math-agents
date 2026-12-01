@@ -1,0 +1,1402 @@
+'Erdos142Packed.tree_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ArvoreDeBlocos101
+'Erdos142QuarterAtlas.cap_of_pages' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying AtlasDoQuarto
+'Erdos142ParallelColors.tree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CaminhosDeColoracoesParalelas
+'Erdos142QuarterAtlas.listed_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CatalogoDePalavrasMinimas
+replaying CatalogoDoQuarto
+'Erdos142Centres.many_six_pair_centres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Centres.common_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Centres.six_opposite_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Centros101
+'Erdos142Packed.sheet_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ColoracaoDeBlocos101
+'Erdos142ParallelColors.lane_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ColoracoesEmParalelo
+replaying ContagemParalelaDeConjuntos
+'Erdos142QuarterForest.alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DoisTetosPorFloresta
+'Erdos142PackedEleven.inTab11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142PackedEleven.reduce_thirty_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiltroOnze101
+'Erdos142Packed.certifiedForest' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaDeBlocos101
+'Erdos142QuarterForest.Forest.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142QuarterForest.Forest.has_of_bit' depends on axioms: [propext, Quot.sound]
+replaying FlorestaDosQuartos
+'FlorestaM38G000.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G000
+'FlorestaM38G001.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G001
+'FlorestaM38G002.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G002
+'FlorestaM38G003.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G003
+'FlorestaM38G004.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G004
+'FlorestaM38G005.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G005
+'FlorestaM38G006.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G006
+'FlorestaM38G007.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G007
+'FlorestaM38G008.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G008
+'FlorestaM38G009.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G009
+'FlorestaM38G010.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G010
+'FlorestaM38G011.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G011
+'FlorestaM38G012.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G012
+'FlorestaM38G013.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G013
+'FlorestaM38G014.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G014
+'FlorestaM38G015.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G015
+'FlorestaM38G016.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G016
+'FlorestaM38G017.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G017
+'FlorestaM38G018.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G018
+'FlorestaM38G019.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G019
+'FlorestaM38G020.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G020
+'FlorestaM38G021.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G021
+'FlorestaM38G022.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G022
+'FlorestaM38G023.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G023
+'FlorestaM38G024.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G024
+'FlorestaM38G025.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G025
+'FlorestaM38G026.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G026
+'FlorestaM38G027.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G027
+'FlorestaM38G028.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G028
+'FlorestaM38G029.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G029
+'FlorestaM38G030.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G030
+'FlorestaM38G031.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G031
+'FlorestaM38G032.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G032
+'FlorestaM38G033.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G033
+'FlorestaM38G034.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G034
+'FlorestaM38G035.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G035
+'FlorestaM38G036.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G036
+'FlorestaM38G037.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G037
+'FlorestaM38G038.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G038
+'FlorestaM38G039.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G039
+'FlorestaM38G040.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G040
+'FlorestaM38G041.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G041
+'FlorestaM38G042.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G042
+'FlorestaM38G043.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G043
+'FlorestaM38G044.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G044
+'FlorestaM38G045.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G045
+'FlorestaM38G046.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G046
+'FlorestaM38G047.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G047
+'FlorestaM38G048.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G048
+'FlorestaM38G049.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G049
+'FlorestaM38G050.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G050
+'FlorestaM38G051.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G051
+'FlorestaM38G052.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G052
+'FlorestaM38G053.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G053
+'FlorestaM38G054.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G054
+'FlorestaM38G055.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G055
+'FlorestaM38G056.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G056
+'FlorestaM38G057.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G057
+'FlorestaM38G058.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G058
+'FlorestaM38G059.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G059
+'FlorestaM38G060.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G060
+'FlorestaM38G061.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G061
+'FlorestaM38G062.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G062
+'FlorestaM38G063.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G063
+'FlorestaM38G064.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G064
+'FlorestaM38G065.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G065
+'FlorestaM38G066.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G066
+'FlorestaM38G067.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G067
+'FlorestaM38G068.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G068
+'FlorestaM38G069.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G069
+'FlorestaM38G070.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G070
+'FlorestaM38G071.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G071
+'FlorestaM38G072.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G072
+'FlorestaM38G073.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G073
+'FlorestaM38G074.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G074
+'FlorestaM38G075.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G075
+'FlorestaM38G076.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G076
+'FlorestaM38G077.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G077
+'FlorestaM38G078.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G078
+'FlorestaM38G079.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G079
+'FlorestaM38G080.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G080
+'FlorestaM38G081.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G081
+'FlorestaM38G082.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G082
+'FlorestaM38G083.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G083
+'FlorestaM38G084.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G084
+'FlorestaM38G085.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G085
+'FlorestaM38G086.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G086
+'FlorestaM38G087.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G087
+'FlorestaM38G088.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G088
+'FlorestaM38G089.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G089
+'FlorestaM38G090.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G090
+'FlorestaM38G091.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G091
+'FlorestaM38G092.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G092
+'FlorestaM38G093.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G093
+'FlorestaM38G094.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G094
+'FlorestaM38G095.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G095
+'FlorestaM38G096.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G096
+'FlorestaM38G097.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G097
+'FlorestaM38G098.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G098
+'FlorestaM38G099.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G099
+'FlorestaM38G100.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G100
+'FlorestaM38G101.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G101
+'FlorestaM38G102.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G102
+'FlorestaM38G103.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G103
+'FlorestaM38G104.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G104
+'FlorestaM38G105.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G105
+'FlorestaM38G106.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G106
+'FlorestaM38G107.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G107
+'FlorestaM38G108.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G108
+'FlorestaM38G109.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G109
+'FlorestaM38G110.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G110
+'FlorestaM38G111.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G111
+'FlorestaM38G112.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G112
+'FlorestaM38G113.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G113
+'FlorestaM38G114.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G114
+'FlorestaM38G115.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G115
+'FlorestaM38G116.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G116
+'FlorestaM38G117.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G117
+'FlorestaM38G118.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G118
+'FlorestaM38G119.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G119
+'FlorestaM38G120.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G120
+'FlorestaM38G121.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G121
+'FlorestaM38G122.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G122
+'FlorestaM38G123.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G123
+'FlorestaM38G124.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G124
+'FlorestaM38G125.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G125
+'FlorestaM38G126.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G126
+'FlorestaM38G127.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G127
+'FlorestaM38G128.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G128
+'FlorestaM38G129.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G129
+'FlorestaM38G130.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G130
+'FlorestaM38G131.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G131
+'FlorestaM38G132.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G132
+'FlorestaM38G133.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G133
+'FlorestaM38G134.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G134
+'FlorestaM38G135.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G135
+'FlorestaM38G136.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G136
+'FlorestaM38G137.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G137
+'FlorestaM38G138.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G138
+'FlorestaM38G139.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G139
+'FlorestaM38G140.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G140
+'FlorestaM38G141.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G141
+'FlorestaM38G142.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G142
+'FlorestaM38G143.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G143
+'FlorestaM38G144.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G144
+'FlorestaM38G145.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G145
+'FlorestaM38G146.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G146
+'FlorestaM38G147.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G147
+'FlorestaM38G148.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G148
+'FlorestaM38G149.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G149
+'FlorestaM38G150.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G150
+'FlorestaM38G151.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G151
+'FlorestaM38G152.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G152
+'FlorestaM38G153.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G153
+'FlorestaM38G154.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G154
+'FlorestaM38G155.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G155
+'FlorestaM38G156.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G156
+'FlorestaM38G157.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G157
+'FlorestaM38G158.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G158
+'FlorestaM38G159.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G159
+'FlorestaM38G160.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G160
+'FlorestaM38G161.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G161
+'FlorestaM38G162.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G162
+'FlorestaM38G163.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G163
+'FlorestaM38G164.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G164
+'FlorestaM38G165.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G165
+'FlorestaM38G166.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G166
+'FlorestaM38G167.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G167
+'FlorestaM38G168.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G168
+'FlorestaM38G169.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G169
+'FlorestaM38G170.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G170
+'FlorestaM38G171.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G171
+'FlorestaM38G172.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G172
+'FlorestaM38G173.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G173
+'FlorestaM38G174.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G174
+'FlorestaM38G175.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G175
+'FlorestaM38G176.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G176
+'FlorestaM38G177.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G177
+'FlorestaM38G178.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G178
+'FlorestaM38G179.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G179
+'FlorestaM38G180.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G180
+'FlorestaM38G181.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G181
+'FlorestaM38G182.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G182
+'FlorestaM38G183.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G183
+'FlorestaM38G184.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G184
+'FlorestaM38G185.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G185
+'FlorestaM38G186.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G186
+'FlorestaM38G187.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G187
+'FlorestaM38G188.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G188
+'FlorestaM38G189.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G189
+'FlorestaM38G190.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G190
+'FlorestaM38G191.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G191
+'FlorestaM38G192.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G192
+'FlorestaM38G193.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G193
+'FlorestaM38G194.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G194
+'FlorestaM38G195.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G195
+'FlorestaM38G196.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G196
+'FlorestaM38G197.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G197
+'FlorestaM38G198.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G198
+'FlorestaM38G199.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G199
+'FlorestaM38G200.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G200
+'FlorestaM38G201.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G201
+'FlorestaM38G202.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G202
+'FlorestaM38G203.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G203
+'FlorestaM38G204.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G204
+'FlorestaM38G205.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G205
+'FlorestaM38G206.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G206
+'FlorestaM38G207.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G207
+'FlorestaM38G208.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G208
+'FlorestaM38G209.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G209
+'FlorestaM38G210.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G210
+'FlorestaM38G211.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G211
+'FlorestaM38G212.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G212
+'FlorestaM38G213.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G213
+'FlorestaM38G214.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G214
+'FlorestaM38G215.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G215
+'FlorestaM38G216.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G216
+'FlorestaM38G217.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G217
+'FlorestaM38G218.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G218
+'FlorestaM38G219.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G219
+'FlorestaM38G220.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G220
+'FlorestaM38G221.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G221
+'FlorestaM38G222.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G222
+'FlorestaM38G223.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G223
+'FlorestaM38G224.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G224
+'FlorestaM38G225.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G225
+'FlorestaM38G226.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G226
+'FlorestaM38G227.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G227
+'FlorestaM38G228.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G228
+'FlorestaM38G229.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G229
+'FlorestaM38G230.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G230
+'FlorestaM38G231.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G231
+'FlorestaM38G232.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G232
+'FlorestaM38G233.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G233
+'FlorestaM38G234.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G234
+'FlorestaM38G235.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G235
+'FlorestaM38G236.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G236
+'FlorestaM38G237.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G237
+'FlorestaM38G238.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G238
+'FlorestaM38G239.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G239
+'FlorestaM38G240.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G240
+'FlorestaM38G241.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G241
+'FlorestaM38G242.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G242
+'FlorestaM38G243.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G243
+'FlorestaM38G244.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G244
+'FlorestaM38G245.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G245
+'FlorestaM38G246.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G246
+'FlorestaM38G247.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G247
+'FlorestaM38G248.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G248
+'FlorestaM38G249.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G249
+'FlorestaM38G250.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G250
+'FlorestaM38G251.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G251
+'FlorestaM38G252.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G252
+'FlorestaM38G253.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G253
+'FlorestaM38G254.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G254
+'FlorestaM38G255.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G255
+'FlorestaM38G256.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G256
+'FlorestaM38G257.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G257
+'FlorestaM38G258.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G258
+'FlorestaM38G259.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G259
+'FlorestaM38G260.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G260
+'FlorestaM38G261.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G261
+'FlorestaM38G262.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G262
+'FlorestaM38G263.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G263
+'FlorestaM38G264.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G264
+'FlorestaM38G265.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G265
+'FlorestaM38G266.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G266
+'FlorestaM38G267.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G267
+'FlorestaM38G268.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G268
+'FlorestaM38G269.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G269
+'FlorestaM38G270.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G270
+'FlorestaM38G271.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G271
+'FlorestaM38G272.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G272
+'FlorestaM38G273.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G273
+'FlorestaM38G274.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G274
+'FlorestaM38G275.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G275
+'FlorestaM38G276.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G276
+'FlorestaM38G277.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G277
+'FlorestaM38G278.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G278
+'FlorestaM38G279.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G279
+'FlorestaM38G280.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G280
+'FlorestaM38G281.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G281
+'FlorestaM38G282.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G282
+'FlorestaM38G283.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G283
+'FlorestaM38G284.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G284
+'FlorestaM38G285.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G285
+'FlorestaM38G286.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G286
+'FlorestaM38G287.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G287
+'FlorestaM38G288.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G288
+'FlorestaM38G289.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G289
+'FlorestaM38G290.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G290
+'FlorestaM38G291.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G291
+'FlorestaM38G292.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G292
+'FlorestaM38G293.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G293
+'FlorestaM38G294.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G294
+'FlorestaM38G295.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G295
+'FlorestaM38G296.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G296
+'FlorestaM38G297.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G297
+'FlorestaM38G298.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G298
+'FlorestaM38G299.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G299
+'FlorestaM38G300.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G300
+'FlorestaM38G301.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G301
+'FlorestaM38G302.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G302
+'FlorestaM38G303.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G303
+'FlorestaM38G304.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G304
+'FlorestaM38G305.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G305
+'FlorestaM38G306.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G306
+'FlorestaM38G307.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G307
+'FlorestaM38G308.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G308
+'FlorestaM38G309.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G309
+'FlorestaM38G310.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G310
+'FlorestaM38G311.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G311
+'FlorestaM38G312.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G312
+'FlorestaM38G313.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G313
+'FlorestaM38G314.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G314
+'FlorestaM38G315.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G315
+'FlorestaM38G316.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G316
+'FlorestaM38G317.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G317
+'FlorestaM38G318.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G318
+'FlorestaM38G319.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G319
+'FlorestaM38G320.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G320
+'FlorestaM38G321.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G321
+'FlorestaM38G322.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G322
+'FlorestaM38G323.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G323
+'FlorestaM38G324.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G324
+'FlorestaM38G325.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G325
+'FlorestaM38G326.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G326
+'FlorestaM38G327.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G327
+'FlorestaM38G328.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G328
+'FlorestaM38G329.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G329
+'FlorestaM38G330.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G330
+'FlorestaM38G331.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G331
+'FlorestaM38G332.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G332
+'FlorestaM38G333.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G333
+'FlorestaM38G334.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G334
+'FlorestaM38G335.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G335
+'FlorestaM38G336.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G336
+'FlorestaM38G337.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G337
+'FlorestaM38G338.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G338
+'FlorestaM38G339.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G339
+'FlorestaM38G340.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G340
+'FlorestaM38G341.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G341
+'FlorestaM38G342.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G342
+'FlorestaM38G343.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G343
+'FlorestaM38G344.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G344
+'FlorestaM38G345.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G345
+'FlorestaM38G346.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G346
+'FlorestaM38G347.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G347
+'FlorestaM38G348.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G348
+'FlorestaM38G349.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G349
+'FlorestaM38G350.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G350
+'FlorestaM38G351.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G351
+'FlorestaM38G352.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G352
+'FlorestaM38G353.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G353
+'FlorestaM38G354.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G354
+'FlorestaM38G355.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G355
+'FlorestaM38G356.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G356
+'FlorestaM38G357.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G357
+'FlorestaM38G358.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G358
+'FlorestaM38G359.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G359
+'FlorestaM38G360.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G360
+'FlorestaM38G361.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G361
+'FlorestaM38G362.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G362
+'FlorestaM38G363.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G363
+'FlorestaM38G364.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G364
+'FlorestaM38G365.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G365
+'FlorestaM38G366.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G366
+'FlorestaM38G367.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G367
+'FlorestaM38G368.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G368
+'FlorestaM38G369.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G369
+'FlorestaM38G370.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G370
+'FlorestaM38G371.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G371
+'FlorestaM38G372.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G372
+'FlorestaM38G373.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G373
+'FlorestaM38G374.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G374
+'FlorestaM38G375.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G375
+'FlorestaM38G376.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G376
+'FlorestaM38G377.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G377
+'FlorestaM38G378.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G378
+'FlorestaM38G379.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G379
+'FlorestaM38G380.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G380
+'FlorestaM38G381.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G381
+'FlorestaM38G382.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G382
+'FlorestaM38G383.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G383
+'FlorestaM38G384.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G384
+'FlorestaM38G385.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G385
+'FlorestaM38G386.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G386
+'FlorestaM38G387.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G387
+'FlorestaM38G388.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G388
+'FlorestaM38G389.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G389
+'FlorestaM38G390.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G390
+'FlorestaM38G391.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G391
+'FlorestaM38G392.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G392
+'FlorestaM38G393.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G393
+'FlorestaM38G394.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G394
+'FlorestaM38G395.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G395
+'FlorestaM38G396.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G396
+'FlorestaM38G397.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G397
+'FlorestaM38G398.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G398
+'FlorestaM38G399.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G399
+'FlorestaM38G400.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G400
+'FlorestaM38G401.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G401
+'FlorestaM38G402.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G402
+'FlorestaM38G403.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G403
+'FlorestaM38G404.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G404
+'FlorestaM38G405.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G405
+'FlorestaM38G406.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G406
+'FlorestaM38G407.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G407
+'FlorestaM38G408.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G408
+'FlorestaM38G409.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G409
+'FlorestaM38G410.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G410
+'FlorestaM38G411.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G411
+'FlorestaM38G412.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G412
+'FlorestaM38G413.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G413
+'FlorestaM38G414.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G414
+'FlorestaM38G415.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G415
+'FlorestaM38G416.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G416
+'FlorestaM38G417.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G417
+'FlorestaM38G418.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G418
+'FlorestaM38G419.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G419
+'FlorestaM38G420.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G420
+'FlorestaM38G421.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G421
+'FlorestaM38G422.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G422
+'FlorestaM38G423.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G423
+'FlorestaM38G424.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G424
+'FlorestaM38G425.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G425
+'FlorestaM38G426.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G426
+'FlorestaM38G427.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G427
+'FlorestaM38G428.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G428
+'FlorestaM38G429.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G429
+'FlorestaM38G430.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G430
+'FlorestaM38G431.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G431
+'FlorestaM38G432.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G432
+'FlorestaM38G433.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G433
+'FlorestaM38G434.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G434
+'FlorestaM38G435.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G435
+'FlorestaM38G436.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G436
+'FlorestaM38G437.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G437
+'FlorestaM38G438.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G438
+'FlorestaM38G439.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G439
+'FlorestaM38G440.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G440
+'FlorestaM38G441.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G441
+'FlorestaM38G442.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G442
+'FlorestaM38G443.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G443
+'FlorestaM38G444.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G444
+'FlorestaM38G445.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G445
+'FlorestaM38G446.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G446
+'FlorestaM38G447.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G447
+'FlorestaM38G448.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G448
+'FlorestaM38G449.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G449
+'FlorestaM38G450.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G450
+'FlorestaM38G451.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G451
+'FlorestaM38G452.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G452
+'FlorestaM38G453.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G453
+'FlorestaM38G454.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G454
+'FlorestaM38G455.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G455
+'FlorestaM38G456.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G456
+'FlorestaM38G457.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G457
+'FlorestaM38G458.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G458
+'FlorestaM38G459.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G459
+'FlorestaM38G460.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G460
+'FlorestaM38G461.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G461
+'FlorestaM38G462.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G462
+'FlorestaM38G463.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G463
+'FlorestaM38G464.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G464
+'FlorestaM38G465.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G465
+'FlorestaM38G466.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G466
+'FlorestaM38G467.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G467
+'FlorestaM38G468.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G468
+'FlorestaM38G469.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G469
+'FlorestaM38G470.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G470
+'FlorestaM38G471.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G471
+'FlorestaM38G472.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G472
+'FlorestaM38G473.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G473
+'FlorestaM38G474.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G474
+'FlorestaM38G475.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G475
+'FlorestaM38G476.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G476
+'FlorestaM38G477.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G477
+'FlorestaM38G478.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G478
+'FlorestaM38G479.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G479
+'FlorestaM38G480.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G480
+'FlorestaM38G481.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G481
+'FlorestaM38G482.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G482
+'FlorestaM38G483.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G483
+'FlorestaM38G484.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G484
+'FlorestaM38G485.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G485
+'FlorestaM38G486.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G486
+'FlorestaM38G487.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G487
+'FlorestaM38G488.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G488
+'FlorestaM38G489.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G489
+'FlorestaM38G490.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G490
+'FlorestaM38G491.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G491
+'FlorestaM38G492.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G492
+'FlorestaM38G493.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G493
+'FlorestaM38G494.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G494
+'FlorestaM38G495.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G495
+'FlorestaM38G496.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G496
+'FlorestaM38G497.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G497
+'FlorestaM38G498.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G498
+'FlorestaM38G499.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G499
+'FlorestaM38G500.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G500
+'FlorestaM38G501.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G501
+'FlorestaM38G502.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G502
+'FlorestaM38G503.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G503
+'FlorestaM38G504.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G504
+'FlorestaM38G505.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G505
+'FlorestaM38G506.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G506
+'FlorestaM38G507.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G507
+'FlorestaM38G508.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G508
+'FlorestaM38G509.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G509
+'FlorestaM38G510.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G510
+'FlorestaM38G511.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G511
+'FlorestaM38G512.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G512
+'FlorestaM38G513.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G513
+'FlorestaM38G514.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G514
+'FlorestaM38G515.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G515
+'FlorestaM38G516.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G516
+'FlorestaM38G517.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G517
+'FlorestaM38G518.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G518
+'FlorestaM38G519.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM38G519
+'Erdos142Packed.single_absent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Packed.pair_absent' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying GeometriaParalela101
+'Erdos142BitSliced.packed_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying IndicesDasTabelas
+'Erdos142AffineMoments.two_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying JanelasSegundoMomento
+'Erdos142FastThirtyEight.covers38P0' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P000
+'Erdos142FastThirtyEight.covers38P1' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P001
+'Erdos142FastThirtyEight.covers38P2' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P002
+'Erdos142FastThirtyEight.covers38P3' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P003
+'Erdos142FastThirtyEight.covers38P4' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P004
+'Erdos142FastThirtyEight.covers38P5' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P005
+'Erdos142FastThirtyEight.covers38P6' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P006
+'Erdos142FastThirtyEight.covers38P7' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P007
+'Erdos142FastThirtyEight.covers38P8' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P008
+'Erdos142FastThirtyEight.covers38P9' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P009
+'Erdos142FastThirtyEight.covers38P10' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P010
+'Erdos142FastThirtyEight.covers38P11' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P011
+'Erdos142FastThirtyEight.covers38P12' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P012
+'Erdos142FastThirtyEight.covers38P13' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P013
+'Erdos142FastThirtyEight.covers38P14' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P014
+'Erdos142FastThirtyEight.covers38P15' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P015
+'Erdos142FastThirtyEight.covers38P18' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P018
+'Erdos142FastThirtyEight.covers38P19' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P019
+'Erdos142FastThirtyEight.covers38P20' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P020
+'Erdos142FastThirtyEight.covers38P21' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P021
+'Erdos142FastThirtyEight.covers38P22' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P022
+'Erdos142FastThirtyEight.covers38P25' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LimitesBloco38P025
+'Erdos142ParallelColors.unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LinhasDoCertificadoDeCores
+'Erdos142DenseHalves.reduce_forty' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MetadeDensaModulo101
+'Erdos142QuarterAtlas.global_thirty_two_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PalavraCanonicaDoQuarto
+'Erdos142BitSliced.tree_exact' depends on axioms: [propext, Quot.sound]
+replaying PalavrasQuadraticas
+'Erdos142Packed.two_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PartesDeBlocos101
+'Erdos142Reduction.attained_31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Reduction.exact_if_normalized_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Reduction.normalized_six_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142Reduction.upper_of_normalized_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Reducao101
+'Erdos142Packed.rotate_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RotacoesDeBlocos101
+'Erdos142BitSliced.local_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TabelaQuadratica
+replaying TabelasDePalavrasCanonicas
+'Erdos142QuarterAtlas.inTab10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142QuarterAtlas.inTab12' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TodasAsPalavrasMinimas
+'Erdos142FastThirtyEight.global_le_thirty_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TrintaESetePorBlocos
+'Erdos142QuarterForest.covered_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying UniaoDeExclusoesDosQuartos
+'Erdos142QuarterAtlas.tab12P0' depends on axioms: [propext]
+replaying VerificaPalavraMinima000
+'Erdos142QuarterAtlas.tab12P1' depends on axioms: [propext]
+replaying VerificaPalavraMinima001
+'Erdos142QuarterAtlas.tab12P2' depends on axioms: [propext]
+replaying VerificaPalavraMinima002
+'Erdos142QuarterAtlas.tab12P3' depends on axioms: [propext]
+replaying VerificaPalavraMinima003
+'Erdos142QuarterAtlas.tab12P4' depends on axioms: [propext]
+replaying VerificaPalavraMinima004
+'Erdos142QuarterAtlas.tab12P5' depends on axioms: [propext]
+replaying VerificaPalavraMinima005
+'Erdos142QuarterAtlas.tab12P6' depends on axioms: [propext]
+replaying VerificaPalavraMinima006
+'Erdos142QuarterAtlas.tab12P7' depends on axioms: [propext]
+replaying VerificaPalavraMinima007
+'Erdos142QuarterAtlas.tab12P8' depends on axioms: [propext]
+replaying VerificaPalavraMinima008
+'Erdos142QuarterAtlas.tab12P9' depends on axioms: [propext]
+replaying VerificaPalavraMinima009
+'Erdos142QuarterAtlas.tab12P10' depends on axioms: [propext]
+replaying VerificaPalavraMinima010
+'Erdos142QuarterAtlas.tab12P11' depends on axioms: [propext]
+replaying VerificaPalavraMinima011
+'Erdos142QuarterAtlas.tab12P12' depends on axioms: [propext]
+replaying VerificaPalavraMinima012
+'Erdos142QuarterAtlas.tab12P13' depends on axioms: [propext]
+replaying VerificaPalavraMinima013
+'Erdos142QuarterAtlas.tab12P14' depends on axioms: [propext]
+replaying VerificaPalavraMinima014
+'Erdos142QuarterAtlas.tab12P15' depends on axioms: [propext]
+replaying VerificaPalavraMinima015
+'Erdos142QuarterAtlas.tab12P16' depends on axioms: [propext]
+replaying VerificaPalavraMinima016
+'Erdos142QuarterAtlas.tab12P17' depends on axioms: [propext]
+replaying VerificaPalavraMinima017
+'Erdos142QuarterAtlas.tab12P18' depends on axioms: [propext]
+replaying VerificaPalavraMinima018
+'Erdos142QuarterAtlas.tab12P19' depends on axioms: [propext]
+replaying VerificaPalavraMinima019
+'Erdos142QuarterAtlas.tab12P20' depends on axioms: [propext]
+replaying VerificaPalavraMinima020
+'Erdos142QuarterAtlas.tab12P21' depends on axioms: [propext]
+replaying VerificaPalavraMinima021
+'Erdos142QuarterAtlas.tab12P22' depends on axioms: [propext]
+replaying VerificaPalavraMinima022
+'Erdos142QuarterAtlas.tab12P23' depends on axioms: [propext]
+replaying VerificaPalavraMinima023
+'Erdos142QuarterAtlas.tab12P24' depends on axioms: [propext]
+replaying VerificaPalavraMinima024
+'Erdos142QuarterAtlas.tab12P25' depends on axioms: [propext]
+replaying VerificaPalavraMinima025
+'Erdos142QuarterAtlas.tab12P26' depends on axioms: [propext]
+replaying VerificaPalavraMinima026
+'Erdos142QuarterAtlas.tab12P27' depends on axioms: [propext]
+replaying VerificaPalavraMinima027
+'Erdos142QuarterAtlas.tab12P28' depends on axioms: [propext]
+replaying VerificaPalavraMinima028
+'Erdos142QuarterAtlas.tab12P29' depends on axioms: [propext]
+replaying VerificaPalavraMinima029
+'Erdos142QuarterAtlas.tab12P30' depends on axioms: [propext]
+replaying VerificaPalavraMinima030
+'Erdos142QuarterAtlas.tab12P31' depends on axioms: [propext]
+replaying VerificaPalavraMinima031
+'Erdos142QuarterAtlas.tab12P32' depends on axioms: [propext]
+replaying VerificaPalavraMinima032
+'Erdos142QuarterAtlas.tab12P33' depends on axioms: [propext]
+replaying VerificaPalavraMinima033
+'Erdos142QuarterAtlas.tab12P34' depends on axioms: [propext]
+replaying VerificaPalavraMinima034
+'Erdos142QuarterAtlas.tab12P35' depends on axioms: [propext]
+replaying VerificaPalavraMinima035
+'Erdos142QuarterAtlas.tab12P36' depends on axioms: [propext]
+replaying VerificaPalavraMinima036
+'Erdos142QuarterAtlas.tab12P37' depends on axioms: [propext]
+replaying VerificaPalavraMinima037
+'Erdos142QuarterAtlas.tab12P38' depends on axioms: [propext]
+replaying VerificaPalavraMinima038
+'Erdos142QuarterAtlas.tab12P39' depends on axioms: [propext]
+replaying VerificaPalavraMinima039
+'Erdos142QuarterAtlas.tab12P40' depends on axioms: [propext]
+replaying VerificaPalavraMinima040
+'Erdos142QuarterAtlas.tab12P41' depends on axioms: [propext]
+replaying VerificaPalavraMinima041
+'Erdos142QuarterAtlas.tab12P42' depends on axioms: [propext]
+replaying VerificaPalavraMinima042
+'Erdos142QuarterAtlas.tab12P43' depends on axioms: [propext]
+replaying VerificaPalavraMinima043
+'Erdos142QuarterAtlas.tab12P44' depends on axioms: [propext]
+replaying VerificaPalavraMinima044
+'Erdos142QuarterAtlas.tab12P45' depends on axioms: [propext]
+replaying VerificaPalavraMinima045
+'Erdos142QuarterAtlas.tab12P46' depends on axioms: [propext]
+replaying VerificaPalavraMinima046
+'Erdos142QuarterAtlas.tab12P47' depends on axioms: [propext]
+replaying VerificaPalavraMinima047
+'Erdos142QuarterAtlas.tab12P48' depends on axioms: [propext]
+replaying VerificaPalavraMinima048
+'Erdos142QuarterAtlas.tab12P49' depends on axioms: [propext]
+replaying VerificaPalavraMinima049
+'Erdos142QuarterAtlas.tab12P50' depends on axioms: [propext]
+replaying VerificaPalavraMinima050
+'Erdos142QuarterAtlas.tab12P51' depends on axioms: [propext]
+replaying VerificaPalavraMinima051
+'Erdos142QuarterAtlas.tab12P52' depends on axioms: [propext]
+replaying VerificaPalavraMinima052
+'Erdos142QuarterAtlas.tab12P53' depends on axioms: [propext]
+replaying VerificaPalavraMinima053
+'Erdos142QuarterAtlas.tab12P54' depends on axioms: [propext]
+replaying VerificaPalavraMinima054
+'Erdos142QuarterAtlas.tab12P55' depends on axioms: [propext]
+replaying VerificaPalavraMinima055
+'Erdos142QuarterAtlas.tab12P56' depends on axioms: [propext]
+replaying VerificaPalavraMinima056
+'Erdos142QuarterAtlas.tab12P57' depends on axioms: [propext]
+replaying VerificaPalavraMinima057
+'Erdos142QuarterAtlas.tab12P58' depends on axioms: [propext]
+replaying VerificaPalavraMinima058
+'Erdos142QuarterAtlas.tab12P59' depends on axioms: [propext]
+replaying VerificaPalavraMinima059
+'Erdos142QuarterAtlas.tab12P60' depends on axioms: [propext]
+replaying VerificaPalavraMinima060
+'Erdos142QuarterAtlas.tab12P61' depends on axioms: [propext]
+replaying VerificaPalavraMinima061
+'Erdos142QuarterAtlas.tab12P62' depends on axioms: [propext]
+replaying VerificaPalavraMinima062
+'Erdos142QuarterAtlas.tab12P63' depends on axioms: [propext]
+replaying VerificaPalavraMinima063
+'Erdos142QuarterAtlas.tab12P64' depends on axioms: [propext]
+replaying VerificaPalavraMinima064
+'Erdos142QuarterAtlas.tab12P65' depends on axioms: [propext]
+replaying VerificaPalavraMinima065
+'Erdos142QuarterAtlas.tab12P66' depends on axioms: [propext]
+replaying VerificaPalavraMinima066
+'Erdos142QuarterAtlas.tab12P67' depends on axioms: [propext]
+replaying VerificaPalavraMinima067
+'Erdos142QuarterAtlas.tab12P68' depends on axioms: [propext]
+replaying VerificaPalavraMinima068
+'Erdos142QuarterAtlas.tab12P69' depends on axioms: [propext]
+replaying VerificaPalavraMinima069
+'Erdos142QuarterAtlas.tab12P70' depends on axioms: [propext]
+replaying VerificaPalavraMinima070
+'Erdos142QuarterAtlas.tab12P71' depends on axioms: [propext]
+replaying VerificaPalavraMinima071
+'Erdos142QuarterAtlas.tab12P72' depends on axioms: [propext]
+replaying VerificaPalavraMinima072
+'Erdos142QuarterAtlas.tab12P73' depends on axioms: [propext]
+replaying VerificaPalavraMinima073
+'Erdos142QuarterAtlas.tab12P74' depends on axioms: [propext]
+replaying VerificaPalavraMinima074
+'Erdos142QuarterAtlas.tab12P75' depends on axioms: [propext]
+replaying VerificaPalavraMinima075
+'Erdos142QuarterAtlas.tab12P76' depends on axioms: [propext]
+replaying VerificaPalavraMinima076
+'Erdos142QuarterAtlas.tab12P77' depends on axioms: [propext]
+replaying VerificaPalavraMinima077
+'Erdos142QuarterAtlas.tab12P78' depends on axioms: [propext]
+replaying VerificaPalavraMinima078
+'Erdos142QuarterAtlas.tab12P79' depends on axioms: [propext]
+replaying VerificaPalavraMinima079
+'Erdos142QuarterAtlas.tab12P80' depends on axioms: [propext]
+replaying VerificaPalavraMinima080
+'Erdos142QuarterAtlas.tab12P81' depends on axioms: [propext]
+replaying VerificaPalavraMinima081
+'Erdos142QuarterAtlas.tab12P82' depends on axioms: [propext]
+replaying VerificaPalavraMinima082
+'Erdos142QuarterAtlas.tab12P83' depends on axioms: [propext]
+replaying VerificaPalavraMinima083
+'Erdos142QuarterAtlas.tab12P84' depends on axioms: [propext]
+replaying VerificaPalavraMinima084
+'Erdos142QuarterAtlas.tab12P85' depends on axioms: [propext]
+replaying VerificaPalavraMinima085
+'Erdos142QuarterAtlas.tab12P86' depends on axioms: [propext]
+replaying VerificaPalavraMinima086
+'Erdos142QuarterAtlas.tab12P87' depends on axioms: [propext]
+replaying VerificaPalavraMinima087
+'Erdos142QuarterAtlas.tab12P88' depends on axioms: [propext]
+replaying VerificaPalavraMinima088
+'Erdos142QuarterAtlas.tab12P89' depends on axioms: [propext]
+replaying VerificaPalavraMinima089
+'Erdos142QuarterAtlas.tab12P90' depends on axioms: [propext]
+replaying VerificaPalavraMinima090
+'Erdos142QuarterAtlas.tab12P91' depends on axioms: [propext]
+replaying VerificaPalavraMinima091
+'Erdos142QuarterAtlas.tab12P92' depends on axioms: [propext]
+replaying VerificaPalavraMinima092
+'Erdos142QuarterAtlas.tab12P93' depends on axioms: [propext]
+replaying VerificaPalavraMinima093
+'Erdos142QuarterAtlas.tab12P94' depends on axioms: [propext]
+replaying VerificaPalavraMinima094
+'Erdos142QuarterAtlas.tab12P95' depends on axioms: [propext]
+replaying VerificaPalavraMinima095
+'Erdos142QuarterAtlas.tab12P96' depends on axioms: [propext]
+replaying VerificaPalavraMinima096
+'Erdos142QuarterAtlas.tab12P97' depends on axioms: [propext]
+replaying VerificaPalavraMinima097
+'Erdos142QuarterAtlas.tab12P98' depends on axioms: [propext]
+replaying VerificaPalavraMinima098
+'Erdos142QuarterAtlas.tab12P99' depends on axioms: [propext]
+replaying VerificaPalavraMinima099
+'Erdos142QuarterAtlas.tab12P100' depends on axioms: [propext]
+replaying VerificaPalavraMinima100
+'Erdos142QuarterAtlas.tab12P101' depends on axioms: [propext]
+replaying VerificaPalavraMinima101
+'Erdos142QuarterAtlas.tab12P102' depends on axioms: [propext]
+replaying VerificaPalavraMinima102
+'Erdos142QuarterAtlas.tab12P103' depends on axioms: [propext]
+replaying VerificaPalavraMinima103
+'Erdos142QuarterAtlas.tab12P104' depends on axioms: [propext]
+replaying VerificaPalavraMinima104
+'Erdos142QuarterAtlas.tab12P105' depends on axioms: [propext]
+replaying VerificaPalavraMinima105
+'Erdos142QuarterAtlas.tab12P106' depends on axioms: [propext]
+replaying VerificaPalavraMinima106
+'Erdos142QuarterAtlas.tab12P107' depends on axioms: [propext]
+replaying VerificaPalavraMinima107
+'Erdos142QuarterAtlas.tab12P108' depends on axioms: [propext]
+replaying VerificaPalavraMinima108
+'Erdos142QuarterAtlas.tab12P109' depends on axioms: [propext]
+replaying VerificaPalavraMinima109
+'Erdos142QuarterAtlas.tab12P110' depends on axioms: [propext]
+replaying VerificaPalavraMinima110
+'Erdos142QuarterAtlas.tab12P111' depends on axioms: [propext]
+replaying VerificaPalavraMinima111
+'Erdos142QuarterAtlas.tab12P112' depends on axioms: [propext]
+replaying VerificaPalavraMinima112
+'Erdos142QuarterAtlas.tab12P113' depends on axioms: [propext]
+replaying VerificaPalavraMinima113
+'Erdos142QuarterAtlas.tab12P114' depends on axioms: [propext]
+replaying VerificaPalavraMinima114
+'Erdos142QuarterAtlas.tab12P115' depends on axioms: [propext]
+replaying VerificaPalavraMinima115
+'Erdos142QuarterAtlas.tab12P116' depends on axioms: [propext]
+replaying VerificaPalavraMinima116
+'Erdos142QuarterAtlas.tab12P117' depends on axioms: [propext]
+replaying VerificaPalavraMinima117
+'Erdos142QuarterAtlas.tab12P118' depends on axioms: [propext]
+replaying VerificaPalavraMinima118
+'Erdos142QuarterAtlas.tab12P119' depends on axioms: [propext]
+replaying VerificaPalavraMinima119
+'Erdos142QuarterAtlas.tab12P120' depends on axioms: [propext]
+replaying VerificaPalavraMinima120
+'Erdos142QuarterAtlas.tab12P121' depends on axioms: [propext]
+replaying VerificaPalavraMinima121
+'Erdos142QuarterAtlas.tab12P122' depends on axioms: [propext]
+replaying VerificaPalavraMinima122
+'Erdos142QuarterAtlas.tab12P123' depends on axioms: [propext]
+replaying VerificaPalavraMinima123
+'Erdos142QuarterAtlas.tab12P124' depends on axioms: [propext]
+replaying VerificaPalavraMinima124
+'Erdos142QuarterAtlas.tab12P125' depends on axioms: [propext]
+replaying VerificaPalavraMinima125
+'Erdos142QuarterAtlas.tab12P126' depends on axioms: [propext]
+replaying VerificaPalavraMinima126
+'Erdos142QuarterAtlas.tab12P127' depends on axioms: [propext]
+replaying VerificaPalavraMinima127

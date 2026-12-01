@@ -1,0 +1,86 @@
+import FiltroOnze101
+import FlorestaM38G183
+import FlorestaM38G184
+import FlorestaM38G185
+import FlorestaM38G186
+import FlorestaM38G187
+import FlorestaM38G188
+import FlorestaM38G189
+import FlorestaM38G190
+import FlorestaM38G191
+import FlorestaM38G192
+import FlorestaM38G193
+import FlorestaM38G194
+import FlorestaM38G195
+import FlorestaM38G196
+import FlorestaM38G197
+import FlorestaM38G198
+import FlorestaM38G199
+import FlorestaM38G200
+import FlorestaM38G201
+import FlorestaM38G202
+import FlorestaM38G203
+import FlorestaM38G204
+import FlorestaM38G205
+import FlorestaM38G206
+import FlorestaM38G207
+import FlorestaM38G208
+import FlorestaM38G209
+import FlorestaM38G210
+import FlorestaM38G211
+import FlorestaM38G212
+import FlorestaM38G213
+import FlorestaM38G214
+import FlorestaM38G215
+import FlorestaM38G216
+import FlorestaM38G217
+import FlorestaM38G218
+import FlorestaM38G219
+import FlorestaM38G220
+import FlorestaM38G221
+import FlorestaM38G222
+import FlorestaM38G223
+import FlorestaM38G224
+import FlorestaM38G225
+import FlorestaM38G226
+import FlorestaM38G227
+import FlorestaM38G228
+import FlorestaM38G229
+import FlorestaM38G230
+import FlorestaM38G231
+import FlorestaM38G232
+import FlorestaM38G233
+import FlorestaM38G234
+import FlorestaM38G235
+import FlorestaM38G236
+import FlorestaM38G237
+import FlorestaM38G238
+import FlorestaM38G239
+import FlorestaM38G240
+import FlorestaM38G241
+import FlorestaM38G242
+import FlorestaM38G243
+import FlorestaM38G244
+import FlorestaM38G245
+import FlorestaM38G246
+import FlorestaM38G247
+import FlorestaM38G248
+import FlorestaM38G249
+import FlorestaM38G250
+import FlorestaM38G251
+import FlorestaM38G252
+import FlorestaM38G253
+import FlorestaM38G254
+import FlorestaM38G255
+import FlorestaM38G256
+import FlorestaM38G257
+import FlorestaM38G258
+namespace Erdos142FastThirtyEight
+open Erdos142QuarterForest Erdos142PackedEleven
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 3500000
+def guard38P4 : Exclusion 37 21 18 4 := (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge FlorestaM38G183.guard FlorestaM38G184.guard) (Exclusion.merge FlorestaM38G185.guard FlorestaM38G186.guard)) (Exclusion.merge (Exclusion.merge FlorestaM38G187.guard FlorestaM38G188.guard) (Exclusion.merge FlorestaM38G189.guard (Exclusion.merge FlorestaM38G190.guard FlorestaM38G191.guard)))) (Exclusion.merge (Exclusion.merge (Exclusion.merge FlorestaM38G192.guard FlorestaM38G193.guard) (Exclusion.merge FlorestaM38G194.guard (Exclusion.merge FlorestaM38G195.guard FlorestaM38G196.guard))) (Exclusion.merge (Exclusion.merge FlorestaM38G197.guard FlorestaM38G198.guard) (Exclusion.merge FlorestaM38G199.guard (Exclusion.merge FlorestaM38G200.guard FlorestaM38G201.guard))))) (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge FlorestaM38G202.guard FlorestaM38G203.guard) (Exclusion.merge FlorestaM38G204.guard FlorestaM38G205.guard)) (Exclusion.merge (Exclusion.merge FlorestaM38G206.guard FlorestaM38G207.guard) (Exclusion.merge FlorestaM38G208.guard (Exclusion.merge FlorestaM38G209.guard FlorestaM38G210.guard)))) (Exclusion.merge (Exclusion.merge (Exclusion.merge FlorestaM38G211.guard FlorestaM38G212.guard) (Exclusion.merge FlorestaM38G213.guard (Exclusion.merge FlorestaM38G214.guard FlorestaM38G215.guard))) (Exclusion.merge (Exclusion.merge FlorestaM38G216.guard FlorestaM38G217.guard) (Exclusion.merge FlorestaM38G218.guard (Exclusion.merge FlorestaM38G219.guard FlorestaM38G220.guard)))))) (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge FlorestaM38G221.guard FlorestaM38G222.guard) (Exclusion.merge FlorestaM38G223.guard FlorestaM38G224.guard)) (Exclusion.merge (Exclusion.merge FlorestaM38G225.guard FlorestaM38G226.guard) (Exclusion.merge FlorestaM38G227.guard (Exclusion.merge FlorestaM38G228.guard FlorestaM38G229.guard)))) (Exclusion.merge (Exclusion.merge (Exclusion.merge FlorestaM38G230.guard FlorestaM38G231.guard) (Exclusion.merge FlorestaM38G232.guard (Exclusion.merge FlorestaM38G233.guard FlorestaM38G234.guard))) (Exclusion.merge (Exclusion.merge FlorestaM38G235.guard FlorestaM38G236.guard) (Exclusion.merge FlorestaM38G237.guard (Exclusion.merge FlorestaM38G238.guard FlorestaM38G239.guard))))) (Exclusion.merge (Exclusion.merge (Exclusion.merge (Exclusion.merge FlorestaM38G240.guard FlorestaM38G241.guard) (Exclusion.merge FlorestaM38G242.guard FlorestaM38G243.guard)) (Exclusion.merge (Exclusion.merge FlorestaM38G244.guard FlorestaM38G245.guard) (Exclusion.merge FlorestaM38G246.guard (Exclusion.merge FlorestaM38G247.guard FlorestaM38G248.guard)))) (Exclusion.merge (Exclusion.merge (Exclusion.merge FlorestaM38G249.guard FlorestaM38G250.guard) (Exclusion.merge FlorestaM38G251.guard (Exclusion.merge FlorestaM38G252.guard FlorestaM38G253.guard))) (Exclusion.merge (Exclusion.merge FlorestaM38G254.guard FlorestaM38G255.guard) (Exclusion.merge FlorestaM38G256.guard (Exclusion.merge FlorestaM38G257.guard FlorestaM38G258.guard)))))))
+theorem covers38P4 : bitmap11 4 &&& guard38P4.mask=bitmap11 4 := by decide +kernel
+#print axioms covers38P4
+end Erdos142FastThirtyEight

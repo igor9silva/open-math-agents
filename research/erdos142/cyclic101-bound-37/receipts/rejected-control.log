@@ -1,0 +1,5 @@
+Replacing the full-field candidate mask in FlorestaM38G519 with zero gives the following diagnostic.
+BrokenPossible.lean:15:81: error: Tactic `decide` proved that the proposition
+  sheetChecks t.rows t.present t.absent mode 37 wide
+is false
+'BrokenPossible.guard' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
