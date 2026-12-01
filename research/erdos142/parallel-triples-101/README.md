@@ -29,6 +29,12 @@ The integer interval classification uses ordinary kernel reduction on finite col
 - `ParallelTriples101.lean` proves the packing inequality, checks cyclic examples at sizes 27 through 31 and proves saturation of the displayed nine-start set. `BalancedCyclicWindows.lean`, `CyclicNineCore.lean`, `CyclicNineNormalization.lean`, `OrbitCounts.lean` and `CyclicNineSharp.lean` give the full ordinary-kernel proof at nine starts for every nonzero step. The catalogue and completion counts for eight starts use the two independent searches. [Cyclic certificate statistics](data/balanced-nine-search.txt)
 - `IntervalTriples.lean`, `IntervalColoring.lean` and `EndpointClasses.lean` prove the soundness of the interval checks. `IntervalWitnesses.lean` checks the constructions. The generated theorems `bound45`, `bound54`, `equality46` and `equality55` quantify over every positive step and every eligible finite set. `SlidingTriples.lean` extends the local bounds to translated blocks of any multiple of the corresponding length. [Reproduction record](VERIFICATION.txt)
 
+## Count unit-step triples on all integer intervals
+
+Let U(N) be the largest number of triples of consecutive integers in a four-term-progression-free subset of {1, ..., N}. The elementary comparison 3U(N) ≤ r₄(N) ≤ 5U(N) + 2 holds for every N. The separate Lean proof uses the extremal function from the Formal Conjectures project. With Lean 4.33.1 on the path, run the following against the built checkout at revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. [Proof](formal-conjectures/UnitTripleComparison.lean) · [Verification record](formal-conjectures/verification.txt) · [Pinned definitions](https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjecturesForMathlib/Combinatorics/AP/Basic.lean)
+
+    python3 formal-conjectures/check.py /path/to/formal-conjectures ../unit-triples-replay
+
 ## Typeset the manuscript
 
 Run `tectonic parallel-triples-modulo-101.tex`, or run XeLaTeX twice on the same source. The vector figure is included in the directory. To redraw it, run `python3 figure.py <output-directory>` with ReportLab installed. [LaTeX source](parallel-triples-modulo-101.tex) · [Vector figure](nine-triples.pdf)

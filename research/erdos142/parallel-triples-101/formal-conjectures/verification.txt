@@ -1,0 +1,7 @@
+Source SHA-256: 6cab0ce8fbce7c968fbdf281453b415966385b9b26422c90c955eec6bcc7e9f3
+'ParallelTriples.Comparison.same_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParallelTriples.Comparison.interval_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParallelTriples.Comparison.thick_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParallelTriples.Comparison.starts_thicken' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParallelTriples.Comparison.compare_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying UnitTripleComparison

@@ -43,7 +43,9 @@ shortest integer intervals supporting eight and nine parallel triples.
 Their lengths are 46 and 55, with common differences 17 and 21 respectively.
 Independent exhaustive searches give the cyclic census. The ordinary
 Lean kernel verifies the nine-triple classification, its orbit counts
-and the sharp interval results.
+and the sharp interval results. For integer intervals of every length,
+the maximum number of unit-step triples determines the order of growth
+of the four-term progression-free extremal function.
 \end{abstract}
 
 \section{The extremal function}
@@ -82,8 +84,8 @@ set of size at least 30 has at most seven starts for each nonzero step.
 Halbeisen and Halbeisen studied extremal sizes of progression-free cyclic
 sets \cite{halbeisen}. Pohoata and Roche-Newton studied four-term-free sets
 in which large subsets contain three-term progressions \cite{prn}.
-The statistic here fixes the difference in advance and counts the parallel
-triples it supports. Erd\H{o}s problem 142 concerns the asymptotic growth
+Fox and Pohoata obtained bounds for the total number of shorter progressions
+over all differences \cite{fox}. Here we fix the difference in advance. Erd\H{o}s problem 142 concerns the asymptotic growth
 of extremal functions on integer intervals \cite{erdos}.
 
 \newpage
@@ -357,6 +359,55 @@ an interval of length 54, where nine triples are impossible. The Lean
 proof gives the bound \(8q\) for blocks of \(q(54-2s)\) starts for every
 positive \(s<27\).
 
+
+\section{Unit triples on arbitrary intervals}
+Let \(r_4(N)\) be the largest size of a four-term-progression-free subset
+of \(\{1,\ldots,N\}\). Let \(U(N)\) be the maximum, over the same sets, of
+the number of triples \(x,x+1,x+2\). The set attaining one maximum may
+differ from the set attaining the other.
+
+\begin{theorem}\label{thm:unit}
+For every \(N\ge0\),
+\[
+       3U(N)\le r_4(N)\le 5U(N)+2.
+\]
+In particular \(U(N)\asymp r_4(N)\).
+\end{theorem}
+\begin{proof}
+The \(U(N)\) triples in an extremizer are disjoint, giving the first
+inequality. For the other direction, take a free set \(A\) of size
+\(r_4(N)\). Discard its elements in the last two positions of the
+interval. One residue class modulo five contains a subset \(T\) of the
+remaining elements with \(5\abs T\ge r_4(N)-2\). Fill in the three
+positions beginning at each member of \(T\) to form
+\[
+             B=T+\{0,1,2\}\subseteq\{1,\ldots,N\}.
+\]
+If four terms in progression lay in \(B\), their residues modulo five
+would lie in just three classes. A nonzero step modulo five would give
+four distinct residues. The step must therefore be a multiple of five.
+All four terms then have the same offset in their respective blocks.
+Subtracting the common offset would give a four-term progression in
+\(T\subseteq A\). Thus \(B\) is free. Its blocks are separated by at least
+two empty sites, so its unit-step starts are exactly \(T\).
+This proves the stated inequality. For \(N\ge3\), the example
+\(\{1,2,3\}\) gives \(U(N)\ge1\), hence \(r_4(N)\le7U(N)\).
+\end{proof}
+The comparison applies to the interval extremal function in Erd\H{o}s
+problem 142 for \(k=4\). It allows an upper or lower bound for either
+quantity to be transferred to the other up to absolute constants.
+The proof is independent of the finite enumerations. Its Lean statement
+uses the extremal function in the Formal Conjectures project directly.
+Digit products also occur in Fox and Pohoata's inequality (2.2)
+\cite{fox}. An endpoint check is worth recording. In the display following
+(2.2) in arXiv v2, take \(U=\{1,2\}\), \(V=\{1,2,3\}\), \(n=3\).
+The displayed values \(2u(n-1)+v\) contain \(5,7,9,11\). Using
+\(2n(u-1)+v\) gives their stated product bound. An integer progression
+has zero second differences, and each second difference of the
+\(v\)-digits has absolute value less than \(2n\). Thus both coordinates
+are progressions, at least one of them nonconstant.
+
+\newpage
 \section{Reproduction and scope}
 The \href{https://github.com/igor9silva/open-math-agents/tree/erdos142-four-term-blocks/research/erdos142/parallel-triples-101}{companion supplement} includes the search programs, the sorted catalogue,
 the independent audits, the Lean sources and a command that rebuilds the
@@ -365,19 +416,25 @@ exhaustive programs. Lean verifies the nine-start classification including
 its orbit counts, the boundary examples, and the two-row obstruction over
 the integers and over the fields of Lemma~\ref{lem:ratio}.
 \input{interval-verification.tex}
+A separate replay against the pinned Formal Conjectures checkout verifies
+Theorem~\ref{thm:unit} for all \(N\).
 
 \paragraph{Contributions.}
 Igor Silva initiated this investigation following the Left to Solve marathon.
 OpenAI Codex helped develop the arguments, implement and check the searches,
 formalize lemmas, and write this manuscript.
 
-\begin{thebibliography}{6}
+\begin{thebibliography}{7}
 \bibitem{halbeisen} L. Halbeisen and S. Halbeisen.
   \href{https://doi.org/10.4171/EM/16}{Avoiding arithmetic progressions in cyclic groups}.
   \emph{Elemente der Mathematik} \textbf{60} (2005), 114--123.
 \bibitem{prn} C. Pohoata and O. Roche-Newton.
   \href{https://arxiv.org/abs/1905.08457}{Four-term progression free sets with three-term progressions in all large subsets}.
   arXiv:1905.08457, revised 2020.
+\bibitem{fox} J. Fox and C. Pohoata.
+  \href{https://doi.org/10.1002/rsa.20984}{Sets without $k$-term progressions can have many shorter progressions}.
+  \emph{Random Structures \& Algorithms} \textbf{58} (2021), 383--389.
+  \href{https://arxiv.org/abs/1908.09905v2}{arXiv:1908.09905v2}.
 \bibitem{reduction} \texttt{RGerhardt-Pressmind}.
   \href{https://github.com/lefttosolve2/open-math-agents/pull/100387}{Fixed-difference triples, divisibility obstructions and disjointness}.
   Left to Solve, reduction 100387, November 2026. Sufficiency proof by
