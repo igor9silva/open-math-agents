@@ -1,0 +1,16 @@
+{
+  "14": {
+    "roots": 398,
+    "leaves": 2618559,
+    "positive": 12,
+    "negative": 2618547,
+    "sha256": "f3f8d34a33aa32dc2c4a67bc41d9d9cea2e2756a36b4a3f08a29def7a838ec76"
+  },
+  "18": {
+    "roots": 471,
+    "leaves": 3158470,
+    "positive": 2,
+    "negative": 3158468,
+    "sha256": "cc158e0c48bf9e77b163777e679fe48e0d0b7039bdbccc1bf5ad5ad91854af54"
+  }
+}

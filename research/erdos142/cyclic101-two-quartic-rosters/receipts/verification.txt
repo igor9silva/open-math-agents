@@ -1,0 +1,35 @@
+Ordinary Lean 4.33.1. Five additional modules compiled and replayed, 1 December 2026.
+
+Source digests and per-module axiom reports
+CombineQuarticPages d4142629452351d123f7c8d34fc505227a7ddad641888b81866cd8577d5d1ebe
+'Erdos142NewPages.after_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CombineQuarticPages
+
+QuarticRoster14 ba1352fc22fc394e80a6ac44f6a3c725972418fd464031602c5efbe779663d33
+'QuarticRoster14.known' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticRoster14.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticRoster14.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QuarticRoster14
+
+QuarticRoster18 1cadf5b0fe38148dcefcbad69259796350eccf567d90999d7585e307f755f296
+'QuarticRoster18.known' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticRoster18.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticRoster18.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QuarticRoster18
+
+TypedQuarticPages fbde7c835208041f66fb93a68defad683c09accd3a5e98dc50363d2c4143c87c
+'Erdos142NewPages.exact_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TypedQuarticPages
+
+VerifiedPlacements 207340fc835a577de3a1517667c2fb943a2fc6857eabce40f58b4e09a9b65ad3
+'Erdos142NewPages.fourteen_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142NewPages.placements_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying VerifiedPlacements
+
+Fresh rerun from the public generator, after verifying the 721 source digests:
+roots 398 leaves 2618559 square 520326 global 2098221 maximum per root 79940
+exception markers 12
+Page 14: 398 roots, 2618559 leaves, 12 distinct normalized placements.
+roots 471 leaves 3158470 square 735669 global 2422799 maximum per root 41609
+exception markers 2
+Page 18: 471 roots, 3158470 leaves, 2 distinct normalized placements.
