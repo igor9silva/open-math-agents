@@ -42,8 +42,9 @@ Sets of 30 and 31 points can each contain seven. We also determine the
 shortest integer intervals supporting eight and nine parallel triples.
 Their lengths are 46 and 55, with common differences 17 and 21 respectively.
 Independent exhaustive searches give the cyclic census. The ordinary
-Lean kernel verifies the nine-triple classification, its orbit counts
-and the sharp interval results. For integer intervals of every length,
+Lean kernel verifies the full maximum-by-size formula, the nine-triple
+classification and its orbit counts, and the sharp interval results.
+For integer intervals of every length,
 the maximum number of unit-step triples determines the order of growth
 of the four-term progression-free extremal function.
 \end{abstract}
@@ -307,7 +308,14 @@ gives examples and upper bounds at 28 and 29. At 30 and above eight starts
 are impossible. For 30 and 31 the supplement gives free sets with seven
 starts. The 31-point witness is a dilation of the twelfth representative
 from \cite{previous}. The 30-point witness deletes one point outside those
-seven triples. Lean checks the four boundary witnesses at sizes 28--31.
+seven triples. A second certificate proves the upper bound at eight starts
+directly. Normalize the step to one and translate a start to zero so that
+the successive prefixes meet their proportional start quotas. Branch on
+individual starts or occupied positions. Each terminal coloring bounds
+either the starts in a prefix or the points on the cycle. Every conflict
+exhibits a forbidden progression. The 35,801 terminal bounds exclude all
+sets with eight starts and at least 30 points. Together with the witnesses,
+this proves the displayed formula in Lean.
 \end{proof}
 
 \section{The shortest integer intervals}
@@ -412,8 +420,8 @@ are progressions, at least one of them nonconstant.
 The \href{https://github.com/igor9silva/open-math-agents/tree/erdos142-four-term-blocks/research/erdos142/parallel-triples-101}{companion supplement} includes the search programs, the sorted catalogue,
 the independent audits, the Lean sources and a command that rebuilds the
 tables. The complete census at eight starts and its multiplicities use the independent
-exhaustive programs. Lean verifies the nine-start classification including
-its orbit counts, the boundary examples, and the two-row obstruction over
+exhaustive programs. Lean verifies the fixed-step maximum at every size
+through 31, the nine-start orbit counts, and the two-row obstruction over
 the integers and over the fields of Lemma~\ref{lem:ratio}.
 \input{interval-verification.tex}
 A separate replay against the pinned Formal Conjectures checkout verifies

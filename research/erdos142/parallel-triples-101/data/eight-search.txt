@@ -1,0 +1,2 @@
+nodes 71573 negative leaves 35801 color memberships 129352 same-color pairs 340929 exceptions 0
+point cuts 11449 point splits 14

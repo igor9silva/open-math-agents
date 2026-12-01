@@ -23,6 +23,10 @@ The Lake manifest pins Lean 4.33.1 and Mathlib revision `0df444a360eaa60ab8c11dc
 
 The verifier creates a fresh directory, regenerates the certificate sources, checks each module, and calls the Lean distribution's `LeanChecker.replayFromImports` on each one. The cyclic nine-start tree uses 4,479 prefix coloring exclusions, with an explicit forbidden progression attached to every conflict. Three terminal branches force saturated copies of the displayed example. The exact nine-start classification, the 202 labelled sets at a prescribed step, and the 10,100 affine images follow in the ordinary kernel.
 
+The eight-start certificate branches on candidate starts and occupied points. The resulting 35,801 terminal colorings exclude any free set with at least eight starts and at least 30 points. `SharpProfile.lean` combines the two cyclic certificates with constructions for every size and proves the exact maximum for each nonzero step and each cardinality from 0 to 31. The complete multiplicities of eight-start sets come from the independent exhaustive searches. [Profile theorem](SharpProfile.lean) · [Certificate](data/eight-tree.txt)
+
+To regenerate that tree independently, compile `eight-producer.cpp` with `c++ -O3 -std=c++17`, run the executable with a new output filename and compare it with `data/eight-tree.txt`. The Lean proof checks every split and incompatibility in the supplied tree.
+
 The integer interval classification uses ordinary kernel reduction on finite color certificates. A prospective start outside the listed classes is impossible. Inside a class, any two distinct starts jointly force a forbidden progression. At each minimum both ends of a shortest interval must lie in the chosen triples. Anchoring the corresponding first and last starts reduces the equality search, and saturation forces the whole occupied set at each surviving leaf.
 
 - `TwoRows.lean` proves the exact six positive-integer displacement relations for two triples. `TwoRowsField.lean` proves the signed version in every field of characteristic different from two and three, including the rationals and all prime fields of order at least five.

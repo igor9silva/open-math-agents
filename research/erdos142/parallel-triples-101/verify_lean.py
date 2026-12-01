@@ -1,4 +1,4 @@
-"""Rebuild the interval proof and replay the ordinary Lean kernel over every new module."""
+"""Rebuild the cyclic and interval certificates and replay every module in the Lean kernel."""
 import argparse
 from concurrent.futures import FIRST_COMPLETED,ThreadPoolExecutor,wait
 import hashlib
@@ -20,7 +20,10 @@ CORE={"TwoRows":[],"TwoRowsField":[],"ParallelTriples101":[],"IntervalTriples":[
       "SlidingTriples":["AllIntervalBounds"],"BalancedCyclicWindows":[],
       "CyclicNineCore":["ParallelTriples101","BalancedCyclicWindows"],
       "CyclicNineNormalization":["CyclicNineCore"],"OrbitCounts":["CyclicNineNormalization"],
-      "CyclicNineSharp":["OrbitCounts","NineProofComplete"]}
+      "CyclicNineSharp":["OrbitCounts","NineProofComplete"],
+      "EightColoring":["CyclicNineNormalization"],"EightNormalization":["EightColoring"],
+      "ExactFrontier":["EightNormalization","CyclicNineSharp"],
+      "SharpProfile":["ExactFrontier","EightComplete"]}
 
 
 def main():
@@ -85,7 +88,7 @@ def main():
                 if name in CORE or len(done)%10==0 or name in ("AllIntervalBounds","SharpIntervalClassification"):
                     print(f"{len(done)}/{len(graph)} {name} {monotonic()-start:.1f}s",flush=True)
     (build/"verified-sources.tsv").write_text("".join(n+"\t"+done[n]+"\n" for n in sorted(done)))
-    print("Replayed",len(done),"modules, including the cyclic nine-start classification and the sharp integer intervals.",flush=True)
+    print("Replayed",len(done),"modules, including the fixed-step profile, its nine-start equality cases and the sharp integer intervals.",flush=True)
 
 
 if __name__=="__main__":

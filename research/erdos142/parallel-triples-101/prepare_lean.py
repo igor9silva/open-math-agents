@@ -5,6 +5,7 @@ from pathlib import Path
 from interval_colors import build,count
 from prepare_endpoints import prepare_endpoints
 from prepare_nine import prepare_nine
+from prepare_eight import generate as prepare_eight
 
 PRELUDE = ["open ParallelTriples.Interval", "set_option maxHeartbeats 0", "set_option maxRecDepth 100000"]
 
@@ -85,6 +86,8 @@ def prepare(out):
     schedule[last]=names
     schedule.update(prepare_endpoints(out))
     schedule.update(prepare_nine(out))
+    tree = Path(__file__).resolve().parent / "data/eight-tree.txt"
+    schedule.update(prepare_eight(tree, out))
     return schedule
 
 
