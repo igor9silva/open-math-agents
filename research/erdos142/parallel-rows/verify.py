@@ -11,7 +11,8 @@ import tempfile
 ROOT = Path(__file__).resolve().parent
 MATHLIB = '0df444a360eaa60ab8c11dca51a86af692955474'
 MODULES = ('TwoRowsNormalized', 'TwoRowsScaling', 'TwoRowsAllLengths',
-           'UnequalRows', 'UnequalClassification')
+           'UnequalRows', 'UnequalClassification', 'Longest', 'RowMarks',
+           'PrimitiveSteps', 'StepCount', 'StepPeriod', 'StepExamples')
 
 
 def digest(path):

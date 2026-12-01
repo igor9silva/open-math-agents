@@ -1,11 +1,17 @@
 Lean 4.33.1. Fresh ordinary kernel replay, 1 December 2026.
 
-5 modules. SHA-256 of every source follows.
+11 modules. SHA-256 of every source follows.
 TwoRowsNormalized	19a40b23816d52416ca471608ef37271d7c8f1c4b58c7eca4927f6bd315001c2
 TwoRowsScaling	89836ee57a33befffd8846daabaf183348bfe1a9af316475b5b2c9903f108fde
 TwoRowsAllLengths	0f2bb9fcbe4fc0a5f19e9c56c93c46fac27767e445a908f72fe6a64a4033663c
 UnequalRows	2756ca3a8f21e3e5628419937cf7e5c08a4013e72ac282b21b463e4ba061e1e9
 UnequalClassification	e5726ed98bc02cab13c2323abb7d0a493b6323778f7c386818e232625445c39a
+Longest	8cdd42a485af3b6c7cd01065b1b2727eeb348a3f615306a672a9f9adb3c38914
+RowMarks	fd6193acdef9514a34a3055eb82fba6b533bb9923414095da2d10fd14e8c62ad
+PrimitiveSteps	988e2ec3071934cb027a8c7c05d86de563d69b935b8e794a4edbdb8a7fcc67d1
+StepCount	3fe9868e42b0528e01a6318b907b1ae7d0fa7c45e364a482ae591a497b5ee2e2
+StepPeriod	f5afdada30aaae2245d101f4d51e2e1307984d5ba9b530023efd95eaf1eb90b3
+StepExamples	123c3521d7a003056e4fdf8846688b88e876bace0e751ab08bdfdc58351cef07
 
 Axiom reports
 ParallelRows.unit_iff [propext, Classical.choice, Quot.sound]
@@ -17,3 +23,16 @@ ParallelRows.even_odd_coincidence [propext, Classical.choice, Quot.sound]
 ParallelRows.integral_threshold [propext, Classical.choice, Quot.sound]
 ParallelRows.half_threshold [propext, Classical.choice, Quot.sound]
 ParallelRows.long_iff [propext, Classical.choice, Quot.sound]
+ParallelRows.long_iff_le_longest [propext, Classical.choice, Quot.sound]
+ParallelRows.longest_attained [propext, Classical.choice, Quot.sound]
+ParallelRows.Menus.blocked_iff_common [propext, Classical.choice, Quot.sound]
+ParallelRows.Menus.factors_lcm [propext, Classical.choice, Quot.sound]
+ParallelRows.Menus.common_iff_shapes [propext, Classical.choice, Quot.sound]
+ParallelRows.Menus.failure_count [propext, Classical.choice, Quot.sound]
+ParallelRows.Menus.increment [propext, Classical.choice, Quot.sound]
+ParallelRows.Menus.periods_iff [propext, Classical.choice, Quot.sound]
+ParallelRows.Menus.period_positive [propext, Classical.choice, Quot.sound]
+ParallelRows.Menus.failure_shift [propext, Classical.choice, Quot.sound]
+ParallelRows.Menus.paired_counts [propext, Classical.choice, Quot.sound]
+ParallelRows.Menus.four_at_period [propext, Classical.choice, Quot.sound]
+ParallelRows.Menus.periods_six [propext, Classical.choice, Quot.sound]

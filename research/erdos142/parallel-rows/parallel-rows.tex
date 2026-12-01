@@ -16,7 +16,7 @@
 {\small Working manuscript, 1 December 2026\par}
 \end{center}
 \begin{abstract}
-Two finite arithmetic progressions have the same positive step but may have different lengths and starting points. We give an exact formula for the longest progression in their union. A progression longer than either input row can occur only when their starting displacement, in units of the row step, is an integer or a half-integer. For two rows of length $k-1$, the complete list of shifts forcing a $k$-term progression depends only on $\lfloor k/2\rfloor$. We apply the list to count the finite sets of allowed steps that have a common forbidden shift and determine the least period of the counting increments. Lean verifies the two-row criterion at all lengths.
+Two finite arithmetic progressions have the same positive step but may have different lengths and starting points. We give an exact formula for the longest progression in their union. A progression longer than either input row can occur only when their starting displacement, in units of the row step, is an integer or a half-integer. For two rows of length $k-1$, the complete list of shifts forcing a $k$-term progression depends only on $\lfloor k/2\rfloor$. We apply the list to count the finite sets of allowed steps that have a common forbidden shift and determine the least period of the counting increments. Lean verifies the closed form, counting formula and least period.
 \end{abstract}
 
 \section{Two rows of unequal lengths}
@@ -120,7 +120,7 @@ Every shape maximum divides $L$. The increment counts precisely the shapes whose
 \end{tabular}
 \end{center}
 
-\paragraph{Verification and attribution.} The ordinary Lean kernel checks Theorem~\ref{threshold} and Corollary~\ref{parity} for all parameters. Corollary~\ref{longest} and Theorem~\ref{period} have the deductions above. Python independently checks 26,862 equal-row and 190,806 unequal-row instances by searching all starts and steps. It generates the table and independently counts insufficient menus by their common marks for the first four rows through $\min(2L,240)$. The $k=4$ obstruction grew from RGerhardt-Pressmind's reduction and rgoldman73-dev's sufficiency proof. OpenAI Codex assisted with the mathematical search, formalization and writing. The asymptotic Erd\H{o}s problem remains open \cite{erdos}.
+\paragraph{Verification and attribution.} The ordinary Lean kernel checks Theorems~\ref{threshold} and~\ref{period} and Corollaries~\ref{longest} and~\ref{parity} for all parameters. It also checks $F_4(24)=168$ and the least period 120 at length six. Python independently checks 26,862 equal-row and 190,806 unequal-row instances by searching all starts and steps. It generates the table and independently counts insufficient menus by their common marks for the first four rows through $\min(2L,240)$. The $k=4$ obstruction grew from RGerhardt-Pressmind's reduction and rgoldman73-dev's sufficiency proof. OpenAI Codex assisted with the mathematical search, formalization and writing. The asymptotic Erd\H{o}s problem remains open \cite{erdos}.
 
 \small
 \begin{thebibliography}{5}

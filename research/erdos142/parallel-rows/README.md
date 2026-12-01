@@ -6,9 +6,9 @@ Two finite arithmetic progressions have the same step. What is the longest progr
 
 ## Verification
 
-The Lean modules prove the all-length obstruction, its even–odd coincidence and the exact threshold for rows of unequal lengths. The closed form for the maximum and the least-period formula for counting step menus are deductions in the manuscript. The numerical count table is independently reproducible with Python. [All-length equivalence](TwoRowsAllLengths.lean) · [Unequal-row equivalence](UnequalClassification.lean) · [Source hashes and axiom reports](VERIFICATION.txt)
+The Lean modules prove the all-length obstruction, its even–odd coincidence and the exact threshold for unequal rows. They also prove that the closed maximum is attained, count the insufficient menus by their primitive shapes, and characterize every period of the counting increments. Lean verifies the count of 168 at length four and the least period of 120 at length six. Python independently generates the numerical table. [Unequal-row criterion](UnequalClassification.lean) · [Attained maximum](Longest.lean) · [Counting formula](StepCount.lean) · [Least period](StepPeriod.lean) · [Source hashes and axiom reports](VERIFICATION.txt)
 
-Use Lean 4.33.1 and a Lean project with the Mathlib dependency at `0df444a360eaa60ab8c11dca51a86af692955474`. One such project is Formal Conjectures at `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Obtain its compiled dependencies with `lake exe cache get` and put its pinned Lean and Lake on your path. From this supplement, compile and replay all five modules in a fresh directory.
+Use Lean 4.33.1 and a Lean project with the Mathlib dependency at `0df444a360eaa60ab8c11dca51a86af692955474`. One such project is Formal Conjectures at `9097e2f90e66d2f6244209cb1c07f7120d17ec53`. Obtain its compiled dependencies with `lake exe cache get` and put its pinned Lean and Lake on your path. From this supplement, compile and replay all eleven modules in a fresh directory.
 
     python3 verify.py /path/to/formal-conjectures /path/to/checks
 
