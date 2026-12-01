@@ -1,6 +1,6 @@
 Lean 4.33.1. Clean ordinary kernel replay, 1 December 2026.
 
-16 modules. SHA-256 of every replayed source follows.
+32 modules. SHA-256 of every replayed source follows.
 TwoRows	cc2f393b60d1bf41859432194b1eb85c826cb67c3489409a43b2f260a046aac7
 UnitTripleComparison	6cab0ce8fbce7c968fbdf281453b415966385b9b26422c90c955eec6bcc7e9f3
 VariableBlocks	3c7f8eed16d7113ff1c2b39878bde0a7d42fe651c20d76e0f5779816b472f054
@@ -11,12 +11,28 @@ ResidueTiles	deb2834994141fefffd6844d9c11b5ebcab12ce9efe7576bcc003c183734fd40
 LinearHost	af03c1fd5b3f99fa675cf8369b75bda7b13857b6d2e72765c11f029aecf5c41d
 DisplacementFrequency	6916985a1a5228b379031b3cb7db020fca0bb62e5475517f036e090e125c053c
 SparseHost	da5e1efe4c81bfc2835afd0302ef17a8c127f0659c685bb5a4058a5dda6622d4
-PerfectLift	59e68c3769b193a29fc2c4e1d2a78db075dc09fb73e8451cb6cb2ae91fcc471a
+PerfectLift	732868b65d2588515dafd871c93b27bc62b547b6d05f16628296b67d9e8af1d3
 SparseConsequences	6d8f0bd29d2e02c449086cb2c09700bdb57e99090f2a9cc3220d59a3a89e29bf
 SmallCover	4f06bd8d7c28876845a69c74bc3e8af76b9dc365e5cfb17691920dbb3fa4b1b6
 SmallWidthSearch	7283199c5706e59d4728a26cf4179ead1cc23c5dda8b437c6e2b7c4eba098ee5
 SmallWidthSharp	8f131304d63579e7c520f2bc0fd5663596b42276325f07f4e265dc607ae740aa
 StepMenus	7719e991d9dee514e04e71832a43fdb75db10410c9387b45f2766bb3ebc72b2a
+SingerCounting	862288ce99ff7fb9d370e077b2c479f8706370fed450f1d4fb306f22a7607dae
+SingerGeometry	40235b10fbf7d7e582868ab90b5933ac3d3ca3b554e9dfcd59096691e6bfdacb
+SingerDifferenceSet	1862069145ce6fa874bec3f775fc68f63921bbb0c0e775c6156237d5fba6c67e
+OptimalHost	0e06c47db7e21ebddc9afba48ec310cb273350aceedab964053f1c4097eda256
+MenuMarks	ce5bfa9efd96e2fd3386180d8a0f63d3eb274d404ba7f74af12f90eac3e1bf16
+MenuTable	ffe2cedec95e7892ee142ba4c2e7a7cb0119c8e8d7bf58868b078554b5433981
+MinimalMenus	b04b02022e3758ecdf087ba48a68db5499b661ce3968b97576705049576f685d
+MenuPairs	be8fda2c24db62512ff6eb7e931d3cdf845423fbf21cac4a833dd7f4b7894fd5
+GeneralTiles	ee9b8313a2dec3a97b17dfe83e8fb0b8d23e56b246a1fd54ad6bb6ceb6454f02
+FinitePacking	e95095aed02d10964de5ff8fa9a0941f2f1dde007d531241b082da5fd78997ff
+MenuScales	433ecee851be26ff082b8c6b3c45a38c7a47fa9ab0353587901a32af1a774eca
+GeneralMenu	0209126523a714a67609581968a33fe62b0df51830e25af66e9165f1cc42b6f7
+AllMenus	53fdfbb95b34c0314214fab4a0b08d3467aee1d2e7f2f908bfa234d3b57168f9
+PackingLower	6ef00f3a89a9af78d12b9d080a33d3527fcaee946132386a33008385778dcebd
+FailedMenus	53bed3bdb2f6dc9b77a76506f3159a8af856f078d2a56c8400ac8c02a8ecb7be
+FailureCount	34e3da9e76bafe04419329c6ac8de34ae6ddbcabcf14ab42e4b37c18901423e5
 
 Axiom reports
 ParallelTriples.TwoRows.four_iff [propext, Classical.choice, Quot.sound]
@@ -40,6 +56,7 @@ ParallelTriples.Patterns.linear_host [propext, Classical.choice, Quot.sound]
 ParallelTriples.Patterns.frequency [propext, Classical.choice, Quot.sound]
 ParallelTriples.Patterns.three_obstruction [propext, Classical.choice, Quot.sound]
 ParallelTriples.Patterns.sparse_host [propext, Classical.choice, Quot.sound]
+ParallelTriples.Patterns.lift_no_three [propext, Classical.choice, Quot.sound]
 ParallelTriples.Patterns.lift_properties [propext, Classical.choice, Quot.sound]
 ParallelTriples.Patterns.from_perfect [propext, Classical.choice, Quot.sound]
 ParallelTriples.Patterns.sample_650 [propext, Classical.choice, Quot.sound]
@@ -51,3 +68,30 @@ ParallelTriples.Patterns.SmallWidth.no_width_41 [propext, Classical.choice, Quot
 ParallelTriples.Patterns.local_criterion [propext, Classical.choice, Quot.sound]
 ParallelTriples.Patterns.necessary_steps [propext, Classical.choice, Quot.sound]
 ParallelTriples.Patterns.two_steps [propext, Classical.choice, Quot.sound]
+ParallelTriples.Singer.perfect_of_tight_cover [propext, Classical.choice, Quot.sound]
+ParallelTriples.Singer.cubic_circle_card [propext, Classical.choice, Quot.sound]
+ParallelTriples.Singer.plane_meets_multiple [propext, Classical.choice, Quot.sound]
+ParallelTriples.Singer.prime_power_perfect_set [propext, Classical.choice, Quot.sound]
+ParallelTriples.Singer.cubic_perfect_set [propext, Classical.choice, Quot.sound]
+ParallelTriples.Singer.prime_perfect_set [propext, Classical.choice, Quot.sound]
+ParallelTriples.Singer.optimal_host [propext, Classical.choice, Quot.sound]
+ParallelTriples.Menus.legal_iff_no_common [propext, Classical.choice, Quot.sound]
+ParallelTriples.Menus.normalize [propext, Classical.choice, Quot.sound]
+ParallelTriples.Menus.alternatives [propext, Classical.choice, Quot.sound]
+ParallelTriples.Menus.classify [propext, Classical.choice, Quot.sound]
+ParallelTriples.Menus.pair_overlap [propext, Classical.choice, Quot.sound]
+ParallelTriples.Menus.no_pair_in_dilate [propext, Classical.choice, Quot.sound]
+ParallelTriples.Menus.piece_free [propext, Classical.choice, Quot.sound]
+ParallelTriples.Menus.piece_size [propext, Classical.choice, Quot.sound]
+ParallelTriples.Menus.piece_rows [propext, Classical.choice, Quot.sound]
+ParallelTriples.Menus.finite_packing [propext, Classical.choice, Quot.sound]
+ParallelTriples.Menus.two_scales [propext, Quot.sound]
+ParallelTriples.Menus.menu_from_basis [propext, Classical.choice, Quot.sound]
+ParallelTriples.Menus.menu_frequency [propext, Classical.choice, Quot.sound]
+ParallelTriples.Menus.simultaneous_iff [propext, Classical.choice, Quot.sound]
+ParallelTriples.Menus.lower_orders [propext, Classical.choice, Quot.sound]
+ParallelTriples.Menus.bad_classification [propext, Classical.choice, Quot.sound]
+ParallelTriples.Menus.shape_count [propext, Classical.choice, Quot.sound]
+ParallelTriples.Menus.failure_count [propext, Classical.choice, Quot.sound]
+ParallelTriples.Menus.failure_period [propext, Classical.choice, Quot.sound]
+ParallelTriples.Menus.failure_multiples [propext, Classical.choice, Quot.sound]

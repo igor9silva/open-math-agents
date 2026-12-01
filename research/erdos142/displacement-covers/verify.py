@@ -15,7 +15,11 @@ MATHLIB = '0df444a360eaa60ab8c11dca51a86af692955474'
 MODULES = ('TwoRows', 'UnitTripleComparison', 'VariableBlocks', 'FrequentPatterns',
            'FixedDisplacements', 'DifferenceBasis', 'ResidueTiles', 'LinearHost',
            'DisplacementFrequency', 'SparseHost', 'PerfectLift', 'SparseConsequences',
-           'SmallCover', 'SmallWidthSearch', 'SmallWidthSharp', 'StepMenus')
+           'SmallCover', 'SmallWidthSearch', 'SmallWidthSharp', 'StepMenus',
+           'SingerCounting', 'SingerGeometry', 'SingerDifferenceSet', 'OptimalHost',
+           'MenuMarks', 'MenuTable', 'MinimalMenus', 'MenuPairs', 'GeneralTiles',
+           'FinitePacking', 'MenuScales', 'GeneralMenu', 'AllMenus', 'PackingLower',
+           'FailedMenus', 'FailureCount')
 
 
 def digest(path):
