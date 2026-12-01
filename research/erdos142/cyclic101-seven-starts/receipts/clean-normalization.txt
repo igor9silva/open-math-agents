@@ -1,0 +1,7 @@
+1/6 BalancedCyclicWindows
+2/6 ParallelTriples101
+3/6 CyclicNineCore
+4/6 CyclicNineNormalization
+5/6 SevenColoring
+6/6 SevenNormalization
+Compiled and replayed all 6 modules for SevenNormalization.

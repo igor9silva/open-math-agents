@@ -1,0 +1,4 @@
+'ParallelTriples.CyclicSeven.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SevenColoring
+'ParallelTriples.CyclicSeven.at_most_thirty_one_with' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SevenNormalization

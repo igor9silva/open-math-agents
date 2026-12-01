@@ -1,0 +1,4 @@
+nodes 301413 negative leaves 150707 color memberships 45110 same-color pairs 138528 exceptions 0
+point cuts 116156 point splits 0
+tree 672191464441452d0dd189505aa7eb56adc7de324514b8e94c488114a01c4aff leaves 150707 batches 2194 assemblies 266
+Checked the complete tree and all 2468 Lean source digests.
