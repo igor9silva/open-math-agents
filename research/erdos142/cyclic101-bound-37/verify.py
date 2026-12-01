@@ -27,6 +27,8 @@ def main():
     parser.add_argument("project", type=Path, help="built formal-conjectures checkout at 9097e2f")
     parser.add_argument("prepared", type=Path, help="output directory of prepare.py")
     parser.add_argument("--target", default=MAIN, help="last module to compile")
+    parser.add_argument("--manifest", type=Path, default=ROOT / "modules.tsv",
+                        help="source hashes for this certificate or a companion result")
     parser.add_argument("--jobs", type=int, default=1)
     parser.add_argument("--memory-mb", type=int, default=16000, help="Lean memory limit per process")
     args = parser.parse_args()
@@ -41,7 +43,7 @@ def main():
     source = prepared / "lean"
     imports = {}
     pattern = re.compile(r"^(?:(?:private|public) )?import ([A-Za-z0-9._]+)\s*$", re.M)
-    for row in (ROOT / "modules.tsv").read_text().splitlines():
+    for row in args.manifest.read_text().splitlines():
         name, expected, _ = row.split("\t")
         contents = (source / (name + ".lean")).read_bytes()
         if hashlib.sha256(contents).hexdigest() != expected or name in imports:

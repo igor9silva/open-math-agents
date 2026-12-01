@@ -1,0 +1,43 @@
+'Erdos142AffineBranches.Example.no_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying AffineBranchWitness101
+'Erdos142AffineBranches.occupancy_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142AffineBranches.competing_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BoundsForAffineBranches101
+'FlorestaM31G000PaginasIniciais.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM31G000PaginasIniciais
+'FlorestaM31G001PaginasIniciais.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM31G001PaginasIniciais
+'FlorestaM31G002PaginasIniciais.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM31G002PaginasIniciais
+'FlorestaM31G003PaginasIniciais.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM31G003PaginasIniciais
+'FlorestaM31G004PaginasIniciais.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM31G004PaginasIniciais
+'FlorestaM31G005PaginasIniciais.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM31G005PaginasIniciais
+'FlorestaM31G006PaginasIniciais.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM31G006PaginasIniciais
+'FlorestaM31G007PaginasIniciais.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM31G007PaginasIniciais
+'FlorestaM31G008PaginasIniciais.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM31G008PaginasIniciais
+'FlorestaM31G009PaginasIniciais.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM31G009PaginasIniciais
+'FlorestaM31G010PaginasIniciais.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM31G010PaginasIniciais
+'FlorestaM31G011PaginasIniciais.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM31G011PaginasIniciais
+'FlorestaM31G012PaginasIniciais.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM31G012PaginasIniciais
+'FlorestaM31G013PaginasIniciais.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM31G013PaginasIniciais
+'FlorestaM31G014PaginasIniciais.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM31G014PaginasIniciais
+'FlorestaM31G015PaginasIniciais.guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FlorestaM31G015PaginasIniciais
+'Erdos142ClassifiedPages.covers_first_pages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142ClassifiedPages.exclusions_first_pages' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PrimeirasPaginasDaClassificacao101
+'Erdos142ClassifiedPages.page_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos142ClassifiedPages.classification_from_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RemainingClassificationPages101
